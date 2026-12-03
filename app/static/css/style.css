@@ -524,6 +524,8 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 .detail-hero img {
     width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
     max-height: 380px;
     display: block;
     object-fit: cover;
@@ -1143,7 +1145,8 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
         font-weight: 700;
         font-size: 0.8rem;
         text-align: center;
-        white-space: nowrap;
+        white-space: normal;
+        line-height: 1.2;
         touch-action: manipulation;
         -webkit-tap-highlight-color: transparent;
     }
