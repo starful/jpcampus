@@ -2,18 +2,19 @@
 {
   "layout": "guide",
   "id": "supermarket-point-cards",
-  "title": "Best Supermarket Point Cards: WAON, Nanaco, LaCuCa (Rewards Guide)",
+  "title": "Student Guide: Supermarket Point Cards That Save Money (WAON, Nanaco, LaCuCa)",
   "category": "Budget",
   "tags": [
     "Budget"
   ],
-  "description": "Japan supermarket point cards compared: WAON (Aeon), Nanaco (Ito-Yokado), LaCuCa (Life). Earn cashback, discounts. Student savings guide.",
+  "description": "Master supermarket cards to save money fast: Compare WAON, Nanaco, LaCuCa point systems, earning rates, and redemption strategies for Japan.",
   "thumbnail": "https://images.unsplash.com/photo-1561414927-6d86591d0c4f?w=500",
   "date": "2026-07-20",
-  "seo_title": "Japan's Best Supermarket Point Cards: WAON vs Nanaco vs LaCuCa (Comparison)",
-  "seo_description": "Supermarket loyalty guide: WAON (Aeon), Nanaco (Ito-Yokado), LaCuCa (Life). Earn cashback, points, discounts. Which saves you the most?"
+  "seo_title": "Student Guide: Supermarket Point Cards That Save Money (WAON, Nanaco, LaCuCa)",
+  "seo_description": "Master supermarket cards to save money fast: Compare WAON, Nanaco, LaCuCa point systems, earning rates, and redemption strategies for Japan."
 }
 ---
+**Many students miss ¥3,000–5,000/month in savings.** You're already buying groceries—why not earn back 0.5–2% with the right card? The difference between WAON, Nanaco, and LaCuCa isn't just points; it's which one matches *your* supermarket. This guide shows you which card actually saves most for your location and shopping habits.
 
 # Mastering the "Poi-katsu" Culture: A Guide to Supermarket Point Cards for International Students in Japan
 

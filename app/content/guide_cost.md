@@ -1,7 +1,8 @@
 ---
 category: Cost/Budget
 date: '2026-07-20'
-description: Realistic budget analysis for tuition and living costs in Tokyo.
+description: 'Complete budget breakdown for studying in Japan: tuition for language
+  schools, housing, food, and living expenses in Tokyo.'
 id: cost
 lang: en
 layout: guide
@@ -9,7 +10,11 @@ tags:
 - Cost/Budget
 thumbnail: https://images.unsplash.com/photo-1561414927-6d86591d0c4f?w=500
 title: 1-Year Cost Breakdown for Studying in Japan
+seo_title: How Much Does It Cost to Study in Japan? Complete Budget Guide
+seo_description: 'Complete budget guide for studying in Japan: tuition, housing, food,
+  and living expenses for your first year in Tokyo. Realistic costs explained.'
 ---
+
 
 
 ## 1-Year Cost Breakdown for Studying in Japan: A Realistic Guide for International Students
