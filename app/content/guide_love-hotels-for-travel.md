@@ -2,18 +2,19 @@
 {
   "layout": "guide",
   "id": "love-hotels-for-travel",
-  "title": "Love Hotels in Japan: Cheap Overnight Stay/Rest Guide (KR)",
+  "title": "Love Hotels Japan: Budget Stay/Rest Guide for Travelers",
   "category": "Travel",
   "tags": [
     "Travel"
   ],
-  "description": "Confused by Japan's love hotel Stay vs Rest system? A budget-friendly lodging hack for students and travelers, explained simply.",
+  "description": "How Japan's love hotels work for budget travel—Stay vs Rest pricing explained for backpackers and students.",
   "thumbnail": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=500",
   "date": "2026-08-22",
-  "seo_title": "Love Hotels Japan: Budget Stay/Rest Guide for Travelers",
-  "seo_description": "How Japan's love hotels work for budget travel—Stay vs Rest pricing explained for backpackers and students."
+  "seo_title": "Love Hotels in Japan: Overnight from ¥6,000—Budget Travel Hack",
+  "seo_description": "Save on Japan hotels: Love hotels from ¥6,000-¥12,000/night. Learn Stay vs Rest pricing, booking strategies, and why it beats hostels."
 }
 ---
+
 
 
 
