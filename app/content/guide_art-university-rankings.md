@@ -7,13 +7,14 @@
   "tags": [
     "Curated List"
   ],
-  "description": "Compare Japan's best art schools: Geidai (fine arts, most selective), Tamabi/Musabi (design). N2 requirement, 5–10% acceptance, portfolio tips.",
+  "description": "Compare Japan's top art schools: Geidai (fine arts, 5–10% acceptance), Tamabi/Musabi (design). Portfolio, N2 requirements, admission tips.",
   "thumbnail": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=500",
   "date": "2026-10-29",
-  "seo_title": "Japan's Best Art Universities Ranked: Geidai, Tamabi, Musabi (Admission Guide)",
-  "seo_description": "Compare Japan's top art schools: Geidai (fine arts, 5–10% acceptance), Tamabi/Musabi (design). Portfolio, N2 requirements, admission tips."
+  "seo_title": "How to Get Into Japan's Best Art Universities: Geidai, Tamabi, Musabi",
+  "seo_description": "Complete admission guide to Japan's top art universities. Requirements, N2 exam prep, portfolio tips, and insider guidance for Geidai, Tamabi, Musabi."
 }
 ---
+
 
 Japan's elite art schools are tier-ranked by prestige and specialization: Geidai (Tokyo University of the Arts) leads in fine arts and traditional crafts with 5–10% acceptance rates; Tamabi and Musabi dominate design. Most international applicants need N2 Japanese or higher for written entrance exams. Portfolio quality matters significantly, and institutional prestige directly shapes post-graduate placement at Japan's creative agencies.
 
