@@ -1,20 +1,19 @@
 ---
 category: Housing
 date: '2026-09-03'
-description: 'Student housing in Japan: dorms from ¥40,000/month, share houses, apartments—no
-  Japanese guarantor required.'
+description: 'Compare student housing in Japan: dorms, share houses, apartments—no
+  guarantor needed. Costs, timelines, city guides for Tokyo, Osaka, Kyoto.'
 id: housing
 lang: en
 layout: guide
-seo_description: 'Find affordable student housing in Japan: on-campus dorms, furnished
-  share houses, private apartments. No Japanese guarantor needed. Tokyo, Osaka, Kyoto.'
-seo_title: 'Student Housing in Japan 2026: Dorms, Share Houses & Apartments (No Guarantor
-  Required)'
+seo_description: 'Find affordable student housing in Japan with no guarantor: on-campus
+  dorms from ¥40k/month, share houses, private apartments. Apply 3–4 months early.'
+seo_title: 'Student Housing in Japan 2026: Dorms, Share Houses & Apartments (No Guarantor)'
 tags:
 - Housing
 thumbnail: https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=500
-title: 'Student Housing Japan 2026: Dorms from ¥40k/month, Share Houses, No-Guarantor
-  Apartments'
+title: 'Student Housing in Japan 2026: Dorms, Share Houses & Apartments (No Guarantor
+  Required)'
 ---
 **Not sure where to start?** Most incoming students compare dorms, share houses, and apartments side by side before signing a lease — the table below is the fastest way to see which option fits your budget and timeline.
 
@@ -197,3 +196,7 @@ Start your housing search **3–4 months before arrival**. Most share houses and
 - **1 month before**: Complete move-in procedures
 
 English-speaking operators that don't require Japanese guarantors are listed in the [Tokyo student housing guide](/guide/tokyo-student-housing-operators).
+
+## How to Book Student Housing: Timeline & Next Steps
+
+Start your housing search 3–4 months before arrival; most university dorm deadlines are January–March for spring enrollments. Contact your university's international student office first—they coordinate applications and recommend approved operators. For English-language bookings without a guarantor, use international student housing platforms or licensed agents experienced with foreign clients. Confirm all terms before booking: deposit, key money, lease length, and utilities. Many universities waive guarantor requirements for affiliated housing.
