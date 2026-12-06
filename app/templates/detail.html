@@ -34,6 +34,7 @@
 {% block content %}
 {% set stay_operator = item.get('basic_info', {}).get('operator') or 'Operator' %}
 {% set type_class = 'is-' ~ item_type %}
+{% set gallery_photos = stay_gallery if item_type == 'stay' else ([item.get('thumbnail')] if item.get('thumbnail') else []) %}
 <main class="detail-container {{ type_class }}">
 
     <div class="detail-top-bar">
@@ -67,12 +68,14 @@
                 <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
                 <span>{{ item.get('basic_info', {}).get('address', 'Address not available') }}</span>
             </p>
+            {% if not gallery_photos %}
             <button type="button" class="compare-toggle-btn detail-compare-btn"
                 data-compare-id="{{ item.id }}"
                 data-label-default="{{ ui.compare_add }}"
                 data-label-selected="{{ ui.compare_added }}"
                 data-track="compare_toggle"
                 data-track-label="{{ item.id }}">{{ ui.compare_add }}</button>
+            {% endif %}
         {% endif %}
     </header>
 
@@ -87,30 +90,36 @@
         >
     {% if item.get('thumbnail_credit') %}<figcaption class="photo-credit">{{ item.get('thumbnail_credit') }}</figcaption>{% endif %}
     </figure>
-    {% elif item_type == 'stay' and stay_gallery %}
-    {% set stay_name = item.get('basic_info', {}).get('name_en', 'Housing') %}
-    <figure class="detail-hero detail-hero--stay stay-gallery" data-stay-gallery>
-        <div class="stay-gallery__main">
+    {% elif item_type in ('stay', 'school', 'university') and gallery_photos %}
+    {% set gallery_name = item.get('basic_info', {}).get('name_display') or item.get('basic_info', {}).get('name_en') or item.get('basic_info', {}).get('name_ja') or 'Photo' %}
+    <figure class="detail-hero detail-hero--{{ 'stay' if item_type == 'stay' else 'school' }} detail-gallery" data-detail-gallery>
+        <div class="detail-gallery__main">
             <img
-                src="{{ stay_gallery[0] }}"
-                alt="{{ stay_name }}"
+                src="{{ gallery_photos[0] }}"
+                alt="{{ gallery_name }}"
                 loading="eager"
                 fetchpriority="high"
                 decoding="async"
-                data-stay-gallery-main
+                data-detail-gallery-main
                 onerror="this.onerror=null;this.src='/static/img/logo.png'"
             >
-            {% if stay_gallery|length > 1 %}
-            <span class="stay-gallery__count"><i class="fa-solid fa-images" aria-hidden="true"></i> <span data-stay-gallery-count>1</span>/{{ stay_gallery|length }}</span>
+            {% if gallery_photos|length > 1 %}
+            <button type="button" class="detail-gallery__nav detail-gallery__nav--prev" data-detail-gallery-prev aria-label="{% if current_lang in ('kr', 'ko') %}이전 사진{% else %}Previous photo{% endif %}">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+            </button>
+            <button type="button" class="detail-gallery__nav detail-gallery__nav--next" data-detail-gallery-next aria-label="{% if current_lang in ('kr', 'ko') %}다음 사진{% else %}Next photo{% endif %}">
+                <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.59 16.59 10 18l6-6-6-6-1.41 1.41L13.17 12z"/></svg>
+            </button>
+            <span class="detail-gallery__count"><i class="fa-solid fa-images" aria-hidden="true"></i> <span data-detail-gallery-count>1</span>/{{ gallery_photos|length }}</span>
             {% endif %}
         </div>
-        {% if stay_gallery|length > 1 %}
-        <div class="stay-gallery__thumbs" role="tablist" aria-label="{{ ui.stay_gallery_title }}">
-            {% for photo in stay_gallery %}
+        {% if gallery_photos|length > 1 %}
+        <div class="detail-gallery__thumbs" role="tablist" aria-label="{{ ui.stay_gallery_title }}">
+            {% for photo in gallery_photos %}
             <button
                 type="button"
-                class="stay-gallery__thumb{% if loop.first %} is-active{% endif %}"
-                data-stay-gallery-thumb
+                class="detail-gallery__thumb{% if loop.first %} is-active{% endif %}"
+                data-detail-gallery-thumb
                 data-src="{{ photo }}"
                 role="tab"
                 aria-selected="{{ 'true' if loop.first else 'false' }}"
@@ -119,6 +128,16 @@
                 <img src="{{ photo }}" alt="" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/static/img/logo.png'">
             </button>
             {% endfor %}
+        </div>
+        {% endif %}
+        {% if item_type in ('school', 'university') %}
+        <div class="detail-gallery__footer">
+            <button type="button" class="compare-toggle-btn detail-compare-btn detail-gallery__compare-btn"
+                data-compare-id="{{ item.id }}"
+                data-label-default="{{ ui.compare_add }}"
+                data-label-selected="{{ ui.compare_added }}"
+                data-track="compare_toggle"
+                data-track-label="{{ item.id }}">{{ ui.compare_add }}</button>
         </div>
         {% endif %}
     </figure>
@@ -438,27 +457,36 @@
         });
     })();
 
-    (function initStayGallery() {
-        const gallery = document.querySelector("[data-stay-gallery]");
+    (function initDetailGallery() {
+        const gallery = document.querySelector("[data-detail-gallery]");
         if (!gallery) return;
-        const mainImg = gallery.querySelector("[data-stay-gallery-main]");
-        const countEl = gallery.querySelector("[data-stay-gallery-count]");
-        const thumbs = gallery.querySelectorAll("[data-stay-gallery-thumb]");
+        const mainImg = gallery.querySelector("[data-detail-gallery-main]");
+        const countEl = gallery.querySelector("[data-detail-gallery-count]");
+        const thumbs = Array.from(gallery.querySelectorAll("[data-detail-gallery-thumb]"));
+        const prevBtn = gallery.querySelector("[data-detail-gallery-prev]");
+        const nextBtn = gallery.querySelector("[data-detail-gallery-next]");
+        let activeIndex = 0;
+
+        function showIndex(index) {
+            if (!thumbs.length || !mainImg) return;
+            activeIndex = (index + thumbs.length) % thumbs.length;
+            const thumb = thumbs[activeIndex];
+            mainImg.src = thumb.dataset.src;
+            if (countEl) countEl.textContent = activeIndex + 1;
+            thumbs.forEach((t) => {
+                t.classList.remove("is-active");
+                t.setAttribute("aria-selected", "false");
+            });
+            thumb.classList.add("is-active");
+            thumb.setAttribute("aria-selected", "true");
+        }
 
         thumbs.forEach((thumb, index) => {
-            thumb.addEventListener("click", () => {
-                const src = thumb.dataset.src;
-                if (!src || !mainImg) return;
-                mainImg.src = src;
-                if (countEl) countEl.textContent = index + 1;
-                thumbs.forEach((t) => {
-                    t.classList.remove("is-active");
-                    t.setAttribute("aria-selected", "false");
-                });
-                thumb.classList.add("is-active");
-                thumb.setAttribute("aria-selected", "true");
-            });
+            thumb.addEventListener("click", () => showIndex(index));
         });
+
+        if (prevBtn) prevBtn.addEventListener("click", () => showIndex(activeIndex - 1));
+        if (nextBtn) nextBtn.addEventListener("click", () => showIndex(activeIndex + 1));
     })();
 
     (function buildGuideToc() {
