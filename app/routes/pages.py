@@ -13,6 +13,7 @@ from app.a8_affiliate import a8_housing_context, a8_travel_context
 from app.affiliate import affiliate_context
 from app.amazon_affiliate import amazon_context
 from app.workbooks import workbook_context
+from app.student_tools import tools_cta_kind
 from app.content_loader import ContentNotFoundError, load_guide_content, load_school_content, load_stay_content
 from app.content_badges import enrich_items
 from app.deps import templates
@@ -127,7 +128,10 @@ async def sitemap():
 
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     add_entry("/", today, "daily", "1.0")
-    static_pages = ["/about", "/guide", "/schools", "/universities", "/contact", "/policy", "/compare"]
+    static_pages = [
+        "/about", "/guide", "/schools", "/universities", "/contact", "/policy", "/compare",
+        "/tools/living-cost", "/tools/school-finder", "/savings",
+    ]
     if SHOW_STAYS_UI:
         static_pages.append("/stays")
     for page in static_pages:
@@ -440,6 +444,8 @@ async def guide_detail(request: Request, slug: str, lang: str = Query("en")):
             "Actionable study-in-Japan guide with practical decisions and student checklists."
         ),
         "faq_json_ld": guide_faq_json_ld(slug, lang),
+        "tools_cta_kind": tools_cta_kind(slug),
+        "tools_cta_slug": slug,
         "cross_site_links": _detail_cross_links(lang, item),
         **inject_family_context(FAMILY_SITE_ID, lang),
         **_guide_affiliate,

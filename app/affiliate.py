@@ -62,6 +62,20 @@ GUIDE_AFFILIATE_MAP: dict[str, tuple[str, str]] = {
     "interview-etiquette": ("面接 対策 本", "book"),
     "internship-types-japan": ("インターンシップ 本", "book"),
     "vocational-school-deepdive": ("専門学校 進路 本", "book"),
+    # Student-life guides that bring most organic traffic (2026-12): match the
+    # reader's next purchase instead of the generic Amazon fallback.
+    "nichi-getsu-discount": ("エコバッグ 保冷 大容量", "shop"),
+    "sunday-monday-discounts-japan": ("エコバッグ 保冷 大容量", "shop"),
+    "supermarket-discounts": ("保存容器 冷凍 セット", "shop"),
+    "gyomu-super-bulk-buy": ("保存容器 冷凍 セット", "shop"),
+    "gyomu-super-budget-recipes": ("一人暮らし 自炊 レシピ本", "book"),
+    "cooking-at-home-vs-bento": ("弁当箱 一段", "shop"),
+    "daiso-kitchen-essentials": ("キッチン用品 セット", "shop"),
+    "jins-zoff-prescription-glasses-guide": ("ブルーライトカット メガネ", "shop"),
+    "akihabara-pc-parts": ("PCパーツ", "shop"),
+    "second-hand-iphones-ios": ("iPhone ケース", "shop"),
+    "earthquake-apps": ("防災セット", "shop"),
+    "essential-safety-apps-japan": ("防災セット", "shop"),
 }
 
 

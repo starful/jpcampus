@@ -18,6 +18,12 @@
 
     {% include 'partials/workbook_box.html' %}
 
+    {% if item_type in ('guide', 'school', 'university') %}
+    {% with tools_strip_from = item_type ~ '_list' %}
+    {% include 'partials/tools_strip.html' %}
+    {% endwith %}
+    {% endif %}
+
     <div class="card-grid">
         {% for item in items %}
         {% if item_type == 'stay' %}
