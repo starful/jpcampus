@@ -139,7 +139,10 @@ async def school_finder(request: Request, lang: str = Query("en")):
         f"Filter {schools} Japanese language schools and universities by intake month, monthly tuition, region and dormitory. Fees from each school's courses."
     )
     regions = [{"key": r["key"], "label": r["kr"] if lk == "kr" else r["en"]} for r in REGIONS]
+    region_names = {r["key"]: r["label"] for r in regions}
+    initial = sorted((i for i in items if i["type"] == "school"), key=lambda i: i["monthly_tuition"])[:30]
     return templates.TemplateResponse(request, "tools_school_finder.html", {
+        "initial_items": [dict(i, region_label=region_names.get(i["region"], "—")) for i in initial],
         "current_lang": lang,
         "lk": lk,
         "ui": ui,
