@@ -258,6 +258,18 @@
 
     <div class="detail-content">{{ content_body | safe }}</div>
 
+    {% if item_type == 'guide' %}
+    {% include 'partials/tools_cta.html' %}
+    {% endif %}
+
+    {% if item_type in ('school', 'university', 'stay') %}
+    <div class="detail-checklist-promo">
+        {% with track_label_preview=item_type ~ '_detail_preview_' ~ current_lang, track_label_workbook=item_type ~ '_detail_workbook_' ~ current_lang %}
+        {% include 'partials/checklist_promo.html' %}
+        {% endwith %}
+    </div>
+    {% endif %}
+
     {# One affiliate place per guide: housing block or Rakuten/Agoda/Amazon. #}
     {% if item_type == 'guide' and show_a8_housing %}
     {% include 'partials/a8_housing_banners.html' %}

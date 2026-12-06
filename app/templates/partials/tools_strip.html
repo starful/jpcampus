@@ -1,0 +1,16 @@
+{# Entry links to the student tools (home + guide list). #}
+<link rel="stylesheet" href="/static/css/tools.css?v=1">
+<nav class="tools-strip" aria-label="{{ '유학생 도구' if current_lang == 'kr' else 'Student tools' }}">
+    <a href="/tools/living-cost?lang={{ current_lang }}" data-track="tools_strip" data-track-label="living_cost_{{ tools_strip_from }}">
+        <strong>{{ '생활비 계산기' if current_lang == 'kr' else 'Living cost calculator' }}</strong>
+        <span>{{ '지역·월세·식비로 한 달 지출 계산' if current_lang == 'kr' else 'Your monthly spend by city, rent and food' }}</span>
+    </a>
+    <a href="/tools/school-finder?lang={{ current_lang }}" data-track="tools_strip" data-track-label="finder_{{ tools_strip_from }}">
+        <strong>{{ '학교 찾기' if current_lang == 'kr' else 'School finder' }}</strong>
+        <span>{{ '입학월·학비·지역·기숙사로 거르기' if current_lang == 'kr' else 'Filter by intake, tuition, region, dorm' }}</span>
+    </a>
+    <a href="/savings?lang={{ current_lang }}" data-track="tools_strip" data-track-label="savings_{{ tools_strip_from }}">
+        <strong>{{ '절약 가이드' if current_lang == 'kr' else 'Save money in Japan' }}</strong>
+        <span>{{ '장보기·포인트·학생 할인 모음' if current_lang == 'kr' else 'Groceries, point cards, student discounts' }}</span>
+    </a>
+</nav>

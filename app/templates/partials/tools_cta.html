@@ -1,0 +1,19 @@
+{# Below-article box linking a guide to the matching student tool. Expects tools_cta_kind. #}
+{% if tools_cta_kind %}
+<link rel="stylesheet" href="/static/css/tools.css?v=1">
+<aside class="tools-cta" aria-label="{{ '관련 도구' if current_lang == 'kr' else 'Related tools' }}">
+    {% if tools_cta_kind == 'living_cost' %}
+    <p>{{ '내 조건으로 계산해 보세요: 지역, 월세, 식비 스타일, 학교를 고르면 한 달 생활비와 학비가 나와요.' if current_lang == 'kr' else 'Run your own numbers: pick a city, rent, food style and school to see your monthly cost and tuition.' }}</p>
+    <div class="tools-cta__links">
+        <a href="/tools/living-cost?lang={{ current_lang }}" data-track="tools_cta" data-track-label="living_cost_from_{{ tools_cta_slug }}">{{ '생활비 계산기' if current_lang == 'kr' else 'Living cost calculator' }}</a>
+        <a href="/tools/school-finder?lang={{ current_lang }}" data-track="tools_cta" data-track-label="finder_from_{{ tools_cta_slug }}">{{ '예산에 맞는 학교 찾기' if current_lang == 'kr' else 'Find a school in budget' }}</a>
+    </div>
+    {% else %}
+    <p>{{ '장보기, 포인트카드, 학생 할인, 휴대폰 요금까지 생활비를 줄이는 가이드를 한곳에 모았어요.' if current_lang == 'kr' else 'All our guides on cutting grocery, phone, transport and everyday costs, in one place.' }}</p>
+    <div class="tools-cta__links">
+        <a href="/savings?lang={{ current_lang }}" data-track="tools_cta" data-track-label="savings_from_{{ tools_cta_slug }}">{{ '절약 가이드 모음' if current_lang == 'kr' else 'Student money-saving guides' }}</a>
+        <a href="/tools/living-cost?lang={{ current_lang }}" data-track="tools_cta" data-track-label="living_cost_from_{{ tools_cta_slug }}">{{ '생활비 계산기' if current_lang == 'kr' else 'Living cost calculator' }}</a>
+    </div>
+    {% endif %}
+</aside>
+{% endif %}
