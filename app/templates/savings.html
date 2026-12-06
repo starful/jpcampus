@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+
+{% block title %}{{ meta_title }}{% endblock %}
+
+{% block head_extra %}
+<link rel="stylesheet" href="/static/css/tools.css?v=1">
+{% endblock %}
+
+{% block content %}
+<div class="content-wrapper tool-page">
+    <nav class="tool-crumbs" aria-label="breadcrumb">
+        <a href="/?lang={{ current_lang }}">JP Campus</a> /
+        <a href="/guide?lang={{ current_lang }}">{{ ui.essential_guides }}</a> /
+        <span>{{ '절약 가이드' if lk == 'kr' else 'Save money' }}</span>
+    </nav>
+
+    <header class="tool-head">
+        <h1>{{ page_title }}</h1>
+        <p class="tool-lede">
+            {% if lk == 'kr' %}
+            일본에서 생활비가 새는 곳은 대부분 식비, 휴대폰, 교통비예요. JP Campus의 절약 가이드 {{ guide_total }}편을 주제별로 모았어요. 먼저 내 한 달 지출이 어느 정도인지 <a href="/tools/living-cost?lang={{ current_lang }}" data-track="tool_link" data-track-label="savings_lede_calc">생활비 계산기</a>로 확인하고, 가장 큰 항목부터 줄여 보세요.
+            {% else %}
+            Most student money in Japan leaks through food, phone bills and transport. Here are all {{ guide_total }} JP Campus money-saving guides, grouped by topic. Check what your month looks like in the <a href="/tools/living-cost?lang={{ current_lang }}" data-track="tool_link" data-track-label="savings_lede_calc">living cost calculator</a> first, then start with your biggest line.
+            {% endif %}
+        </p>
+    </header>
+
+    <nav class="savings-jump" aria-label="{{ '주제' if lk == 'kr' else 'Topics' }}">
+        {% for s in sections %}
+        <a href="#{{ s.key }}"><i class="fa-solid {{ s.icon }}" aria-hidden="true"></i> {{ s.title }}</a>
+        {% endfor %}
+    </nav>
+
+    {% if seasonal %}
+    <section class="savings-season" aria-labelledby="season-title">
+        <h2 id="season-title">{{ month_label }}{{ '에 보면 좋은 글' if lk == 'kr' else ' in Japan: worth reading now' }}</h2>
+        <ul>
+            {% for g in seasonal %}
+            <li><a href="{{ g.link }}" data-track="savings_guide" data-track-label="season_{{ g.link }}">{{ g.title }}</a></li>
+            {% endfor %}
+        </ul>
+    </section>
+    {% endif %}
+
+    {% for s in sections %}
+    <section class="savings-section" id="{{ s.key }}" aria-labelledby="sec-{{ s.key }}">
+        <h2 id="sec-{{ s.key }}"><i class="fa-solid {{ s.icon }}" aria-hidden="true"></i> {{ s.title }}</h2>
+        <ul class="savings-list">
+            {% for g in s.guides %}
+            <li>
+                <a href="{{ g.link }}" data-track="savings_guide" data-track-label="{{ s.key }}_{{ g.link }}">
+                    <strong>{{ g.title }}</strong>
+                    {% if g.description %}<span>{{ g.description|truncate(140) }}</span>{% endif %}
+                </a>
+            </li>
+            {% endfor %}
+        </ul>
+    </section>
+    {% endfor %}
+
+    <section class="tool-section tool-next">
+        <h2>{{ '숫자로 확인하기' if lk == 'kr' else 'Check the numbers' }}</h2>
+        <ul class="tool-links">
+            <li><a href="/tools/living-cost?lang={{ current_lang }}" data-track="tool_link" data-track-label="savings_to_calc">{{ '생활비 계산기' if lk == 'kr' else 'Living cost calculator' }}</a> — {{ '지역·월세·식비 스타일별 한 달 지출' if lk == 'kr' else 'monthly spend by city, rent and food style' }}</li>
+            <li><a href="/tools/school-finder?lang={{ current_lang }}" data-track="tool_link" data-track-label="savings_to_finder">{{ '학교 찾기' if lk == 'kr' else 'School finder' }}</a> — {{ '학비가 낮은 학교를 지역별로' if lk == 'kr' else 'lower-tuition schools by region' }}</li>
+        </ul>
+    </section>
+</div>
+{% endblock %}
