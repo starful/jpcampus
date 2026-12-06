@@ -93,17 +93,22 @@ def region_label(key: str | None, lang: str) -> str:
     return "—"
 
 
-_MONTHS_RE = re.compile(r"(\d+)\s*-?\s*(?:ヶ月|か月|カ月|ケ月|ヵ月|months?)", re.IGNORECASE)
-_HALF_YEAR_RE = re.compile(r"(\d+)\.5\s*(?:年|years?)", re.IGNORECASE)
-_YEARS_RE = re.compile(r"(\d+)\s*-?\s*(?:年|years?)", re.IGNORECASE)
+_MONTHS_RE = re.compile(r"(?<![\d.])(\d+)\s*-?\s*(?:ヶ月|か月|カ月|ケ月|ヵ月|months?)", re.IGNORECASE)
+_YEARS_RE = re.compile(r"(?<![\d.])(\d+)\s*-?\s*(?:年|years?)", re.IGNORECASE)
+# 「1.5年」= 1 year 6 months; schools write 1 year 3/6/9 months as 「1.3年」「1.6年」「1.9年」.
+_DECIMAL_YEARS_RE = re.compile(r"(?<![\d.])(\d+)\.(\d)\s*(?:年|years?)", re.IGNORECASE)
+_DECIMAL_MONTHS = {"5": 6, "3": 3, "6": 6, "9": 9}
 
 
 def course_months(course_name: str) -> int | None:
-    """Course length in months parsed from names like 本科進学1年6ヶ月コース."""
+    """Course length in months parsed from names like 本科進学1年6ヶ月コース or 進学1.9年コース."""
     name = course_name or ""
-    half = _HALF_YEAR_RE.search(name)
-    if half:
-        return int(half.group(1)) * 12 + 6
+    dec = _DECIMAL_YEARS_RE.search(name)
+    if dec:
+        extra = _DECIMAL_MONTHS.get(dec.group(2))
+        if extra is None:
+            return None
+        return int(dec.group(1)) * 12 + extra
     years = _YEARS_RE.search(name)
     months = _MONTHS_RE.search(name)
     total = 0
