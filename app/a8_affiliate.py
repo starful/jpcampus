@@ -8,6 +8,7 @@ from __future__ import annotations
 import os
 from typing import Any, Literal
 
+from app.config import env_flag
 from app.i18n import is_kr_lang
 
 try:
@@ -125,12 +126,11 @@ AGODA_A8 = {
 
 
 def _enabled() -> bool:
-    return os.getenv("A8_HOUSING_ENABLED", "1").strip().lower() in (
-        "1",
-        "true",
-        "yes",
-        "on",
-    )
+    return env_flag("A8_HOUSING_ENABLED", "1")
+
+
+def _guide_key(guide_slug: str) -> str:
+    return (guide_slug or "").removesuffix("_kr").removeprefix("guide_")
 
 
 def _is_oakhouse_stay(stay_id: str = "", operator: str = "") -> bool:
@@ -217,7 +217,7 @@ def a8_housing_context(
         return _empty()
 
     is_kr = is_kr_lang(lang)
-    guide_key = (guide_slug or "").removesuffix("_kr").removeprefix("guide_")
+    guide_key = _guide_key(guide_slug)
     show_oakhouse = False
 
     if page_kind == "stays_list":
@@ -310,7 +310,7 @@ def a8_travel_context(
         return empty
 
     is_kr = is_kr_lang(lang)
-    guide_key = (guide_slug or "").removesuffix("_kr").removeprefix("guide_")
+    guide_key = _guide_key(guide_slug)
     kind = (item_type or "guide").strip().lower()
 
     if kind == "stay" or page_kind == "stay_detail":

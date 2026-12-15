@@ -19,6 +19,8 @@ from tqdm import tqdm
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import CONTENT_DIR, LOG_DIR, clean_json_response, setup_gemini, setup_logging  # noqa: E402
+from common import append_history as _append_history  # noqa: E402
+from common import load_history_set  # noqa: E402
 from content_quality import ENTITY_QUALITY_PROMPT_RULES, assert_quality  # noqa: E402
 
 setup_logging("school_regen.log")
@@ -32,14 +34,11 @@ LIMIT = int(os.getenv("SCHOOL_REGEN_LIMIT", "0"))  # 0 = all
 
 
 def load_history() -> set[str]:
-    if not HISTORY_FILE.exists():
-        return set()
-    return {line.strip() for line in HISTORY_FILE.read_text(encoding="utf-8").splitlines() if line.strip()}
+    return load_history_set(HISTORY_FILE)
 
 
 def append_history(school_id: str) -> None:
-    with open(HISTORY_FILE, "a", encoding="utf-8") as f:
-        f.write(f"{school_id}\n")
+    _append_history(HISTORY_FILE, school_id)
 
 
 def build_prompt(meta: dict) -> str:

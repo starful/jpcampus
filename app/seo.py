@@ -124,29 +124,33 @@ def apply_guide_serp_overrides(slug: str, lang: str, item: dict) -> tuple[str, s
     return ov.get("title", item.get("title", "")), ov.get("description", item.get("description", ""))
 
 
+def faq_json_ld_payload(rows: list[tuple[str, str]]) -> str:
+    """Serialize [(question, answer), ...] rows as FAQPage JSON-LD."""
+    entities = [
+        {
+            "@type": "Question",
+            "name": q,
+            "acceptedAnswer": {"@type": "Answer", "text": a},
+        }
+        for q, a in rows
+    ]
+    payload = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": entities}
+    return json.dumps(payload, ensure_ascii=False)
+
+
 def guide_faq_json_ld(slug: str, lang: str) -> str | None:
     if slug in high_ctr_slugs():
         return None
     rows = faq_rows(slug, _guide_lang_key(lang))
     if not rows:
         return None
-    entities = []
-    for q, a in rows:
-        entities.append(
-            {
-                "@type": "Question",
-                "name": q,
-                "acceptedAnswer": {"@type": "Answer", "text": a},
-            }
-        )
-    payload = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": entities}
-    return json.dumps(payload, ensure_ascii=False)
+    return faq_json_ld_payload(rows)
 
 
 def stay_faq_json_ld(item: dict) -> str | None:
     """Build FAQPage JSON-LD from stay frontmatter `faq` list [{q,a}, ...]."""
     rows = item.get("faq") or []
-    entities = []
+    pairs = []
     for row in rows:
         if not isinstance(row, dict):
             continue
@@ -154,14 +158,7 @@ def stay_faq_json_ld(item: dict) -> str | None:
         a = (row.get("a") or row.get("answer") or "").strip()
         if not q or not a:
             continue
-        entities.append(
-            {
-                "@type": "Question",
-                "name": q,
-                "acceptedAnswer": {"@type": "Answer", "text": a},
-            }
-        )
-    if not entities:
+        pairs.append((q, a))
+    if not pairs:
         return None
-    payload = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": entities}
-    return json.dumps(payload, ensure_ascii=False)
+    return faq_json_ld_payload(pairs)

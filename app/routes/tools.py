@@ -8,7 +8,7 @@ from fastapi import APIRouter, Query, Request
 from fastapi.responses import HTMLResponse
 
 from app.deps import templates
-from app.seo import build_meta_description, build_meta_title, seo_url_context
+from app.seo import build_meta_description, build_meta_title, faq_json_ld_payload, seo_url_context
 from app.student_tools import (
     FIXED_ITEMS,
     FOOD_STYLES,
@@ -34,17 +34,6 @@ def _lang(lang: str) -> str:
 def _json(data) -> str:
     # Safe inside <script type="application/json">.
     return json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
-
-
-def _faq_json_ld(rows: list[tuple[str, str]]) -> str:
-    return json.dumps({
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
-            for q, a in rows
-        ],
-    }, ensure_ascii=False)
 
 
 def _living_cost_faq(lang: str) -> list[tuple[str, str]]:
@@ -118,7 +107,7 @@ async def living_cost(request: Request, lang: str = Query("en")):
         "school_count": len(tuition_catalog()),
         "source": JASSO_SOURCE,
         "faq": faq,
-        "faq_json_ld": _faq_json_ld(faq),
+        "faq_json_ld": faq_json_ld_payload(faq),
     })
 
 

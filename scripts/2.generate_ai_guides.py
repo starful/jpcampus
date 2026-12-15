@@ -8,6 +8,7 @@ import sys
 from tqdm import tqdm
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from common import setup_logging, setup_gemini, clean_json_response, DATA_DIR, CONTENT_DIR, LOG_DIR
+from common import load_history_set, append_history as _append_history
 from content_quality import (
     GUIDE_QUALITY_PROMPT_RULES,
     assert_quality,
@@ -52,14 +53,10 @@ THUMBNAILS = {
 }
 
 def load_history():
-    if not os.path.exists(HISTORY_FILE): return set()
-    with open(HISTORY_FILE, "r", encoding="utf-8") as f:
-        return set(line.strip() for line in f)
+    return load_history_set(HISTORY_FILE)
 
 def append_history(slug):
-    # 멀티스레드 환경에서 파일 쓰기 시 안전을 위해 간단한 에러 방지
-    with open(HISTORY_FILE, "a", encoding="utf-8") as f:
-        f.write(f"{slug}\n")
+    _append_history(HISTORY_FILE, slug)
 
 def get_thumbnail(category):
     if not category: return THUMBNAILS["default"]

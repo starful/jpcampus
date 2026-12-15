@@ -34,6 +34,19 @@ def setup_gemini():
     return setup_claude_model()
 
 
+def load_history_set(history_file) -> set[str]:
+    """Read a newline-delimited "already processed" history file into a set."""
+    if not os.path.exists(history_file):
+        return set()
+    with open(history_file, "r", encoding="utf-8") as f:
+        return {line.strip() for line in f if line.strip()}
+
+
+def append_history(history_file, value: str) -> None:
+    with open(history_file, "a", encoding="utf-8") as f:
+        f.write(f"{value}\n")
+
+
 def clean_json_response(text):
     text = text.replace("```json", "").replace("```markdown", "").replace("```", "").strip()
 
