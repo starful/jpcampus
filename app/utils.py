@@ -1,4 +1,3 @@
-# app/utils.py
 import json
 import math
 import os

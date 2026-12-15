@@ -1,4 +1,3 @@
-# app/reactions.py
 import os
 from fastapi import APIRouter, Request, HTTPException
 import firebase_admin
