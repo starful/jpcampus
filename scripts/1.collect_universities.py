@@ -8,6 +8,7 @@ import requests
 from tqdm import tqdm
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from common import setup_logging, setup_gemini, clean_json_response, DATA_DIR, CONTENT_DIR, LOG_DIR
+from common import load_history_set, append_history as _append_history
 from content_quality import (
     ENTITY_QUALITY_PROMPT_RULES,
     assert_quality,
@@ -33,13 +34,10 @@ GOOGLE_MAPS_API_KEY = os.getenv("GOOGLE_MAPS_API_KEY")
 if not os.path.exists(OUTPUT_DIR): os.makedirs(OUTPUT_DIR)
 
 def load_history():
-    if not os.path.exists(HISTORY_FILE): return set()
-    with open(HISTORY_FILE, "r", encoding="utf-8") as f:
-        return set(line.strip() for line in f)
+    return load_history_set(HISTORY_FILE)
 
 def append_history(name):
-    with open(HISTORY_FILE, "a", encoding="utf-8") as f:
-        f.write(f"{name}\n")
+    _append_history(HISTORY_FILE, name)
 
 def get_google_coordinates(address):
     if not address: return {"lat": 35.6812, "lng": 139.7671}

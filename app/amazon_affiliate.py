@@ -6,6 +6,7 @@ import os
 from typing import Any
 from urllib.parse import quote
 
+from app.config import env_flag
 from app.i18n import is_kr_lang
 
 AMAZON_TAG = os.getenv("AMAZON_JP_TAG", "starful06-22")
@@ -52,8 +53,7 @@ def amazon_context(
     """Amazon CTA for guides/schools. Always secondary: placed below the article,
     never replacing Oakhouse (``oakhouse_primary``) or an already-shown Rakuten box.
     """
-    raw = os.getenv("AFFILIATE_JPCAMPUS_AMAZON_ENABLED", "1")
-    if raw.strip().lower() not in ("1", "true", "yes", "on"):
+    if not env_flag("AFFILIATE_JPCAMPUS_AMAZON_ENABLED", "1"):
         return _hidden()
     kind = (item_type or "guide").strip().lower()
     if kind not in ("guide", "school", "university"):

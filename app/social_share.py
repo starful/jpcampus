@@ -8,6 +8,7 @@ import urllib.request
 from functools import lru_cache
 from urllib.parse import quote, urlencode, urlparse
 
+from app.config import env_flag
 from app.content_loader import ContentNotFoundError, load_guide_content, load_school_content
 from app.utils import STATIC_DIR, assign_thumbnails, resolve_guide_thumbnail
 
@@ -15,10 +16,8 @@ SOCIAL_CARD_VERSION = "2"
 _FETCH_UA = "JPCampus/1.0 (+https://jpcampus.net)"
 # Request-path remote fetch was hanging Cloud Run (Unsplash timeouts starve uvicorn).
 # Default off — serve static/prebuilt or a local placeholder. Build scripts can enable.
-SOCIAL_REMOTE_FETCH = os.getenv("JPCAMPUS_SOCIAL_REMOTE_FETCH", "0").strip().lower() in (
-    "1",
-    "true",
-    "yes",
+SOCIAL_REMOTE_FETCH = env_flag(
+    "JPCAMPUS_SOCIAL_REMOTE_FETCH", "0", truthy=("1", "true", "yes")
 )
 SOCIAL_FETCH_TIMEOUT = float(os.getenv("JPCAMPUS_SOCIAL_FETCH_TIMEOUT", "2.5"))
 

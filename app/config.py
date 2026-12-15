@@ -10,6 +10,12 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
+
+def env_flag(name: str, default: str = "0", *, truthy: tuple[str, ...] = ("1", "true", "yes", "on")) -> bool:
+    """Parse a boolean-ish env var the way this codebase's feature flags do."""
+    return os.getenv(name, default).strip().lower() in truthy
+
+
 FAMILY_SITE_ID = "jpcampus"
 BASE_DIR = Path(__file__).resolve().parent
 REDIRECT_MAP_PATH = BASE_DIR / "redirects.json"
@@ -24,7 +30,7 @@ GA_MEASUREMENT_ID = os.getenv("GA_MEASUREMENT_ID", "G-EDJL0618LL")
 ADSENSE_CLIENT_ID = os.getenv("ADSENSE_CLIENT_ID", "ca-pub-8780435268193938")
 
 # Stay map/cards/nearby UI (seed + /stay/{id} kept; set true to re-enable)
-SHOW_STAYS_UI = os.getenv("SHOW_STAYS_UI", "0").strip().lower() in {"1", "true", "yes", "on"}
+SHOW_STAYS_UI = env_flag("SHOW_STAYS_UI", "0")
 
 # Pre-slug school IDs from older crawls (GSC 404s): /school/L002, /school/B810, /school/5028
 _LEGACY_SCHOOL_CODE_RE = re.compile(r"^/school/(?:[A-Z]\d+|\d+)$")
