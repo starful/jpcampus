@@ -4,7 +4,6 @@ from __future__ import annotations
 import io
 import os
 import re
-import urllib.error
 import urllib.request
 from functools import lru_cache
 from urllib.parse import quote, urlencode, urlparse
@@ -169,8 +168,6 @@ def resolve_social_jpeg(source_url: str, *, allow_remote: bool | None = None) ->
     if use_remote and source_url:
         try:
             return fetch_social_jpeg(source_url)
-        except (urllib.error.URLError, TimeoutError, ValueError, OSError):
-            pass
         except Exception:
             pass
     return placeholder_social_jpeg()

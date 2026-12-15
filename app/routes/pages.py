@@ -360,7 +360,6 @@ async def read_stay_detail(request: Request, stay_id: str, lang: str = Query("en
     ctx = share_context(DOMAIN, "stay", stay_id, share_title, lang)
 
     stay_type = item.get("stay_type", "guesthouse")
-    basic = item.get("basic_info") or {}
     stay_operator = basic.get("operator", "")
     ui = get_ui_text(lang)
     stay_type_label = ui.get(f"stay_type_{stay_type}", stay_type)
