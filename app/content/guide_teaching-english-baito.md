@@ -18,7 +18,7 @@ Welcome to Japan! As an international student, navigating life in a new country 
 
 While Japan is a wonderful place to live, managing your tuition, rent, and daily expenses can be challenging. Fortunately, international students have a highly lucrative and flexible employment option at their disposal: **teaching English part-time**.
 
-Unlike typical part-time jobs (*arubaito*) in convenience stores or restaurants, which usually pay the minimum wage of around 1,000 to 1,110 yen per hour, English teaching jobs in Japan typically offer premium hourly rates ranging from **2,000 to 3,000 yen**. 
+Unlike typical part-time jobs (*arubaito*) in convenience stores or restaurants, which often pay close to the minimum wage (¥1,280 an hour in Tokyo and ¥1,231 in Osaka [from October 1, 2026](https://www.mhlw.go.jp/content/11200000/001753404.pdf)), English teaching jobs in Japan typically offer premium hourly rates ranging from **2,000 to 3,000 yen**. 
 
 In this comprehensive guide, we will break down the two main avenues for student teachers: working for an **Eikaiwa** (English conversation school) and offering **private tutoring** through specialized matching apps. Let’s explore which option best fits your lifestyle, schedule, and goals!
 
@@ -56,7 +56,7 @@ Getting hired at an Eikaiwa involves a formal application, an interview, and a s
 
 ## 3. Option B: Private Tutoring & Matching Apps
 
-If you value complete control over your schedule, private tutoring is the path for you. Instead of working for a school, you act as an independent freelancer, matching directly with students who want personalized lessons.
+If you value complete control over your schedule, private tutoring is the path for you. Instead of working for a school, you act as an independent freelancer, matching directly with students who want personalized lessons. Before you start, ask your school or the immigration office whether your work permission covers freelance work. The general 28-hour permission is designed for jobs where your working hours can be confirmed, and some self-employed work needs separate permission.
 
 ### How It Works
 Most private tutors find clients through online matching platforms like Hello-Sensei, Flamingo, or MyTeacher. You create an online profile detailing your background, hobbies, teaching style, and availability. Students browse these profiles and contact you directly to book a lesson.
