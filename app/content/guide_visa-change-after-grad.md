@@ -85,7 +85,17 @@ You (or a designated proxy, such as an immigration lawyer/gyoseishoshi, or in so
 - **Osaka residents:** Osaka Regional Immigration Bureau
 - **Nagoya, Fukuoka, Sapporo, Sendai, Hiroshima, Takamatsu:** Each has its own regional bureau — check jurisdiction based on your registered residence, not your university location
 
-**Fees:** The application itself is free to submit. However, upon **approval**, you must pay a **¥4,000 revenue stamp fee** (shūnyū inshi) at the time you collect your new residence card. Bring exact cash, as stamps are typically purchased at a kiosk inside or near the immigration building.
+**Fees:** You pay nothing when you apply, only when the change is approved. Since October 1, 2026, the fee depends on the period of stay you are given.
+
+| Period granted | Applied at the counter | Applied online |
+|---|---|---|
+| 3 months or less | ¥10,000 | ¥10,000 |
+| Over 3 months, up to 6 months | ¥18,000 | ¥15,000 |
+| Over 6 months, under 1 year | ¥25,000 | ¥21,000 |
+| 1 year | ¥33,000 | ¥27,000 |
+| Over 1 year, under 3 years | ¥48,000 | ¥42,000 |
+
+Longer periods cost more. If you apply at the counter, you pay with revenue stamps (shūnyū inshi), which are sold for cash only. Buy them at a large post office before you collect your card, because shops inside immigration offices may run out. If you apply online, you pay at a convenience store or by bank, with a small payment charge on top. Applications accepted by September 30, 2026 keep the old fee. Source: [Immigration Services Agency](https://www.moj.go.jp/isa/01_00644.html), checked on December 30, 2026.
 
 **A note on part-time work permission:** While your application is pending, you remain on your Student visa. If you need to continue part-time work (arubaito) during this waiting period, make sure your "Permission to Engage in Activity Other Than That Permitted" (shikakugai katsudo) is still valid — otherwise, working beyond your student status limits (28 hours/week) even while waiting for approval is a violation.
 
