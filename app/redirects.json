@@ -120,5 +120,6 @@
   "/school/univ_waseda-university": "/universities",
   "/school/univ_yamagata-university-international-student-guide": "/universities",
   "/school/univ_yokohama-national-university": "/universities",
-  "/school/school_nagoya-university": "/universities"
+  "/school/school_nagoya-university": "/universities",
+  "/guide/nara-language-schools": "/schools"
 }
