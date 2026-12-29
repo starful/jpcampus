@@ -20,7 +20,7 @@
 ### Download These 3 Apps Now
 
 1. **Yurekuru Call** — Counts down seconds to earthquake impact (5-30s warning) via JMA system
-2. **Safety Tips** (NHK) — Alerts + shelter maps in English/Chinese
+2. **Safety tips** (made under the Japan Tourism Agency) — Alerts and evacuation advice in 15 languages
 3. **Tenki.jp** — Tsunami, weather, landslide warnings
 
 All free. Enable notifications. Test locations on first install.
@@ -85,7 +85,7 @@ To help you decide which apps to prioritize, here is a comparison of their prima
 | App Name | Primary Focus | Multi-language? | Best For... |
 | :--- | :--- | :--- | :--- |
 | **Yurekuru Call** | Earthquake Warnings | Yes (Basic English) | Early warnings and countdowns. |
-| **Safety tips** | General Disasters | Yes (14+ languages) | Step-by-step instructions for non-Japanese speakers. |
+| **Safety tips** | General Disasters | Yes (15 languages, including Japanese) | Step-by-step instructions for non-Japanese speakers. |
 | **NERV** | Comprehensive Weather/Seismic | Yes (English/Japanese) | Fast, detailed maps and flood/rain data. |
 | **NHK World-Japan** | News & Live Updates | Yes (English) | Live video streaming and expert analysis. |
 | **Yahoo! Disaster Prevention** | Everything | No (Mostly Japanese) | Detailed local maps for those with higher JP levels. |

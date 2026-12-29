@@ -49,7 +49,7 @@ The number one rule of gakuwari is simple: **Always carry your physical student 
 If you are a new arrival and your school hasn't issued your ID card yet, you can sometimes use your "Certificate of Enrollment" (*Zaigaku Shomeisho*), but this is cumbersome. It is best to wait until you have the official card. Once you have it, check if it has a magnetic strip or a chip, and ensure your photo is clear.
 
 ### The "Gakuwari-sho" (The Special Certificate)
-For certain major discounts—specifically long-distance travel on the Japan Railways (JR) lines—simply showing your ID card isn't enough. You will need a specific paper certificate called a *Gakusei Ryokou Kougei Kaisha Teishutsuyou Tesuryou* (Student Travel Discount Certificate). You can usually obtain these for free from an automated machine at your university's administration office.
+For certain major discounts—specifically long-distance travel on the Japan Railways (JR) lines—simply showing your ID card isn't enough. You will need a specific paper certificate called a *Gakusei Seito Ryokaku Unchin Waribikisho* (学生生徒旅客運賃割引証), or *Gakuwari-sho* for short. You can usually obtain these for free from an automated machine at your university's administration office.
 
 | Document Type | Purpose | Where to Get It |
 | :--- | :--- | :--- |
