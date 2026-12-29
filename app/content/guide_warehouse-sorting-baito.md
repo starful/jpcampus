@@ -43,35 +43,35 @@ The greatest appeal of these positions is the low barrier to entry regarding Jap
 
 In Japan, the Labor Standards Act (労働基準法) mandates that any work performed between **10:00 PM and 5:00 AM** must receive a **25% wage premium** (known as *Yakan Wariate* / 夜間割増). Because logistics centers operate continuously through the night, these shifts are readily available and highly sought after.
 
-If your base daytime wage at a warehouse in Tokyo is ¥1,200 per hour, your hourly rate automatically jumps to **¥1,500 per hour** after 10:00 PM. 
+If your daytime wage at a warehouse in Tokyo is ¥1,280 per hour, your rate becomes **¥1,600 per hour** after 10:00 PM. 
 
 ### Understanding Regional Wage Differences
 Minimum wages and average hourly rates vary significantly by prefecture in Japan. Major metropolitan areas like Tokyo, Kanagawa, and Osaka offer the highest base rates, while regional cities have slightly lower scales but lower costs of living.
 
-Below is a comparative breakdown of standard daytime and nighttime logistics wages across different Japanese cities:
+The table shows the **minimum wage** in five prefectures and what it becomes with the 25% night premium. Employers can pay more but not less.
 
-| Prefecture / City | Average Base Wage (Daytime) | Night Shift Wage (10:00 PM – 5:00 AM) | Est. Weekly Earnings (28-Hour Limit) |
+| Prefecture | Minimum wage | At night (10:00 PM – 5:00 AM), at least | In force from |
 | :--- | :--- | :--- | :--- |
-| **Tokyo** (e.g., Ota-ku, Koto-ku hubs) | ¥1,250 / hour | **¥1,563 / hour** | ¥38,000 – ¥43,000 |
-| **Kanagawa** (Yokohama / Kawasaki) | ¥1,200 / hour | **¥1,500 / hour** | ¥36,000 – ¥41,000 |
-| **Osaka** (Nanko / Bay Area hubs) | ¥1,150 / hour | **¥1,438 / hour** | ¥34,000 – ¥39,000 |
-| **Aichi** (Nagoya and surrounds) | ¥1,100 / hour | **¥1,375 / hour** | ¥32,000 – ¥37,000 |
-| **Fukuoka** (Hakata / suburban hubs) | ¥1,000 / hour | **¥1,250 / hour** | ¥29,000 – ¥33,000 |
+| **Tokyo** | ¥1,280 | **¥1,600** | October 1, 2026 |
+| **Kanagawa** | ¥1,279 | **¥1,599** | October 1, 2026 |
+| **Osaka** | ¥1,231 | **¥1,539** | October 1, 2026 |
+| **Aichi** | ¥1,195 | **¥1,494** | October 1, 2026 |
+| **Fukuoka** | ¥1,114 | **¥1,393** | October 4, 2026 |
 
-*Note: These figures are estimates based on standard 2024 market rates. Many premium locations offer even higher signing bonuses during peak seasons like July (Chugen gift season) and December (Oseibo/New Year season).*
+Source: [Ministry of Health, Labour and Welfare, 2026 minimum wages (PDF, Japanese)](https://www.mhlw.go.jp/content/11200000/001753404.pdf), checked on December 30, 2026. Minimum wages usually change every autumn.
 
 ### Calculating Your Earnings Under the 28-Hour Rule
 As a student visa holder in Japan, you are legally restricted to working a maximum of **28 hours per week** (up to 40 hours per week during official university summer/winter vacations). 
 
-Let's look at a realistic scenario for a student working in Kanagawa (Yokohama area) doing three 8-hour night shifts per week (totaling 24 hours):
+Let's look at a realistic scenario for a student earning the minimum wage in Kanagawa (Yokohama area) and doing three 8-hour night shifts per week (totaling 24 hours):
 *   **Shift Structure:** 10:00 PM to 7:00 AM (with a 1-hour unpaid break, usually around 2:00 AM).
-*   **Hours paid at premium rate (10 PM – 5 AM minus break):** 6 hours × ¥1,500 = ¥9,000
-*   **Hours paid at base rate (5 AM – 7 AM):** 2 hours × ¥1,200 = ¥2,400
-*   **Total per shift:** ¥11,400
-*   **Weekly income (3 shifts):** **¥34,200**
-*   **Monthly income (4 weeks):** **¥136,800**
+*   **Hours paid at premium rate (10 PM – 5 AM minus break):** 6 hours × ¥1,599 = about ¥9,590
+*   **Hours paid at base rate (5 AM – 7 AM):** 2 hours × ¥1,279 = about ¥2,560
+*   **Total per shift:** about ¥12,150
+*   **Weekly income (3 shifts):** **about ¥36,450**
+*   **Monthly income (4 weeks):** **about ¥145,800** before tax
 
-This monthly income of over ¥130,000 is more than enough to cover rent, utilities, food, and basic recreational expenses in most Japanese cities, leaving you with 4 days a week completely free to focus entirely on your academic studies.
+Whether this covers your living costs depends on your rent and city, and it does not cover tuition. Three nights a week also takes a lot out of you, so check that you can still attend class.
 
 ---
 
@@ -168,6 +168,6 @@ Physical injury will immediately halt your ability to earn money and study.
 *   **Footwear Upgrades:** If your warehouse allows you to wear your own shoes, buy high-quality, cushioned athletic shoes and insert specialized gel insoles. This single purchase will prevent severe lower back and foot pain.
 
 ### 3. Keep an Eye on Tax Barriers
-In Japan, if your annual income exceeds **¥1,030,000**, you become liable for income tax, and if you are a dependent of a resident in Japan, it might affect their tax status. Keep track of your monthly pay slips to ensure you stay within your desired tax and visa compliance thresholds.
+For 2026, a tax resident whose only income is pay owes no national income tax up to **¥1,780,000** a year. Resident tax starts at a lower amount that differs by city. If a family member in Japan supports you, their own deduction has a separate limit. See our [part-time job tax guide](/guide/part-time-tax?lang=en), and keep your pay slips.
 
 With excellent night-shift rates, minimal language barriers, and highly flexible shift scheduling, logistics jobs provide international students in Japan with a reliable, high-yield path to financial independence. By managing your sleep schedule, utilizing the 25% night shift premium, and maintaining physical safety, you can successfully fund your Japanese academic journey while gaining unique, firsthand experience in one of the world's most sophisticated supply chains.

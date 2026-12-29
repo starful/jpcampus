@@ -36,7 +36,7 @@ You must register for the NHI within **14 days of arriving in Japan** or moving 
 3. Present your Residence Card (*Zairyu Card*) and passport.
 4. Fill out the registration form (English assistance or translation guides are usually available).
 
-Once registered, your health insurance card (*Hokensho*) will be mailed to your address or handed to you directly. Always carry this card with you; it is your ticket to affordable medical care.
+Japan stopped issuing new health insurance cards (*Hokensho*) in December 2024. Register your My Number Card as your insurance card, or use the free eligibility certificate (*Shikaku Kakuninsho*, 資格確認書) your city sends you. Always carry one of them with you.
 
 ### How Much Does It Cost?
 The monthly insurance premium is calculated based on your previous year's income in Japan. As a newly arrived international student with little to no Japanese income, you are eligible for a substantial student discount. 
@@ -68,13 +68,13 @@ The Japanese medical system functions differently from systems in Western countr
 
 When you feel unwell, select a local clinic specializing in your symptoms. Many clinics operate on a walk-in basis, though some offer online appointments.
 
-**Clinic visit flow:** arrive → submit health insurance card → fill out medical questionnaire → doctor consultation/exam → pay 30% co-pay at reception → pick up prescription at a nearby pharmacy.
+**Clinic visit flow:** arrive → show My Number Card or eligibility certificate → fill out medical questionnaire → doctor consultation/exam → pay 30% co-pay at reception → pick up prescription at a nearby pharmacy.
 
-1.  **Reception (Uketsuke):** Walk up to the reception desk and hand over your NHI card (*Hokensho*). If it is your first visit, say: *"Hajimete desu"* (It is my first time here).
+1.  **Reception (Uketsuke):** Walk up to the reception desk and use your registered My Number Card or hand over your eligibility certificate. If it is your first visit, say: *"Hajimete desu"* (It is my first time here).
 2.  **Medical Questionnaire (Shinsatsushogaki):** You will be given a clipboard to fill out your medical history, current symptoms, and allergy details. Many clinics in major cities provide English forms. (Tip: Keep a translation app handy on your phone to translate kanji characters).
 3.  **Consultation (Shinsatsu):** The doctor will examine you. Japanese doctors are highly professional, though their English proficiency can vary. Don't hesitate to use simple terms or translation apps to convey your symptoms clearly.
 4.  **Payment (Keisan):** Return to the waiting area. When your name is called, pay your 30% co-pay. You will receive a receipt and a paper prescription (*Shohōsen*) if the doctor prescribed any medicine.
-5.  **Pharmacy (Yakkyoku):** Walk to a nearby dispensing pharmacy (usually located right next door or across the street from the clinic). Hand them your prescription and your NHI card. They will prepare your medication, explain how to take it, and charge you the discounted 30% rate.
+5.  **Pharmacy (Yakkyoku):** Walk to a nearby dispensing pharmacy (usually located right next door or across the street from the clinic). Hand them your prescription and show the same card or certificate. They will prepare your medication, explain how to take it, and charge you the discounted 30% rate.
 
 ---
 
@@ -143,6 +143,6 @@ If you feel overwhelmed, anxious, or depressed, do not hesitate to seek help:
 
 ## Staying Healthy and Happy in Japan
 
-Navigating the healthcare system in Japan is much simpler than it seems once you understand the basic structures. By registering for your National Health Insurance card promptly, finding a trusted local clinic, and keeping a few essential Japanese phrases handy, you can protect both your physical health and your wallet. 
+Navigating the healthcare system in Japan is much simpler than it seems once you understand the basic structures. By joining National Health Insurance promptly, finding a trusted local clinic, and keeping a few essential Japanese phrases handy, you can protect both your physical health and your wallet. 
 
 Take care of yourself, lean on your university's support systems when needed, and enjoy every single moment of your unforgettable student journey in Japan!

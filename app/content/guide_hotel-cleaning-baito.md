@@ -68,31 +68,31 @@ The biggest challenge of this job is the time limit. On average, you are expecte
 
 ## 3. The Financial Payoff: Wages and Hours compared
 
-Because the work is physically demanding and time-sensitive, hotels pay higher wages compared to other common student jobs. In major cities like Tokyo, Osaka, and Kyoto, the hourly rate for hotel cleaning often starts well above the minimum wage.
+Because the work is physically demanding and time-sensitive, some hotels pay more than other common student jobs. Check the job ad, because pay differs by hotel and area.
 
 Let’s look at how hotel cleaning compares to other typical part-time jobs for international students.
 
 ### Job Comparison Table
 
-| Job Category | Average Hourly Wage (Tokyo Area) | Required Japanese Level | Physical Intensity | Customer Interaction |
+| Job Category | Hourly Wage in Tokyo | Required Japanese Level | Physical Intensity | Customer Interaction |
 | :--- | :--- | :--- | :--- | :--- |
-| **Hotel Room Cleaning** | **¥1,150 – ¥1,400** | **Beginner (N5 - None)** | **Very High** | **None** |
-| Convenience Store (Day) | ¥1,113 – ¥1,150 | Intermediate (N3 - N2) | Low to Medium | High |
-| Fast Food / Restaurant | ¥1,113 – ¥1,200 | Intermediate (N3) | Medium | High |
-| English Teaching / Tutoring | ¥1,500 – ¥3,000 | Native / Fluent English | Low | High |
+| **Hotel Room Cleaning** | **¥1,280 or more** | **Beginner (N5 - None)** | **Very High** | **None** |
+| Convenience Store (Day) | ¥1,280 or more | Intermediate (N3 - N2) | Low to Medium | High |
+| Fast Food / Restaurant | ¥1,280 or more | Intermediate (N3) | Medium | High |
+| English Teaching / Tutoring | Often higher, depends on the school | Native / Fluent English | Low | High |
 
-As you can see, for a student who does not speak advanced Japanese, room cleaning offers a significantly higher starting wage than working at a convenience store or restaurant.
+No employer in Tokyo can pay less than ¥1,280 an hour, the [minimum wage since October 1, 2026](https://www.mhlw.go.jp/content/11200000/001753404.pdf). It is ¥1,231 in Osaka and ¥1,180 in Kyoto. Compare the wage in each job ad with these figures, and check whether the hotel pays by the hour or by the room. The minimum wage applies either way.
 
 ### Monthly Earnings Potential
 International students in Japan on a student visa are legally allowed to work up to **28 hours per week** (and up to 40 hours per week during official school holidays) under the "Activities Other Than Status Qualified" (*Shikakugai Katsudō Kyoka*) permit.
 
-Here is a realistic estimate of your monthly earnings working a typical room cleaning schedule:
+This is what a typical room cleaning schedule pays before tax at Tokyo's minimum wage, counting four weeks a month:
 
 | Shift Type | Hours per Shift | Days per Week | Total Weekly Hours | Hourly Wage | Estimated Monthly Earnings |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Standard Weekend Work** | 5 hours (10 AM - 3 PM) | 2 days (Sat/Sun) | 10 hours | ¥1,250 | **¥50,000** |
-| **Part-Time Mid-Week** | 5 hours (10 AM - 3 PM) | 4 days | 20 hours | ¥1,250 | **¥100,000** |
-| **Maximum Legal Limit** | 5.5 hours | 5 days | 27.5 hours | ¥1,250 | **¥137,500** |
+| **Standard Weekend Work** | 5 hours (10 AM - 3 PM) | 2 days (Sat/Sun) | 10 hours | ¥1,280 | **¥51,200** |
+| **Part-Time Mid-Week** | 5 hours (10 AM - 3 PM) | 4 days | 20 hours | ¥1,280 | **¥102,400** |
+| **Maximum Legal Limit** | 5.5 hours | 5 days | 27.5 hours | ¥1,280 | **¥140,800** |
 
 *Note: Transportation allowance (Kōtsūhi) is usually paid on top of your hourly wage by most Japanese employers, meaning you won't have to spend your own money to commute to the hotel.*
 
