@@ -81,7 +81,7 @@ To help you visualize the differences, let’s look at how these two options sta
 | **Monthly Subscription** | 4,000 – 5,500 JPY | 3,000 – 4,800 JPY |
 | **Installation/Device Fee** | 15,000 – 40,000 JPY (often waived) | 0 – 20,000 JPY (device cost) |
 | **Administrative Fee** | 3,300 JPY | 3,300 JPY |
-| **Cancellation Fee** | 1 month's rent (approx.) | 0 – 5,000 JPY |
+| **Cancellation Fee** | About 1 month's internet fee | 0 – 5,000 JPY |
 
 *Note: Prices are estimates and vary significantly based on current "Campaigns" or student discounts.*
 

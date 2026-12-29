@@ -37,7 +37,7 @@ Many universities track attendance using modern electronic methods, such as scan
 | :--- | :--- | :--- |
 | **Punctual (On-Time)** | *Shusseki* (出席) | Full participation points; builds a positive academic reputation. |
 | **Tardy (Late)** | *Chikoku* (遅刻) | Often graded as 1/3 or 1/2 of an absence; 3 late arrivals usually equal 1 absence. |
-| **Absent** | *Kekkeski* (欠席) | Direct penalty. Exceeding 4-5 absences typically results in automatic course failure. |
+| **Absent** | *Kesseki* (欠席) | Direct penalty. Exceeding 4-5 absences typically results in automatic course failure. |
 | **Official Absence** | *公欠 (Kouketsu)* | Excused for official reasons (e.g., infectious illness with medical certificate). |
 
 ### Punctuality: "On Time" Means Five Minutes Early
