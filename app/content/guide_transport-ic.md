@@ -57,47 +57,42 @@ In 2013, the major transit providers nationwide standardized their systems, mean
 
 ## 2. Obtaining Your IC Card Upon Arrival
 
-Securing your card is usually the first major task after landing. However, due to the global semiconductor shortage impacting IC chip manufacturing, the process for obtaining standard, refundable IC cards has become complex since 2023.
+Regular Suica and PASMO cards are **on sale again**. Sales stopped in 2023 because of a chip shortage, but name-registered cards came back in September 2024 and unregistered cards in March 2025.
 
-### Navigating the Current Shortage (2024 Context)
+### Which card should a student get?
 
-As of late 2023, standard, reusable Suica and PASMO cards (the ones that require a deposit and can be refunded later) are often unavailable for purchase at regular ticket machines, particularly in the Tokyo metropolitan area.
+#### Option A: Regular Suica or PASMO (best for students)
 
-**The Solution for International Students:** You will need to purchase the **temporary, tourist-oriented version** of the card upon arrival.
+*   **Who issues it:** Suica is from JR East. PASMO is from private railways, subways and buses.
+*   **Where to buy:** Ticket machines and ticket offices at stations of each company.
+*   **Key feature:** You pay a ¥500 deposit, which you get back when you return the card. You can add a commuter pass, so this is the card to use for school.
 
-#### Option A: Welcome Suica (JR East)
+#### Option B: Welcome Suica (for short visits)
 
 *   **Who issues it:** JR East.
-*   **Where to buy:** Major JR Stations (e.g., Narita Airport, Haneda Airport, Tokyo Station) at JR Ticket Offices or designated machines.
-*   **Key Feature:** Distinct red/pink design. It does *not* require a deposit, but it **expires 28 days** after issue (though the balance remains usable if re-entry is planned). Crucially, the remaining balance is **non-refundable**.
-*   **Ideal for:** Short-term stays, or if you can use up the balance before departure.
+*   **Key feature:** There is no deposit. JR East says it is valid for **180 days**, and the balance is **not refunded**.
+*   **Ideal for:** Family and friends who visit you.
 
-#### Option B: PASMO PASSPORT (PASMO)
+PASMO PASSPORT, an older card for tourists, is no longer sold. If you see it recommended elsewhere, that information is out of date.
 
-*   **Who issues it:** Private rail companies (e.g., Keisei, Tokyo Metro).
-*   **Where to buy:** Narita/Haneda Airport stations, and major private railway stations.
-*   **Key Feature:** Requires a purchase fee of ¥500 (non-refundable). Like the Welcome Suica, it **expires 28 days** after issue, and the balance is non-refundable.
-
-**Expert Tip for Long-Term Students:** If you plan to be in Japan for six months or more, once the regular cards (which cost a ¥500 deposit but are refundable) are available again, we strongly recommend obtaining one, as the tourist cards have significant limitations on refunds and renewal. Check manned station windows first for standard card availability.
-
-### Step-by-Step Purchase Guide (For Temporary Cards)
+### Step-by-Step Purchase Guide
 
 1.  **Locate the Machine/Window:** Look for the designated IC card vending machine or head to the *Midori no Madoguchi* (Green Window, for JR Stations) or a private rail ticket counter.
 2.  **Select Language:** Choose English (or your preferred language) on the touch screen.
-3.  **Select Card Type:** Choose "IC Card Purchase" or specifically "Welcome Suica" or "PASMO PASSPORT."
+3.  **Select Card Type:** Choose "IC Card Purchase" and then a regular Suica or PASMO.
 4.  **Initial Charge:** You will be prompted to select an initial charge amount (e.g., ¥1,000, ¥2,000, ¥3,000). The maximum stored value is ¥20,000.
 5.  **Payment:** Insert cash (Japanese Yen). The machine accepts notes and coins.
 6.  **Receipt:** Take your card and the receipt.
 
 ### Table 1: IC Card Features Comparison (Tokyo Area Focus)
 
-| Feature | Standard Suica/PASMO | Welcome Suica / PASMO Passport |
+| Feature | Standard Suica/PASMO | Welcome Suica |
 | :--- | :--- | :--- |
-| **Deposit Required** | ¥500 (Refundable upon return) | ¥0 (Welcome Suica) or ¥500 Fee (PASMO Passport) |
-| **Validity** | Indefinite (Renewable) | 28 Days (Expires) |
+| **Deposit Required** | ¥500 (Refundable upon return) | None |
+| **Validity** | No fixed end date, but a card unused for 10 years can expire | 180 days |
 | **Balance Refundable**| Yes, with a small fee (if applicable) | No, balance must be used up |
 | **Personalization/Commuter Pass** | Yes (Can be registered) | No |
-| **Ideal User** | Long-term residents/Students | Short-term visitors/New arrivals |
+| **Ideal User** | Long-term residents/Students | Short-term visitors |
 
 ---
 
@@ -184,18 +179,18 @@ While the IC card system is robust, knowing how to handle common issues and maxi
 | **Insufficient Balance** | Fare exceeds stored value. | Go to the *Fare Adjustment* machine (*Norikoshi Seisan*) near the gates, insert your card, and add the necessary funds. Then, exit. |
 | **Invalid Entry/Exit** | You forgot to tap in/out, or the system failed to register. | Go to the manned gate window (*Eki-in*) and show your card. The staff will manually adjust the entry/exit record. |
 | **Card Clash** | Tapping a wallet containing two IC cards or credit cards. | Remove the IC card completely from your wallet before tapping. |
-| **Expired Card** | Only applicable to Welcome Suica/PASMO Passport after 28 days. | The card is unusable; you must purchase a new one. |
+| **Expired Card** | A Welcome Suica after 180 days. | The card is unusable; you must purchase a new one. |
 
 ### Handling Refunds (Standard Cards Only)
 
-If you manage to obtain a standard, non-expiring Suica or PASMO (requiring the ¥500 deposit), you can return it and claim a refund of your remaining balance and the deposit when you leave Japan permanently.
+You can return a regular Suica or PASMO and claim a refund of your remaining balance and the deposit when you leave Japan permanently.
 
 1.  **Where to Refund:** Refunds must be processed by the original issuing company (JR East for Suica, PASMO companies for PASMO) at major stations.
 2.  **Process:** Go to the manned ticket window (*Eki-in* or *Midori no Madoguchi*). Present your card and request a refund.
 3.  **Fees:** A refund fee (usually ¥220) may be deducted from the remaining electronic balance. The ¥500 deposit is always returned in full.
     *Example: If you have ¥800 balance, they deduct ¥220 (leaving ¥580) and return ¥500 deposit, giving you ¥1,080 cash back.*
 
-**Important Reminder:** Welcome Suica and PASMO Passport balances are **non-refundable**. Plan to use the entire balance before your departure.
+**Important Reminder:** A Welcome Suica balance is **non-refundable**. Plan to use the entire balance before your departure.
 
 ### Table 2: IC Card Usage Across Different Services
 
@@ -216,4 +211,4 @@ If you manage to obtain a standard, non-expiring Suica or PASMO (requiring the �
 
 The IC card system is one of Japan’s most brilliant conveniences. Mastering the simple tap-and-go process will significantly reduce stress during your daily commute and while exploring new cities.
 
-Whether you start your Japanese life with a Welcome Suica or a PASMO Passport, these cards are your reliable partners, ensuring smooth sailing from the moment you step off the plane. Keep it charged, keep it safe, and enjoy the unparalleled ease of travel that Japan offers! *Irasshaimase* (Welcome)!
+For life as a student, start with a regular Suica or PASMO. Keep it charged, keep it safe, and enjoy the unparalleled ease of travel that Japan offers! *Irasshaimase* (Welcome)!

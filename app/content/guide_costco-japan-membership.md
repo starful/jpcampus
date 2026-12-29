@@ -29,14 +29,16 @@ Before diving into the aisles, you need to understand the entry requirements. Un
 ### Membership Tiers and Costs
 | Membership Type | Annual Fee (incl. tax) | Key Benefits | Best For |
 | :--- | :--- | :--- | :--- |
-| **Gold Star** | ¥4,840 | Standard access, 1 free household card, global validity. | Most students and solo shoppers. |
-| **Executive Gold Star** | ¥9,900 | 2% reward on purchases, extra discounts, premium services. | High-spenders or those sharing a card with 3+ roommates. |
+| **Gold Star** | ¥5,280 | Standard access, 1 free household card, global validity. | Most students and solo shoppers. |
+| **Executive Gold Star** | ¥10,560 | 2% reward on purchases, extra discounts, premium services. | High-spenders. |
+
+These fees have applied since May 2025. Check the current fee with Costco before you join.
 
 ### The "Global" Perk
 One of the best features for international students is that a Costco membership is **valid worldwide**. If you already have a membership from your home country (USA, Canada, UK, Korea, etc.), you can use it in Japan without paying extra. Conversely, if you sign up in Japan, you can use that card when you visit home or travel elsewhere.
 
 ### Is the Fee Justifiable?
-For a student, ¥4,840 is roughly the cost of five or six ramen meals. To make the membership "pay for itself," you need to save at least that much over the course of a year compared to shopping at local supermarkets like Aeon, Life, or Seiyu. As we will see, this is remarkably easy to do if you buy the right items.
+For a student, ¥5,280 is roughly the cost of five or six ramen meals. To make the membership "pay for itself," you need to save at least that much over the course of a year compared to shopping at local supermarkets like Aeon, Life, or Seiyu. As we will see, this is remarkably easy to do if you buy the right items.
 
 ---
 
@@ -90,7 +92,7 @@ The "secret sauce" for a student to make Costco work is **collaboration**. You d
 
 ### The Roommate Pact
 If you live in a share house or have roommates, suggest a "Costco Run" once a month. 
-*   **Split the Membership:** While only one or two names can be on the cards, you can split the annual fee among four friends. Everyone benefits, and the cost per person drops to about ¥1,200 a year.
+*   **Split the Membership:** While only one or two names can be on the cards, you can split the annual fee among four friends. Everyone benefits, and the cost per person drops to about ¥1,320 a year.
 *   **The "Bun-katsu" (Splitting) Method:** Buy the 36-pack of Dinner Rolls or the giant Rotisserie Chicken. Back at the apartment, use Ziploc bags to divide the items immediately. This prevents waste and ensures everyone gets their fair share of the savings.
 
 ### Transportation Hacks
