@@ -17,7 +17,7 @@
 
 
 
-**Quick answer:** EMS gets there fastest but costs the most, Surface is the cheapest but slowest, and SAL splits the difference. Below, we break down exactly which one fits your budget and timeline, plus how to fill out the customs form so your package doesn't get held up at the counter.
+**Quick answer:** EMS gets there fastest but costs the most, and surface mail is the cheapest but slowest. **Economy Air (SAL) is marked as currently unavailable** on [Japan Post's SAL page](https://www.post.japanpost.jp/service/send/oversea/list/delivery/sal_en.html) (checked on December 30, 2026), so most people choose between EMS, airmail and surface mail. Below, we break down exactly which one fits your budget and timeline, plus how to fill out the customs form so your package doesn't get held up at the counter.
 
 # Master the Mail: A Comprehensive Guide to International Shipping via Japan Post
 
@@ -150,7 +150,10 @@ You can track your package directly on the Japan Post website. If you used EMS, 
 Every country has a "De Minimis" value—the amount a package can be worth before the receiver has to pay import taxes. 
 - If you are sending gifts home, be aware of your country’s tax-free limit. 
 - If the value is high, your family or friends may receive a bill for customs duty before the package can be delivered. 
-- Ensure you mark the package as a "Gift" in the online system to help minimize these fees.
+- Mark the package as a "Gift" only if it is one, and write the real contents and value. A false declaration can get the package stopped.
+
+### Sending to the United States
+The rules changed in 2026. Letters, documents, and gifts between individuals worth US$100 or less can be sent from any post office that handles international mail. Other items worth up to US$2,500 must be sent from a **designated post office**, and the US duty must be paid in advance through a company approved by Japan Post. See [Japan Post's notice of July 14, 2026](https://www.post.japanpost.jp/service/send/oversea/information/2026/0714_01.html) (Japanese) for the list of post offices.
 
 ---
 

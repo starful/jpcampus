@@ -56,21 +56,18 @@ Ark is beloved by more experienced builders for its no-nonsense, detailed approa
 
 ## Making the Most of Tax-Free Shopping
 
-One of the biggest financial perks available to international students and short-term visitors is Japan's **tax-free (免税) shopping system**, which lets eligible shoppers skip the 10% consumption tax on qualifying purchases.
+Japan's **tax-free (免税) shopping system** is for short-term visitors, so **international students cannot use it**. The Student (留学) status is not eligible, even in your first six months in Japan. It is still worth knowing when friends or family visit and want PC parts to take home.
 
-**Who qualifies:**
-- Tourists and short-term visitors holding a "Temporary Visitor" (短期滞在) stamp or sticker in their passport.
-- **Important:** Most international students on a long-term student visa (留学) do **not** qualify for tax-free shopping, since the exemption is specifically for temporary visitors staying under 6 months. If you're studying in Japan long-term, you generally won't be eligible — but it's worth knowing for when friends or family visit and want to shop for you (they'll need their own passport).
+The system changed on November 1, 2026. Visitors now pay the full price in the shop and get the consumption tax back after customs confirms at departure that the goods are leaving Japan.
 
-**How it works when you are eligible:**
-1. Spend a minimum of ¥5,000 (before tax) at a single store on the same day to qualify.
-2. Bring your passport — stores can't process tax-free purchases without scanning or checking it.
-3. At checkout, tell the staff "免税でお願いします" (menzei de onegaishimasu — "tax-free, please") or simply say "tax-free."
-4. Larger stores like Yodobashi, Dospara, and Sofmap have dedicated tax-free counters, often with English-speaking staff or English signage, where the paperwork is processed after your purchase.
-5. A tax-free record is electronically attached to your passport; you don't need to keep paper receipts for customs under the current system, but hold onto your purchase confirmation just in case.
-6. General items (electronics, PC parts) bought tax-free must, in principle, leave Japan with you — they aren't meant for consumption or resale domestically.
+**For visitors who are eligible:**
+1. Spend at least ¥5,000 before tax at one shop.
+2. Show your passport and say "免税でお願いします" (menzei de onegaishimasu, "tax-free, please").
+3. Pay the price including tax, and ask how the refund will be paid.
+4. At the airport, complete the tax-free check **before checking in your luggage**, within 90 days of purchase. Have the parts ready to show.
+5. Take the parts out of Japan. If one item from a purchase is missing, that whole purchase loses the refund.
 
-If you do qualify (or are shopping under someone else's temporary visitor status), prioritize your big-ticket purchases — GPU, CPU, monitor — at a single large store to hit the minimum threshold and maximize savings in one transaction.
+A visitor cannot buy parts tax-free and leave them with you. For the full rules, see our [tax-free shopping guide](/guide/tax-free-shopping?lang=en) and the [Japan Tourism Agency page](https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00019.html).
 
 ## Hunting for Deals: The Used Parts Scene
 
