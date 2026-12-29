@@ -68,7 +68,7 @@ tuition: {}
 
 Hitachi Sakura Japanese Language School is located in Hitachi City, Ibaraki Prefecture, a coastal city known for its natural beauty and relaxed atmosphere. Unlike the bustling cities of Tokyo or Osaka, Hitachi City offers a more serene and focused environment for students to immerse themselves in their studies. The school's location provides students with opportunities to explore local culture and nature, fostering a well-rounded experience beyond the classroom. The surrounding area is safe and offers a comfortable living environment with access to essential amenities such as supermarkets, convenience stores, and local restaurants, all within easy reach.
 
-Founded with the mission of providing high-quality Japanese language education, Hitachi Sakura Japanese Language School has a history of guiding international students toward their academic and professional aspirations in Japan. While specific historical details are limited in the provided data, the school's commitment to offering diverse courses, from university preparation to business Japanese, indicates a dedication to meeting the evolving needs of its student body. The school's smaller size, with a capacity of 100 students, cultivates a close-knit community where teachers can provide personalized attention and support. This allows for a more tailored learning experience, addressing individual student strengths and weaknesses.
+Founded with the mission of providing high-quality Japanese language education, Hitachi Sakura Japanese Language School has a history of guiding international students toward their academic and professional aspirations in Japan. The school's smaller size, with a capacity of 100 students, cultivates a close-knit community where teachers can provide personalized attention and support.
 
 The educational philosophy at Hitachi Sakura Japanese Language School is centered on fostering not just linguistic proficiency but also cultural understanding and practical communication skills. The school emphasizes a holistic approach, integrating language learning with cultural immersion activities and real-world scenarios. The goal is to equip students with the confidence and abilities to thrive in Japanese society, whether they plan to pursue higher education, embark on a career, or simply explore the country. The inclusion of specialized courses like science, art, and design further reflects this commitment to preparing students for specific academic or professional pathways.
 
@@ -96,7 +96,7 @@ The school's location away from major city centers allows it to focus on a rigor
 
 ## Student Body & Campus Life
 
-While the provided data indicates the number of international students at 0, this is likely outdated. Japanese language schools are inherently international, and Hitachi Sakura is no exception. A typical language school with a capacity of 100 would ideally aim for a diverse student body representing various countries. Given the school's location and course offerings, it's reasonable to expect students from across Asia (China, South Korea, Vietnam, Thailand, Indonesia), as well as some from Europe and the Americas. The specific nationality mix likely varies from year to year depending on recruitment efforts and global trends.
+Japanese language schools are inherently international, and Hitachi Sakura is no exception. Ask the school how many international students it has now and which countries they come from.
 
 The campus facilities at Hitachi Sakura Japanese Language School are designed to create a comfortable and supportive learning environment. While detailed information on specific facilities is not provided, it is reasonable to assume that the school offers essential amenities such as:
 
@@ -157,7 +157,7 @@ In addition to dormitory accommodation, students may also have the option of ren
 
 | Item                                    | Cost (JPY)  | Notes                                                                                                                      |
 | :-------------------------------------- | :---------- | :------------------------------------------------------------------------------------------------------------------------- |
-| Tuition Fees (General 1-Year Course)        | 770,500     | Based on provided data for the most affordable option. Could be higher for other courses.                                                                          |
+| Tuition Fees (General 1-Year Course)        | 770,500     | For the lowest-priced course. Could be higher for other courses.                                                                          |
 | Accommodation (Dormitory - 1 Year)      | 480,000     | Estimated cost, assuming ¥40,000 per month. Actual cost will depend on the type of room and available amenities.                                                    |
 | Textbooks & Materials                   | 50,000      | Approximate cost for required textbooks and learning materials.                                                              |
 | Insurance                               | 20,000      | Mandatory national health insurance.                                                                                       |

@@ -69,7 +69,7 @@ Ultimately, the International College of Foreign Languages, Tourism, and Airline
 
 ## Student Body & Campus Life
 
-Based on the provided data, the school's current international student population is 0. However, the school's listed features suggest a welcoming environment and dedicated support systems for international students. This indicates a strategic goal of increasing international student enrollment, despite the current statistic. Further investigation would be needed to determine historical international student numbers.
+Ask the school how many international students it has now and which countries they come from.
 
 While specific details about campus facilities are limited, we can infer that the college provides a comfortable and well-equipped learning environment. Given the emphasis on practical skills and vocational training, the school likely houses specialized facilities relevant to the tourism and airline industries, such as mock hotel rooms, flight simulator equipment, or language laboratories. The central location in Niigata City provides students with easy access to a wide range of amenities, including restaurants, shops, entertainment venues, and cultural attractions. This location also offers opportunities for students to immerse themselves in Japanese culture and practice their language skills in real-world settings.
 
@@ -84,11 +84,8 @@ Such activities would provide international students with opportunities to inter
 
 ## University & Career Pathways
 
-Unfortunately, specific past university admission records are not available in the provided data. However, the school explicitly advertises "Higher Education Progression" as a key feature. This indicates a proactive approach to guiding students towards further academic opportunities. The college likely has established relationships with universities and vocational schools throughout Japan, and actively assists students with the application process. This support may include:
+Ask the school which universities and vocational schools its recent graduates entered.
 
-*   Advising on university selection
-*   Assistance with application documents
-*   Preparation for entrance exams and interviews
 
 Beyond higher education, the International College of Foreign Languages, Tourism, and Airline also places a strong emphasis on career development. The college likely provides comprehensive career counseling services, including resume writing workshops, interview preparation sessions, and job search strategies. Given the school's focus on the tourism and airline industries, it may also offer internship opportunities with local businesses, providing students with valuable hands-on experience. Furthermore, the school may invite guest speakers from these industries to share their insights and advice with students. The college's location in Niigata City provides access to a diverse range of job opportunities, particularly in the tourism and hospitality sectors. The combination of strong language skills, practical training, and career support makes graduates of the International College of Foreign Languages, Tourism, and Airline highly competitive in the job market. The school probably maintains an alumni network which can be leveraged for connections and mentorship.
 

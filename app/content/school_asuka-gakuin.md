@@ -102,22 +102,16 @@ Asuka Academy provides extensive support for students aspiring to pursue higher 
 
 The school also maintains strong relationships with several universities and colleges in Japan, facilitating smooth transitions for its graduates. Asuka Academy's website and student advisors usually can provide university acceptance records upon request from prospective students.
 
-While the provided data does not explicitly mention employment support, many Japanese language schools offer assistance with job hunting, such as resume writing workshops and interview practice. Students should inquire directly with Asuka Academy about the availability of such services.
+Ask the school what job-hunting support it offers.
 
 ## Accommodation & Facilities
 
 Asuka Academy offers dormitory accommodation for international students. Living in the dormitory provides students with a convenient and affordable housing option, as well as opportunities to interact with fellow students from diverse backgrounds. Dormitory rooms are typically furnished with basic amenities such as a bed, desk, chair, and wardrobe. The dormitories also feature shared facilities such as a kitchen, laundry room, and common lounge.
 
-The provided data does not specify the exact dormitory fees or commute times to the school. However, it is typical for dormitories to be located within a reasonable distance of the school, often within walking distance or a short train or bus ride. Students should contact Asuka Academy directly for detailed information about dormitory availability, fees, and commute times.
+Ask the school about room types, monthly costs and the distance to the classrooms.
 
-Here's an example table demonstrating typical (estimated) dormitory costs. Remember to **confirm actual costs with the school**:
+Remember to **confirm actual costs with the school**:
 
-| Room Type   | Monthly Rent (Estimated) | Utilities (Estimated) | Total Monthly Cost (Estimated) |
-| ----------- | ------------------------ | --------------------- | ------------------------------ |
-| Single Room | ¥60,000 - ¥80,000        | ¥10,000 - ¥15,000     | ¥70,000 - ¥95,000              |
-| Shared Room | ¥40,000 - ¥60,000        | ¥8,000 - ¥12,000      | ¥48,000 - ¥72,000              |
-
-It is important to note that these are just estimated costs and actual fees may vary. It's recommended to contact the school directly for precise and up-to-date information.
 
 ## Tuition & Scholarships
 
@@ -135,7 +129,7 @@ Here's a breakdown of the tuition fees for the various courses:
 
 It is advisable to confirm with the school whether the listed fees include the application fee, entrance fee, and other miscellaneous charges. Also, inquire about the payment methods and whether installment payment options are available.
 
-Regarding scholarships, the provided data does not specify whether Asuka Academy offers its own scholarships. However, international students may be eligible for scholarships offered by the Japanese government, private foundations, or their home country's government. Asuka Academy's staff can provide information about available scholarship opportunities and assist students with the application process.
+Asuka Academy's staff can provide information about available scholarship opportunities and assist students with the application process. Ask the school whether it has its own scholarships. You can also check scholarships from outside organisations, such as JASSO.
 
 ## Summary & Recommendation
 

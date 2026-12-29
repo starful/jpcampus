@@ -105,11 +105,7 @@ The school actively fosters a sense of community among students and staff. Couns
 
 While specific university admission records aren't provided, MANABI Tokyo explicitly focuses on preparing students for higher education in Japan. Therefore, the school likely maintains a strong track record of placing its graduates in reputable universities, graduate schools, and vocational colleges.
 
-| University Type          | Examples                               |
-| :------------------------- | :------------------------------------- |
-| National Universities      | Tokyo University, Kyoto University      |
-| Private Universities       | Waseda University, Keio University     |
-| Vocational Colleges        | (Examples would depend on student field) |
+Ask the school which universities and vocational schools its recent graduates entered.
 
 MANABI Tokyo offers comprehensive support systems to guide students through the university application process. This includes:
 
@@ -149,7 +145,7 @@ The school's goal is to make the transition to living and studying in Japan as s
 
 ## Tuition, Fees & Scholarships
 
-Here's a breakdown of estimated first-year costs based on the provided data. Please note these are estimates and should be verified directly with the school for the most accurate figures.
+Here's a breakdown of estimated first-year costs. Please note these are estimates and should be verified directly with the school for the most accurate figures.
 
 | Expense Category           | Estimated Cost (JPY) | Notes                                                                                                                                                                                                |
 | :------------------------- | :--------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

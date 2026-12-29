@@ -91,7 +91,7 @@ One of the most attractive features of Ibaraki Kokusai Gakuin, particularly for 
 
 Ibaraki Kokusai Gakuin presents an extremely competitive pricing structure, especially when benchmarked against schools in major urban centers like Tokyo or Yokohama. The provided tuition data suggests that the academy offers one of the most cost-effective routes to long-term study in the Kanto region, providing exceptional value considering the personalized instruction and dedicated EJU preparation provided. It is important for prospective students to note that the "Total Fees" listed typically represent the sum of the application fee, entrance fee, facility fee, and the tuition for the initial period (usually the first year or the specified duration of the course).
 
-### Detailed Tuition & Initial Fees (Based on Input Data)
+### Detailed Tuition & Initial Fees
 
 | Course Name (English Translation) | Course Duration | Admission Month | Total Initial Fees (JPY) | Implied Competitive Advantage |
 | :--- | :--- | :--- | :--- | :--- |
@@ -99,6 +99,6 @@ Ibaraki Kokusai Gakuin presents an extremely competitive pricing structure, espe
 | 1 Year 9 Months Higher Education Course | 21 Months | July | ¥1,105,000 | Highly competitive mid-year option |
 | 1 Year 6 Months Higher Education Course | 18 Months | October | ¥960,000 | Shortest path; most cost-effective |
 
-*Note: These figures represent the total fees required for the duration specified in the data. Students should confirm the annual tuition breakdown and potential costs for the subsequent year(s) directly with the school.*
+*Note: These figures represent the total fees required for the whole course. Students should confirm the annual tuition breakdown and potential costs for the subsequent year(s) directly with the school.*
 
 **Scholarship Opportunities:** To further alleviate financial burdens and reward academic excellence, IKG guides eligible students toward various scholarship opportunities. While specific school-internal scholarships may be available, the academy actively assists students in applying for highly sought-after external scholarships, most notably the Japanese Government (MEXT) Scholarships and the JASSO (Japan Student Services Organization) Study Incentive Program. The intensive EJU preparation is specifically beneficial for students aiming for JASSO scholarships, which often prioritize candidates demonstrating high academic performance and dedication to higher education goals in Japan. The school’s small scale ensures that instructors can offer tailored advice and detailed documentation support for all scholarship applications, maximizing the students' chances of securing financial aid.

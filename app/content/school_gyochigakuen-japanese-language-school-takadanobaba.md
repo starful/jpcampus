@@ -118,14 +118,7 @@ Information on job hunting support is not explicitly provided in the description
 
 Gyochi Gakuen Japanese Language School offers dormitory accommodation for international students. This provides a convenient and affordable housing option, allowing students to focus on their studies without the stress of finding accommodation independently.
 
-Specific details about the dormitory types (e.g., single rooms, shared rooms) and amenities (e.g., kitchen, laundry facilities, Wi-Fi) are not provided in the given data. However, it is common for Japanese language school dormitories to offer basic amenities and a supportive living environment for students.
-
-Here's a hypothetical example of typical dormitory fees (note that this is based on common practices and is not directly from the source material):
-
-| Room Type                  | Monthly Rent (Approximate) | Utilities (Approximate) | Commute Time to School            | Notes                   |
-| -------------------------- | -------------------------- | ----------------------- | --------------------------------- | ----------------------- |
-| Shared Room (2-3 students) | ¥40,000 - ¥50,000          | ¥5,000 - ¥10,000        | 15-30 minutes by train or bus     | More affordable option. |
-| Single Room                | ¥60,000 - ¥80,000          | ¥5,000 - ¥10,000        | 10-20 minutes by bicycle or train | Offers more privacy.    |
+Ask the school about room types, monthly costs and the distance to the classrooms.
 
 It is strongly recommended that students contact the school directly for detailed information about dormitory availability, fees, and amenities. Early application for dormitory accommodation is advised, as spaces are often limited.
 
@@ -141,18 +134,9 @@ Gyochi Gakuen Japanese Language School offers various course options with differ
 | University Prep 1 Year 6-Month Course                     | 10              | 1,435,000        |
 | University Prep 1 Year 3-Month Course                     | 1               | 1,232,000        |
 
-A more detailed tuition breakdown might look like this (This is an example based on common practices and is not directly from the source material. Contact the school for actual amounts):
+Ask the school for the full fee breakdown and what you pay in the first year.
 
-| Fee Type             | Amount (Approximate - Example Only) | Notes                                                   |
-| -------------------- | ----------------------------------- | ------------------------------------------------------- |
-| Application Fee      | ¥20,000                             | Non-refundable.                                         |
-| Admission Fee        | ¥80,000                             | One-time fee upon enrollment.                           |
-| Tuition Fee (Annual) | Varies by course (see table above)  | Covers the cost of instruction and materials.           |
-| Facility Fee         | ¥50,000                             | Covers the use of school facilities.                    |
-| Textbook Fee         | ¥30,000 - ¥50,000                   | Varies depending on the course and level.               |
-| Other Fees           | Varies                              | May include insurance, extracurricular activities, etc. |
-
-The availability of installment payment options and scholarships is not explicitly mentioned in the provided data. However, many Japanese language schools offer flexible payment plans and scholarship opportunities to help students finance their studies. Prospective students are encouraged to inquire about these options directly with the school's admissions office.
+Ask the school whether it has its own scholarships. You can also check scholarships from outside organisations, such as JASSO.
 
 ## Summary & Recommendation
 

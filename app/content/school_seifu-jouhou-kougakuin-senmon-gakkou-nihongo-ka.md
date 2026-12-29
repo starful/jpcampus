@@ -60,8 +60,6 @@ seo_description: 'Study Japanese in Osaka at Seifu Info Engineering Academy: sma
 ---
 
 
-
-
 ## 🏫 1. School Overview & Philosophy
 
 Welcome to the **Seifu Information Engineering Academy, Japanese Language Department** (清風情報工科学院日本語科), an exceptional educational institution situated in the heart of Osaka. Located at **1-6-3 Maruyamadori, Abeno-ku, Osaka-shi**, this school provides an ideal blend of traditional charm and modern urban convenience. Abeno-ku is famously home to Abeno Harukas, one of Japan’s tallest skyscrapers, offering students access to cutting-edge commercial hubs, while the immediate neighborhood of Maruyamadori retains a peaceful, safe, and community-oriented atmosphere perfect for focused academic study.

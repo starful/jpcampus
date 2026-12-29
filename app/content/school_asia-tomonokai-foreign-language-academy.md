@@ -83,7 +83,7 @@ Classes are grouped strictly by proficiency level, ensuring that students are ne
 
 ## 🌸 Student Body & Campus Life
 
-With a capacity of 420 students, the school fosters a close-knit, focused community. While precise statistics regarding current country-of-origin distributions are not publicly detailed in our source materials, the school traditionally attracts a dedicated student body from across Asia and other global regions, all united by a strong academic drive.
+With a capacity of 420 students, the school fosters a close-knit, focused community. While precise statistics regarding current country-of-origin distributions are not published, the school traditionally attracts a dedicated student body from across Asia and other global regions, all united by a strong academic drive.
 
 ### Living in Oji, Kita-ku
 Oji is one of Tokyo's hidden gems. Located in the northern part of the city, it is incredibly well-connected via the **JR Keihin-Tohoku Line**, **Tokyo Metro Namboku Line**, and the historic **Toden Arakawa Line** (Tokyo's last remaining streetcar). 

@@ -79,7 +79,7 @@ More than just a language school, Samu Education Academy acts as a bridge connec
 
 ## Student Body & Campus Life
 
-While the provided data doesn't specify the nationality mix, the school's focus on university preparation and its location in Tokyo likely attract students from diverse countries, predominantly from East and Southeast Asia, including China, Korea, Vietnam, and other regions with a strong interest in Japanese higher education. The absence of a specific "international students" statistic might indicate that all students are considered international and enrolled in the university preparation courses.
+Ask the school how many international students it has now and which countries they come from.
 
 Information on specific campus facilities and extracurricular activities is limited. However, language schools typically offer basic amenities such as classrooms, a library or study area, and a student lounge. Extracurricular activities might include cultural events, field trips to local attractions, and social gatherings to promote interaction and cultural exchange. It is likely that the school organizes events related to Japanese culture, such as calligraphy workshops, tea ceremonies, or visits to temples and shrines. Students are encouraged to participate in these activities to enhance their understanding of Japanese culture and build relationships with classmates. Further investigation into the school's website or direct contact with the admissions office would provide more detailed information on campus facilities and extracurricular offerings.
 
@@ -135,7 +135,7 @@ The following table summarizes the estimated first-year costs for each course at
 
 *Other Fees* may include admission fees, textbook costs, insurance, and other miscellaneous expenses. It is crucial to confirm the exact breakdown of fees with the school.
 
-Information regarding specific scholarships offered by Samu Education Academy is not available in the provided data. However, international students in Japan can often apply for a variety of scholarships from different organizations, including:
+Ask the school whether it has its own scholarships. You can also check scholarships from outside organisations, such as JASSO.
 
 *   **Internal Scholarships:** Some language schools offer their own internal scholarships based on academic merit or financial need. Students should inquire directly with Samu Education Academy about the availability of internal scholarships.
 *   **Japanese Government Scholarships (MEXT):** The Japanese Ministry of Education, Culture, Sports, Science and Technology (MEXT) offers scholarships to international students who wish to study in Japan. These scholarships are highly competitive but offer significant financial support.

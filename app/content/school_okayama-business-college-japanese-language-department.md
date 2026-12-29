@@ -102,7 +102,7 @@ Furthermore, residing in Okayama offers a significant financial benefit regardin
 
 ## 💰 Tuition, Fees & Scholarships
 
-The tuition structure at Okayama Business College - Japanese Language Department reflects the high quality of academic instruction and comprehensive support provided. The total costs for the long-term programs are competitive for schools offering such specialized EJU preparation and dedicated accommodation facilities. All figures below are based on the standard industry breakdown applied to the total fees provided in the input data, presented in Japanese Yen (¥).
+The tuition structure at Okayama Business College - Japanese Language Department reflects the high quality of academic instruction and comprehensive support provided. The total costs for the long-term programs are competitive for schools offering such specialized EJU preparation and dedicated accommodation facilities. All figures below are based on the standard industry breakdown applied to the school's total fees, presented in Japanese Yen (¥).
 
 ### Estimated Initial Enrollment Fees (First Year)
 
@@ -122,7 +122,7 @@ The total fees cover all educational expenses from enrollment through graduation
 
 | Item | 2-Year Course (Total) | 1.5-Year Course (Total) |
 | :--- | :---: | :---: |
-| **Total Required Tuition (Input Data)** | **¥ 1,360,000** | **¥ 1,045,000** |
+| **Total Required Tuition** | **¥ 1,360,000** | **¥ 1,045,000** |
 | *Second Year/Remaining Tuition* | *¥ 580,000* | *¥ 440,000* |
 
 *(Note: These figures do not include mandatory national health insurance, dormitory fees, or personal living expenses.)*

@@ -132,7 +132,7 @@ This robust accommodation and support system provides students with stability an
 
 ## 💰 Tuition, Fees & Scholarships
 
-Saitama Briller Japanese Language School offers competitively priced long-term programs, especially considering the comprehensive specialized support (EJU Science/Art, Job Hunting) included in the curriculum. The raw data provided gives the total fee structure for the entire duration of the course. Below is a detailed estimated breakdown of the first year's required payment, followed by the full course fee structure and an analysis of the scholarship opportunities (奨学金).
+Saitama Briller Japanese Language School offers competitively priced long-term programs, especially considering the comprehensive specialized support (EJU Science/Art, Job Hunting) included in the curriculum. The table shows the total fee structure for the entire duration of the course. Below is a detailed estimated breakdown of the first year's required payment, followed by the full course fee structure and an analysis of the scholarship opportunities (奨学金).
 
 ### Estimated First-Year Fee Breakdown (Based on the 2-Year Course Total)
 

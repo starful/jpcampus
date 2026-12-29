@@ -94,7 +94,7 @@ The academy offers several course lengths to accommodate students starting at di
 *   **University Application Support:** Guidance on selecting appropriate universities and faculties, preparing application documents, and practicing for interviews. The academy has experienced counselors who provide individual support to each student throughout the application process.
 *   **Science Course Specialization:** Specifically designed to support students planning to study science-related fields (Engineering, Science, Medicine) at university. Includes preparation for EJU science sections and foundational knowledge in relevant scientific disciplines.
 
-While the provided data doesn’t explicitly mention elective classes, it is plausible that the academy offers supplementary lessons or workshops focused on specific areas of interest, such as Japanese culture, business Japanese, or JLPT preparation, to enhance students' overall learning experience.
+Ask the school about class sizes and how lessons are taught.
 
 ## 📈 Support for Higher Education & Employment
 

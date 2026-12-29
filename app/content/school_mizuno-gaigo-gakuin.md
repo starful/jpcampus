@@ -87,7 +87,7 @@ Mizuno Language School’s focus is clearly on academic preparation. This dedica
 
 ## 🌍 Student Body & Campus Life
 
-Given the provided data of 0 international students, this data seems inaccurate. While a nationality breakdown is not provided, it can be inferred that Mizuno Language School, as a school dedicated to preparing international students for higher education in Japan, likely has a diverse student body representing various countries in Asia, and potentially other regions as well. A truly comprehensive guide would ideally include a breakdown of student nationalities to illustrate the school's international reach. Further research would be needed to clarify the discrepancy with the data.
+Ask the school how many international students it has now and which countries they come from.
 
 The campus facilities at Mizuno Language School are designed to support students' academic and personal well-being. The classrooms are equipped with modern technology to facilitate interactive learning. The school also features a library with a wide selection of Japanese language textbooks, EJU preparation materials, and other resources. While specifics on recreational facilities are not given, the location in Ichikawa City ensures students have access to various parks, sports facilities, and cultural attractions.
 
@@ -95,7 +95,7 @@ Extracurricular activities are an integral part of the Mizuno Language School ex
 
 ## 🎓 University & Career Pathways
 
-While specific university admission records are not provided in the data, Mizuno Language School's primary focus is on university preparation, suggesting a strong track record of student placements in various Japanese universities, graduate schools, and vocational colleges. A future iteration of this guide should include a detailed table showcasing the universities and programs where past students have been admitted, as well as testimonials from successful alumni.
+Ask the school which universities and vocational schools its recent graduates entered.
 
 Mizuno Language School provides extensive support to students seeking higher education opportunities. The school offers personalized counseling sessions to help students identify their academic interests and career goals. Experienced counselors guide students through the university application process, providing assistance with essay writing, interview preparation, and visa applications. The school also maintains close relationships with various universities and vocational colleges, facilitating direct communication and information exchange. Specialized support is provided for students aiming for specific fields, including STEM, Art & Design, and Business. This includes portfolio reviews, mock interviews, and guidance on crafting personal statements that highlight relevant skills and experiences.
 

@@ -132,7 +132,7 @@ For students seeking employment opportunities, the school offers career counseli
 *   Job search strategies
 *   Interview preparation
 
-The business Japanese program further equips students with the language proficiency and cultural understanding necessary to succeed in a professional Japanese environment. Although the provided data doesn't specify direct job placement assistance, the acquisition of business Japanese skills is invaluable for future career prospects. The school likely has connections with local businesses and organizations that may offer internship or employment opportunities.
+The business Japanese program further equips students with the language proficiency and cultural understanding necessary to succeed in a professional Japanese environment. Ask the school what job-hunting support it offers.
 
 ## Accommodation & Living Support
 
@@ -155,11 +155,11 @@ This support system helps students adjust to their new environment and focus on 
 
 ## Tuition, Fees & Scholarships
 
-Here's a detailed breakdown of estimated first-year costs, based on the provided data. Please note that these are estimates and may be subject to change. Students are strongly advised to contact the school directly for the most up-to-date and accurate information.
+Here's a detailed breakdown of estimated first-year costs. Please note that these are estimates and may be subject to change. Students are strongly advised to contact the school directly for the most up-to-date and accurate information.
 
 | Expense | Amount (JPY) | Notes |
 | :--------------------------------- | :------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Tuition (General 1-Year Course) | ¥770,000 | Based on the provided data for the General 1-Year Course. This is the base tuition fee. |
+| Tuition (General 1-Year Course) | ¥770,000 | For the General 1-Year Course. This is the base tuition fee. |
 | Application Fee | Varies | Contact the school directly for the exact amount. Typically around ¥20,000 - ¥30,000. |
 | Admission Fee | Varies | Contact the school directly for the exact amount. Usually a one-time fee paid upon enrollment. |
 | Accommodation (Dormitory) | Varies | Dependent on room type (single or shared) and dormitory location. Inquire directly with the school for specific costs. Assume at least ¥40,000-¥70,000 per month. |

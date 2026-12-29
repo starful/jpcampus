@@ -111,7 +111,7 @@ The small capacity of the school means this support is highly individualized and
 The tuition structure at Kakegawa Japanese Language School is designed to be highly competitive, reflecting the lower operational costs associated with Shizuoka Prefecture compared to Japan’s mega-cities, yet still providing comprehensive, high-quality instruction. The total fee of ¥1,340,000 for the full 2-year (24-month) course reflects an attractive package for dedicated students.
 
 **Detailed Cost Breakdown (Approximate Annualized Structure):**
-Based on the provided total fee for the 24-month course (¥1,340,000), the typical annual breakdown is highly competitive. Note: The specific breakdown is estimated based on common industry practice, ensuring the total aligns with the input data (1,340,000 JPY over 2 years).
+Based on the provided total fee for the 24-month course (¥1,340,000), the typical annual breakdown is highly competitive. Note: The specific breakdown is estimated based on common industry practice, ensuring the total matches the school's total (1,340,000 JPY over 2 years).
 
 | Item | Initial Payment (Admission & First Year, JPY) | Second Year Payment (JPY) | Total 2 Years (JPY) |
 | :--- | :--- | :--- | :--- |

@@ -120,7 +120,7 @@ NIPPON Gakuin offers competitive tuition rates, especially considering the compr
 
 ### Detailed Course Fee Analysis
 
-The following table uses the input data to illustrate the total costs for the various higher education progression tracks. It is essential to note that these figures represent the *total* cost for the duration, typically paid in installments (e.g., annually or semi-annually).
+The following table shows the total costs for the various higher education progression tracks. It is essential to note that these figures represent the *total* cost for the duration, typically paid in installments (e.g., annually or semi-annually).
 
 | Course Name | Duration | Admission Month | Total Fees (JPY) |
 | :--- | :--- | :--- | :--- |

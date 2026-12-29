@@ -96,7 +96,7 @@ Chuo Information College prioritizes a practical, hands-on approach to language 
 
 ## Student Body & Campus Life
 
-Based on the provided data, Chuo Information College currently has a small international student population, with the capacity to house 160 students total. While specific nationality data isn't available, the school actively seeks to attract students from diverse backgrounds who are interested in pursuing higher education in Japan. Given the school’s focus on science and engineering pathways, it is likely to draw a significant proportion of students from Asian countries such as China, Vietnam, and South Korea, who are particularly interested in these fields.
+Chuo Information College has a capacity of 160 students. Ask the school how many international students it has now and which countries they come from.
 
 *   The campus facilities include well-equipped classrooms, a library with a wide range of Japanese language learning resources, computer labs with internet access, and a student lounge where students can relax and socialize.
 *   While specific details on extracurricular activities are not provided, it's likely that the school organizes cultural events, field trips, and sports activities to promote cross-cultural exchange and student engagement.
@@ -108,11 +108,7 @@ Based on the provided data, Chuo Information College currently has a small inter
 
 While specific university admission records are not provided, Chuo Information College emphasizes university advancement, particularly in science and engineering fields. This suggests a strong track record of guiding students towards successful university applications.
 
-| University Name (Example) | Faculty Admitted (Example) |
-|---------------------------|-----------------------------|
-| Saitama University       | Engineering                  |
-| Chiba University         | Science                      |
-| Tokyo University of Science | Engineering                  |
+Ask the school which universities and vocational schools its recent graduates entered.
 
 *   The school provides comprehensive support systems for students aiming to pursue higher education in Japan.
 *   This includes academic counseling, EJU preparation, and guidance on university selection and application procedures.

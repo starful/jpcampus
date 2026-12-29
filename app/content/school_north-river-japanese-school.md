@@ -98,9 +98,9 @@ Here's a detailed overview of the courses offered:
 
 ## Student Body & Campus Life
 
-Unfortunately, detailed statistics on the current nationality mix at North River Japanese Language School are not available in the provided data. However, it can be inferred that, given the school's focus on university preparation and its location in a major international city like Nagoya, the student body likely comprises individuals from diverse backgrounds across Asia and potentially other regions around the world.
+Ask the school how many international students it has now and which countries they come from.
 
-Although the data doesn't provide specifics regarding campus facilities, it is reasonable to assume that North River Japanese Language School offers essential resources to support student learning. This would likely include classrooms equipped with audio-visual technology, a library or study area with Japanese language learning materials, and computer access for online research and assignments. The availability of internet access is also crucial for students to communicate with family and friends back home, access online resources, and manage their university applications.
+Ask the school which facilities students can use.
 
 While specific details on extracurricular activities are limited, the school's commitment to providing a well-rounded education suggests that it may offer a range of activities to enhance students' cultural understanding and social interaction. These could include:
 
@@ -112,7 +112,7 @@ While specific details on extracurricular activities are limited, the school's c
 
 ## University & Career Pathways
 
-Detailed records of past university admissions from North River Japanese Language School are not included in the provided data. However, given the school's emphasis on university preparation and EJU support, it can be assumed that a significant number of graduates successfully gain admission to universities, graduate schools, and vocational colleges throughout Japan each year.
+Ask the school which universities and vocational schools its recent graduates entered.
 
 The school likely offers a range of support services to assist students with their higher education and career goals, including:
 
@@ -127,7 +127,7 @@ While specific data on career pathways is unavailable, North River may provide r
 
 ## Accommodation & Living Support
 
-North River Japanese Language School offers dormitory options for its students, providing a convenient and affordable housing solution. The data indicates that single rooms are available, offering students privacy and a dedicated study space. While specific details on the types of dormitories, costs, and distances from the school are not provided, it can be assumed that the school offers a range of options to suit different budgets and preferences.
+North River Japanese Language School offers dormitory options for its students, providing a convenient and affordable housing solution. Single rooms are available, offering students privacy and a dedicated study space. While specific details on the types of dormitories, costs, and distances from the school are not provided, it can be assumed that the school offers a range of options to suit different budgets and preferences.
 
 Typically, dormitory accommodations in Japan include basic furnishings such as a bed, desk, chair, and closet. Shared facilities may include bathrooms, kitchens, and laundry rooms. The school may also offer common areas for students to socialize and relax.
 
@@ -141,7 +141,7 @@ In addition to providing dormitory accommodations, North River likely assists st
 
 ## Tuition, Fees & Scholarships
 
-Here's a detailed table of estimated first-year costs for the University Preparatory Courses at North River Japanese Language School. These figures are based on the total fees provided in the data and do not include living expenses or other miscellaneous costs.
+Here's a detailed table of estimated first-year costs for the University Preparatory Courses at North River Japanese Language School. These figures are the school's listed totals and do not include living expenses or other miscellaneous costs.
 
 | Course Name                  | Admission Month | Duration       | Total Fees (JPY) | Estimated First-Year Cost (JPY) |
 | :--------------------------- | :-------------- | :------------- | :--------------- | :------------------------------- |

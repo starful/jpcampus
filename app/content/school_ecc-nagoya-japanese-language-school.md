@@ -95,7 +95,7 @@ The teaching style aims for balanced language acquisition and includes the follo
 
 ECC Japanese Language Institute Nagoya School provides an international environment where students from various countries study together. Students from various countries such as South Korea, China, Vietnam, and the United States interact with each other and can experience various cultures. This international environment helps students develop a global sensibility and broaden their international perspectives. The school supports various activities so that students can interact and build friendships with each other. Through various events such as welcome parties, sports days, and cultural experiences, students can get to know each other and enjoy school life.
 
-(Specific information on the number of students is not available in the provided data. The analysis is based on information from general Japanese language schools.)
+Ask the school how many international students it has now and which countries they come from.
 
 In general, Japanese language schools are places where students of various nationalities gather, and the nationality ratio may vary from school to school. However, students from Asian countries generally account for a large proportion. In particular, there are many students from East Asian and Southeast Asian countries such as South Korea, China, and Vietnam, and recently, the number of students from Western countries such as Europe and the United States has also been increasing. ECC Nagoya is also expected to provide an environment where students of various nationalities study together.
 
@@ -118,7 +118,7 @@ The specific support system is as follows:
 
 ECC Japanese Language Institute Nagoya School offers a variety of accommodation options so that students can live comfortably and safely. Students can choose accommodation according to their budget and preferences from various options such as school dormitories, share houses, and homestays. School dormitories are located close to the school and provide a safe and convenient living environment. The dormitory is fully equipped with convenient facilities such as a cafeteria, laundry room, and lounge, and a manager is on-site to ensure students' safety. Share houses are accommodation where several students live together, providing a good opportunity to experience life in Japan at a low cost. Homestays are a special experience where students live with a Japanese family and directly experience Japanese culture and lifestyle.
 
-(Since the provided data lacks specific dormitory information, it is based on general Japanese language school dormitory information.)
+Ask the school about room types, monthly costs and the distance to the classrooms.
 
 General Japanese language school dormitories have the following characteristics:
 
@@ -141,6 +141,6 @@ Tuition at ECC Japanese Language Institute Nagoya School varies depending on the
 | Comprehensive Japanese 1 Year 6-Month Course | (Estimated) 50,000 | (Estimated) 550,000 | (Estimated) 30,000 | 1,202,750 | Includes textbook fees, insurance premiums, etc., based on 1 year and 6 months |
 | Comprehensive Japanese 1-Year Course | (Estimated) 50,000 | (Estimated) 725,500 | (Estimated) 50,000 | 825,500 | Includes textbook fees, insurance premiums, etc. |
 
-**Note:** The table above shows estimated tuition information based on the provided data and information from general Japanese language schools. Please inquire about the exact tuition fee on the school's website or from the admissions officer. Tuition fees are subject to change every year.
+**Note:** The table above shows estimated amounts. Please inquire about the exact tuition fee on the school's website or from the admissions officer. Tuition fees are subject to change every year.
 
 The school operates a tuition installment payment system to reduce the financial burden on students. You can inquire about tuition payment methods and procedures on the school's website or from the admissions officer. In addition, it provides information on scholarships provided by the Japanese government or private organizations and supports students in receiving scholarships. The school is committed to helping students focus on their studies without financial difficulties.

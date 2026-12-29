@@ -148,15 +148,7 @@ The tuition fees for Kobe Institute of Japanese Language are competitive and pro
 
 It's important to note that these figures are likely total fees and can be broken down into annual tuition, admission fees, and other miscellaneous costs. While specific details on installment payment options and scholarship availability are not provided on the source website, the school does advertise scholarships for international students. Prospective students are encouraged to inquire directly with the school's administration for detailed information on these aspects.
 
-A potential breakdown of the General 2-Year Course tuition (example):
-
-| Fee Type                           | Estimated Cost (JPY) | Notes                                          |
-| ---------------------------------- | -------------------- | ---------------------------------------------- |
-| Admission Fee                      | ¥50,000 - ¥80,000    | One-time fee                                   |
-| Tuition (Annual)                   | ¥700,000 - ¥750,000  | Paid annually                                  |
-| Facility Fee (Annual)              | ¥20,000 - ¥30,000    | For maintenance and usage of school facilities |
-| Textbook Fee (Annual)              | ¥20,000 - ¥30,000    | Varies depending on level                      |
-| Other Fees (Insurance, Activities) | ¥10,000 - ¥20,000    |                                                |
+Ask the school for the full fee breakdown and what you pay in the first year.
 
 _Note: These are estimated costs. Contact the school directly for accurate and up-to-date information._
 

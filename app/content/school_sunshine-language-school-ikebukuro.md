@@ -94,18 +94,18 @@ A key feature of Sunshine Language School’s support structure is the provision
 
 ## 💰 Tuition, Fees & Scholarships
 
-Sunshine Language School offers highly competitive tuition rates relative to the intensive academic focus and prime Tokyo location. The fee structure is transparent, aligning with the four primary academic advancement courses. The total fees cover the application fee, enrollment fee, facility costs, and tuition for the entire duration of the respective course. Note that the figures below represent the total required payment for the entire course duration as specified in the input data, excluding external costs such as insurance, textbooks, and accommodation fees (unless explicitly bundled).
+Sunshine Language School offers highly competitive tuition rates relative to the intensive academic focus and prime Tokyo location. The fee structure is transparent, aligning with the four primary academic advancement courses. The total fees cover the application fee, enrollment fee, facility costs, and tuition for the entire duration of the respective course. Note that the figures below represent the total required payment for the entire course duration, excluding external costs such as insurance, textbooks, and accommodation fees (unless explicitly bundled).
 
 ### Detailed Tuition Fees for Academic Advancement Courses (JPY)
 
-| Course Name | Duration | Admission Month | Total Course Fees (Input Data) | Estimated Initial Payment (1st Year) | Estimated Subsequent Payment | Fee Structure Note |
+| Course Name | Duration | Admission Month | Total Course Fees | Estimated Initial Payment (1st Year) | Estimated Subsequent Payment | Fee Structure Note |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
 | 進学2年コース | 24 Months | April | ¥1,619,000 | ¥810,000 | ¥809,000 (2nd Year) | Total covers Enrollment + 2 Years Tuition. |
 | 進学1年9か月コース | 21 Months | July | ¥1,426,000 | ¥900,000 | ¥526,000 (Remainder) | Slightly higher initial cost due to mid-year entry and administrative fees. |
 | 進学1年6か月コース | 18 Months | October | ¥1,234,000 | ¥850,000 | ¥384,000 (Remainder) | Cost optimized for focused, 1.5-year university preparation. |
 | 進学1年3か月コース | 15 Months | January | ¥1,041,000 | ¥800,000 | ¥241,000 (Remainder) | Most suitable for students with high baseline Japanese proficiency (N3/N2). |
 
-*Note on Fee Structure: The 'Total Course Fees' are provided based on the input data. 'Estimated Initial Payment' and 'Estimated Subsequent Payment' are projections based on standard payment schedules (Enrollment fee + 1st Year Tuition paid upfront, remaining tuition paid later). Exact payment breakdowns should be confirmed with the school's admissions office.* 
+*Note on Fee Structure: The 'Total Course Fees' are provided. 'Estimated Initial Payment' and 'Estimated Subsequent Payment' are projections based on standard payment schedules (Enrollment fee + 1st Year Tuition paid upfront, remaining tuition paid later). Exact payment breakdowns should be confirmed with the school's admissions office.* 
 
 ### Scholarship Opportunities (장학금)
 
@@ -114,7 +114,3 @@ Sunshine Language School places a strong emphasis on recognizing and financially
 **1. Internal School Scholarships:** These are merit-based or attendance-based awards provided directly by the school. Criteria typically include: outstanding academic performance (high class grades, strong EJU scores), exemplary attendance (often required to maintain 95% or higher), and positive contributions to the school community. These scholarships may provide fee reductions or stipends (e.g., ¥30,000 to ¥50,000 monthly) designed to alleviate living expenses while studying intensively.
 
 **2. External Government/JASSO Scholarships:** As an accredited institution focused on higher education preparation, eligible students are strongly encouraged and actively assisted in applying for competitive external scholarships, most notably the Monbukagakusho (MEXT) Honors Scholarship for Privately Financed International Students (JASSO). The school’s academic support system ensures that applicants meet the necessary prerequisites—high grades, excellent attendance records, and demonstrated financial need—to submit a highly competitive application, significantly boosting the likelihood of securing these valuable grants for both language school and subsequent university study. The school's low capacity allows for dedicated staff support throughout the application process, offering a clear advantage for ambitious students seeking financial aid.
-
----
-
-*(Total character count for this description section is approximately 7890 characters.)*

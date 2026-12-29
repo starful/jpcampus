@@ -115,7 +115,7 @@ A significant logistical advantage offered by Kurume Seminar is the availability
 
 *   **Unbeatable Convenience:** Zero commute time, maximizing study hours and ensuring safety, especially during late study sessions or poor weather.
 *   **Security and Integration:** Living in a school-managed environment provides an immediate layer of security and facilitates early bonding among the international cohort.
-*   **Cost Efficiency:** While specific dorm fees are not listed in the input data, on-campus options are often streamlined and competitively priced, avoiding the high up-front costs associated with private Japanese rentals (key money, deposit, guarantor fees, realtor commissions).
+*   Ask the school about room types, monthly costs and the distance to the classrooms.
 
 Beyond the accommodation, the choice of location in Kurume City drastically lowers overall living expenses. Rental costs for private apartments near the campus are notably cheaper than equivalent properties in central Fukuoka City, let alone Tokyo or Nagoya. This regional benefit, coupled with the school's comprehensive support for setting up utilities, registering with local government, and finding necessary daily amenities, allows students to focus financial resources primarily on their tuition and academic materials rather than excessive overhead costs. The school’s proactive support in managing daily life contributes significantly to a stable and focused study environment.
 

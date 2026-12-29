@@ -134,4 +134,4 @@ For budgeting, students must additionally account for the following estimated ex
 *   **Art Supplies:** This is a significant variable cost for art students, potentially requiring thousands of yen monthly for specialized materials (e.g., paints, canvases, clay, printmaking materials).
 *   **Living Expenses:** Food, utilities, transportation, and personal expenses (budget ¥80,000–¥120,000 per month).
 
-While the data does not specify scholarship availability, specialized preparatory schools often offer internal merit-based scholarships or fee reductions linked to portfolio quality or high performance in the EJU/JLPT. Prospective students are strongly advised to inquire directly about any financial aid options, especially those targeted at students demonstrating exceptional artistic talent or financial need, given the high investment required for this specialized track.
+Ask the school whether it has its own scholarships. You can also check scholarships from outside organisations, such as JASSO.

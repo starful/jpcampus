@@ -122,7 +122,7 @@ Shizuoka International Language Academy offers a highly competitive fee structur
 
 **Estimated First-Year Cost Breakdown (Long-Term Course)**
 
-The input data suggests a total cost of ¥1,246,000 for the full 2-year course. However, standard practice requires payment of the first year's fees upon enrollment. We will structure the table based on typical Japanese language school standards while acknowledging the competitive nature of SILA's total program cost:
+The total cost is ¥1,246,000 for the full 2-year course. However, standard practice requires payment of the first year's fees upon enrollment. We will structure the table based on typical Japanese language school standards while acknowledging the competitive nature of SILA's total program cost:
 
 | Expense Category | Amount (JPY) | Details |
 | :--- | :--- | :--- |

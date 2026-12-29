@@ -68,7 +68,7 @@ The school's dedication to student success is reflected in its consistently high
 
 ## Student Body & Campus Life
 
-Based on the provided data, the school has a capacity of 80 students. However, the metadata indicates that there are currently *0 international students*. This suggests that the program is either relatively new, in a period of restructuring, or primarily serves domestic students. Should the international student population increase, the school would ideally aim for diversity. A balanced nationality mix enhances the learning experience by fostering cross-cultural understanding and broadening perspectives. Ideally, no single nationality should dominate the student body. A healthy mix might include students from various Asian countries (China, Korea, Vietnam, Thailand, Indonesia), as well as students from Europe, North America, and South America.
+Ask the school how many international students it has now and which countries they come from.
 
 While specific details about campus facilities are not provided, it is reasonable to assume that the school offers standard amenities such as classrooms, a library or study area, a computer lab with internet access, and a student lounge. Given the school's focus on university preparation, the library would likely contain a collection of EJU preparation materials, university entrance exam past papers, and resources on Japanese higher education. The computer lab would provide students with access to online learning platforms and research databases.
 
@@ -84,7 +84,7 @@ The school's relatively small size would likely contribute to a close-knit and s
 
 ## University & Career Pathways
 
-While the provided data doesn't include a specific table of past university admission records, the school's stated focus on university advancement strongly suggests that it maintains a track record of successful placements. Potential students should inquire directly about the universities to which past graduates have been admitted. Strong programs often have connections with specific universities or departments.
+Ask the school which universities and vocational schools its recent graduates entered.
 
 The school provides comprehensive support systems to assist students in both higher education and job-seeking endeavors.
 
@@ -109,13 +109,8 @@ Students should inquire directly with the school about the specific types of car
 
 ## Accommodation & Living Support
 
-The data indicates that dormitory accommodation is available, which is a significant advantage for international students who are new to Japan. Unfortunately, the provided data lacks specifics on the dormitory's features, cost, and distance from the school. Potential students should inquire about the following:
+Dormitory accommodation is available, which is a significant advantage for international students who are new to Japan. Ask the school about room types, monthly costs and the distance to the classrooms.
 
-*   **Dormitory type:** Is it a single room, shared room, or apartment-style dormitory?
-*   **Cost:** What is the monthly rent, and what utilities are included?
-*   **Distance:** How far is the dormitory from the school, and what transportation options are available?
-*   **Amenities:** What amenities are provided in the dormitory, such as furniture, appliances, and internet access?
-*   **Rules and regulations:** What are the rules and regulations for living in the dormitory?
 
 In addition to dormitory accommodation, the school likely provides assistance with other aspects of settling into life in Japan, such as:
 
@@ -130,7 +125,7 @@ The school's commitment to providing comprehensive living support helps to ease 
 
 ## Tuition, Fees & Scholarships
 
-The following is a detailed breakdown of first-year costs based on the provided data, along with potential scholarship opportunities:
+The following is a detailed breakdown of first-year costs, along with potential scholarship opportunities:
 
 | Expense                     | Amount (JPY) - 2-Year Course | Amount (JPY) - 1.5-Year Course | Notes                                                                                                      |
 | :-------------------------- | :--------------------------- | :----------------------------- | :--------------------------------------------------------------------------------------------------------- |

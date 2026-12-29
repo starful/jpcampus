@@ -120,7 +120,7 @@ Beyond housing, Waseda Gaigo provides robust administrative and life support vit
 
 ## Tuition, Fees & Scholarships
 
-One notable finding from the input data is the highly competitive tuition structure offered by Waseda Foreign Language College, especially considering its prime Tokyo location and specialized Senmon Gakko status. The fees are significantly below the median for comparable academically focused schools in the Shinjuku/Tokyo region, representing excellent value for the level of intensive instruction and placement support provided.
+One notable point is the highly competitive tuition structure offered by Waseda Foreign Language College, especially considering its prime Tokyo location and specialized Senmon Gakko status. The fees are significantly below the median for comparable academically focused schools in the Shinjuku/Tokyo region, representing excellent value for the level of intensive instruction and placement support provided.
 
 ### Detailed Course Cost Breakdown
 
@@ -135,7 +135,7 @@ The listed 'Total Fees' typically cover the core tuition, facility fees, and ess
 
 ### Financial Aid and Scholarship Opportunities
 
-While specific, institution-internal scholarships are not detailed in the basic data, all reputable and accredited Japanese language institutions, including Waseda Foreign Language College, actively support students in accessing various financial aid programs:
+Ask the school about its own scholarships. All reputable and accredited Japanese language institutions, including Waseda Foreign Language College, actively support students in accessing various financial aid programs:
 
 *   **MEXT Honors Scholarship (Learning Assistance for Privately Financed International Students):** This is the most prestigious external scholarship, administered by JASSO (Japan Student Services Organization). High-performing, fully enrolled students with excellent attendance records (typically 95% or higher) and strong academic results (EJU scores) are nominated by the school for a monthly stipend (approx. ¥48,000) to support living expenses.
 *   **School-Internal Merit Scholarships:** Due to the school’s high academic focus, it is highly plausible that they offer internal scholarships for Outstanding Performance (e.g., top EJU score achieved by a student), High Attendance (perfect attendance), or exemplary participation in academic competitions (e.g., Speech Contests). These often take the form of a partial tuition waiver for the subsequent semester or a lump-sum award.

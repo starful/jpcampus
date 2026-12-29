@@ -74,8 +74,6 @@ seo_description: Learn Japanese at Osaka YMCA Gakuin. Check 2026 tuition fees, c
 ---
 
 
-
-
 ## 🏫 School Overview & Philosophy
 
 Osaka YMCA Gakuin is a highly respected Japanese language institution located in the vibrant city of Osaka, benefiting from the global reputation and established educational philosophy of the YMCA movement. Unlike many private language schools, the YMCA operates as a non-profit organization dedicated not only to linguistic instruction but also to the holistic development of its students—focusing on mind, body, and spirit. This commitment translates into a learning environment that is supportive, ethical, and community-oriented, offering a sense of stability and reassurance for international students and their families. The school’s mission extends beyond simply passing the JLPT or EJU; it aims to cultivate global citizens who are prepared to live, work, and contribute effectively within Japanese society and beyond.

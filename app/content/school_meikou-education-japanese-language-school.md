@@ -122,7 +122,7 @@ Meikou Education Japanese Language School’s tuition structure reflects the hig
 
 **Detailed Course Fee Breakdown (Initial Year)**
 
-The following table outlines the total fees (inclusive of enrollment, tuition, and miscellaneous fees, but exclusive of external costs like textbooks or insurance) for the various progression course lengths offered, based on the input data:
+The following table outlines the total fees (inclusive of enrollment, tuition, and miscellaneous fees, but exclusive of external costs like textbooks or insurance) for the various progression course lengths offered:
 
 | Course Name (English Translation) | Admission Month | Duration | Total Fees (JPY) | Approximate USD Equivalent* | Structure Rationale |
 | :--- | :--- | :--- | :--- | :--- | :--- |

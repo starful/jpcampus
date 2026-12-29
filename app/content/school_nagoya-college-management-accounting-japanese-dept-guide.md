@@ -135,7 +135,7 @@ Beyond accommodation, the administrative staff provides continuous support for a
 
 ## Tuition, Fees & Scholarships
 
-The tuition structure at Nagoya College of Management and Accounting, Japanese Language Department, reflects the academic rigor, intensive course offerings (including specialized EJU/Subject training), and the integrated nature of the institution. While the total fees provided in the source data serve as an excellent baseline, the structure below reflects the typical detailed breakdown for preparatory Japanese language courses in Japan, estimated for the Nagoya region.
+The tuition structure at Nagoya College of Management and Accounting, Japanese Language Department, reflects the academic rigor, intensive course offerings (including specialized EJU/Subject training), and the integrated nature of the institution. The structure below reflects the typical detailed breakdown for preparatory Japanese language courses in Japan, estimated for the Nagoya region.
 
 ### Tuition and Fee Structure (Estimated Breakdown)
 
@@ -149,7 +149,7 @@ The tuition structure at Nagoya College of Management and Accounting, Japanese L
 | **Materials/Textbook Fee** (Approx.) | ¥89,000 | ¥74,000 |
 | **Insurance/Maintenance/Other** | ¥100,000 | ¥70,000 |
 | **TOTAL Estimated Cost** | **¥1,439,000** | **¥1,374,000** |
-| **Source Data Total Provided** | **¥1,639,000** | **¥1,249,000** |
+| **Total for the whole course** | **¥1,639,000** | **¥1,249,000** |
 
 *Note: Due to variations in fee structures, the school’s officially quoted total (¥1,639,000 for 2 years and ¥1,249,000 for 1.5 years) should be considered the definitive figure, reflecting specific institutional costs which may include compulsory insurance or progression support fees not detailed in the standard breakdown above. Students should always request the most current, official invoice from the school.* 
 

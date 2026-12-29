@@ -47,7 +47,7 @@ Shizuoka International School offers a focused and supportive environment for in
 
 ## Location & Surroundings
 
-Located in the Sena district of Aoi Ward in Shizuoka City, Shizuoka Prefecture, the school offers a setting away from the bustle of major metropolitan areas. Shizuoka is known for its beautiful natural surroundings, including views of Mount Fuji and its proximity to the Pacific coast. While the provided data doesn't specify nearby amenities, it's likely that convenience stores and other essential services are within easy reach. Detailed information on specific transportation options and travel times from major stations isn't provided, but further research would be beneficial for prospective students. For example, researching the nearest JR train stations (e.g., Shizuoka Station) and bus lines from the school would provide a much better picture of convenience and commute times.
+Located in the Sena district of Aoi Ward in Shizuoka City, Shizuoka Prefecture, the school offers a setting away from the bustle of major metropolitan areas. Shizuoka is known for its beautiful natural surroundings, including views of Mount Fuji and its proximity to the Pacific coast. Check the route and travel time from the nearest station before you decide.
 
 *   **Transportation Options:**
     *   Walking: Time to be determined, depending on distance to bus stops/stations.

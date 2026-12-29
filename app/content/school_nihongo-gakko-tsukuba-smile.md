@@ -95,7 +95,7 @@ The school also assists students with initial setup in Japan, including opening 
 
 ## Tuition, Fees & Scholarships
 
-While the provided data includes the total fees for different courses, a more detailed breakdown of first-year costs is not available. However, typical first-year costs generally include tuition fees, admission fees, and accommodation fees. Other expenses to consider include textbooks, health insurance, and living expenses.
+Other expenses to consider include textbooks, health insurance, and living expenses. Ask the school for the full fee breakdown and what you pay in the first year.
 
 | Fee Type             | Estimated Cost (JPY) | Description                                                                                                                    |
 | :------------------- | :------------------- | :----------------------------------------------------------------------------------------------------------------------------- |

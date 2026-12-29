@@ -48,8 +48,6 @@ tuition: {}
 ---
 
 
-
-
 ## School Overview
 
 Abeno Japanese Language School, located in Osaka, is dedicated to providing international students with comprehensive language education and robust support for their academic and professional aspirations in Japan. While specific details about its founding date and precise educational philosophy may require further research, the school's focus on university preparation, conversational skills, and student support demonstrates a commitment to holistic development.
@@ -147,7 +145,7 @@ Dormitories are usually located within a reasonable commute distance (15-30 minu
 
 Abeno Japanese Language School's tuition fees are competitive and reflect the quality of education and support services provided. The fees generally cover tuition, textbooks, and other learning materials.
 
-**Tuition Breakdown (Based on Data Provided):**
+**Tuition Breakdown:**
 
 | Course                                               | Total Fees | Admission Month | Notes |
 | ---------------------------------------------------- | ---------- | --------------- | ----- |

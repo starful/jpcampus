@@ -95,18 +95,15 @@ Kazan Society Toa Academy is committed to providing comprehensive support to stu
 *   **Application Assistance:** Assistance with filling out application forms and preparing necessary documents.
 *   **Interview Practice:** Simulated interviews to help students develop confidence and effective communication skills.
 
-While specific university acceptance records and job hunting support details aren't readily available in the provided data, the school's strong focus on university preparation suggests a robust support system for students aiming for higher education. Students should inquire directly with the school about their recent university placement rates and any specific job-hunting assistance they offer.
+Ask the school which universities and vocational schools its recent graduates entered.
 
 ## Accommodation & Facilities
 
 Kazan Society Toa Academy offers dormitory accommodation for international students. Living in the dormitory provides students with a convenient and supportive living environment. While detailed information about the dormitory types and commute times isn't provided, the school is likely to offer dormitories within a reasonable distance from the school.
 
-Contact the school directly for more information on dormitory options, room types (single, double, etc.), amenities, and commute times. However, consider these hypothetical costs:
+Contact the school directly for more information on dormitory options, room types (single, double, etc.), amenities, and commute times.
 
-*   **Single Room:** Monthly Rent (Approx.) ¥60,000, Utilities (Approx.) ¥10,000, Other Fees (Approx.) ¥5,000, Total Monthly Cost (Approx.) ¥75,000
-*   **Shared Room:** Monthly Rent (Approx.) ¥40,000, Utilities (Approx.) ¥8,000, Other Fees (Approx.) ¥5,000, Total Monthly Cost (Approx.) ¥53,000
-
-**Note:** These are approximate costs. Contact the school for precise dormitory fees.
+Ask the school about room types, monthly costs and the distance to the classrooms.
 
 ## Tuition & Scholarships
 
@@ -117,14 +114,9 @@ Kazan Society Toa Academy offers different course durations with varying tuition
 *   **University Preparation Course - 1 year 9 months:** Admission Month: 7, Total Fees: ¥1,400,000
 *   **University Preparation Course - 2 years:** Admission Month: 4, Total Fees: ¥1,590,000
 
-It's important to note that these total fees likely include tuition, entrance fees, and other administrative costs. A typical breakdown _might_ look like this (this is an example - confirm with the school):
+It's important to note that these total fees likely include tuition, entrance fees, and other administrative costs. Ask the school for the amount of each item.
 
-*   **Entrance Fee:** ¥50,000 (Approx.)
-*   **Tuition:** ¥[Remaining Amount]
-*   **Facility Fee:** ¥[Variable]
-*   **Textbook Fee:** ¥[Variable]
-
-Contact the school directly to inquire about installment payment options and available scholarships. Many Japanese language schools offer scholarships based on academic merit or financial need. Nisshinkyo (the source URL's organization) may also have scholarship information.
+Contact the school directly to inquire about installment payment options and available scholarships. Many Japanese language schools offer scholarships based on academic merit or financial need.
 
 ## Summary & Recommendation
 
@@ -138,7 +130,6 @@ Contact the school directly to inquire about installment payment options and ava
 
 **Cons:**
 
-*   **Limited Information:** The provided data lacks detailed information on university placement rates, job hunting support, and dormitory specifics. Prospective students need to contact the school directly.
 *   **Fees:** Tuition fees can be a significant investment. Investigate scholarship options.
 
 **Who is this school for?**

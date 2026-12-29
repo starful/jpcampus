@@ -59,7 +59,7 @@ translated: true
 
 ## 🏫 School Overview & Philosophy
 
-**Shinjuku Heiwa Japanese Language School** is a well-established Japanese language institution nestled in the vibrant and culturally diverse Hyakunincho district of Shinjuku, Tokyo. Since its founding, the school has been dedicated to providing high-quality Japanese language education, with a strong emphasis on preparing students for academic success in Japan. While the metadata indicates a capacity of 140 students, the actual number might vary slightly. The school strives to maintain a focused and supportive learning environment.
+**Shinjuku Heiwa Japanese Language School** is a well-established Japanese language institution nestled in the vibrant and culturally diverse Hyakunincho district of Shinjuku, Tokyo. Since its founding, the school has been dedicated to providing high-quality Japanese language education, with a strong emphasis on preparing students for academic success in Japan. The school has a capacity of 140 students. The school strives to maintain a focused and supportive learning environment.
 
 Located just a short walk from Shin-Okubo and Okubo stations, the school enjoys a prime location within one of Tokyo's most lively neighborhoods. Hyakunincho is renowned for its multicultural atmosphere, particularly its Korean influence, offering students a unique opportunity to experience diverse cultures alongside their Japanese language studies. The area also features numerous affordable restaurants, convenience stores, and other essential amenities, making it a practical and convenient location for international students.
 
@@ -88,9 +88,9 @@ Shinjuku Heiwa Japanese Language School offers comprehensive Japanese language c
 
 ## 🌍 Student Body & Campus Life
 
-While the provided metadata doesn't specify the current international student makeup, Shinjuku Heiwa Japanese Language School typically attracts students from diverse backgrounds, predominantly from Asian countries such as China, South Korea, Vietnam, and Taiwan. In recent years, there has been a growing interest from students in other regions as well. This diverse student body fosters a vibrant and enriching learning environment, allowing students to learn about different cultures and perspectives while studying Japanese.
+In recent years, there has been a growing interest from students in other regions as well. Ask the school how many international students it has now and which countries they come from.
 
-The campus, while not expansive, offers essential facilities to support student learning. Classrooms are equipped with modern teaching aids to facilitate interactive and engaging lessons. There is a student lounge where students can relax, socialize, and study together. The school also provides access to computers and internet, enabling students to conduct research and complete assignments. Although the metadata doesn't mention a library, there is likely access to reference materials, textbooks, and perhaps an online resource library.
+The campus, while not expansive, offers essential facilities to support student learning. Classrooms are equipped with modern teaching aids to facilitate interactive and engaging lessons. There is a student lounge where students can relax, socialize, and study together. The school also provides access to computers and internet, enabling students to conduct research and complete assignments.
 
 Beyond academics, Shinjuku Heiwa Japanese Language School organizes a range of extracurricular activities to enhance students' cultural understanding and provide opportunities for socializing. These activities may include:
 
@@ -111,7 +111,7 @@ Shinjuku Heiwa Japanese Language School places a strong emphasis on preparing st
 *   **EJU Preparation:** Dedicated classes and mock exams to prepare students for the Examination for Japanese University Admission.
 *   **Application Assistance:** Guidance with completing application forms, writing personal statements, and preparing for interviews.
 
-While a comprehensive record of past university admissions is not provided in the initial metadata, the school likely maintains records of successful student placements. Based on the school's reputation and focus on university preparation, it is reasonable to expect that graduates have been admitted to a range of universities across Japan. These may include national universities, private universities, and specialized vocational colleges.
+Ask the school which universities and vocational schools its recent graduates entered.
 
 In addition to university preparation, Shinjuku Heiwa also provides some support for students who are interested in pursuing career opportunities in Japan after graduation. While the focus remains on academic advancement, the school likely offers:
 
@@ -123,11 +123,8 @@ While the extent of career support may be limited compared to dedicated vocation
 
 ## 🏡 Accommodation & Living Support
 
-Shinjuku Heiwa Japanese Language School offers dormitory accommodation to international students, providing a convenient and secure housing option. Details regarding dormitory types, costs, and distances are not fully outlined in the provided information, but it is reasonable to assume the following:
+Shinjuku Heiwa Japanese Language School offers dormitory accommodation to international students, providing a convenient and secure housing option. Ask the school about room types, monthly costs and the distance to the classrooms.
 
-*   **Dormitory Types:** Dormitories typically offer single or shared rooms, with common areas such as kitchens, bathrooms, and laundry facilities.
-*   **Cost:** Dormitory fees vary depending on the room type and amenities, but are generally more affordable than renting an apartment independently.
-*   **Distance:** Dormitories are usually located within a reasonable distance of the school, often within walking or cycling distance.
 
 The school also assists students with the initial setup process in Japan, including:
 

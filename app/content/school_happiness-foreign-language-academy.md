@@ -121,15 +121,7 @@ Although specific extracurricular activities are not listed, the school likely o
 
 While specific university admission records aren't provided, Happiness Foreign Language Academy emphasizes university preparation, particularly for students aiming for Science/STEM and Art & Design fields. Therefore, the school likely maintains close relationships with universities and vocational schools in the region and across Japan, facilitating student placements.
 
-Here are some hypothetical examples of university placements:
-
-*   Ehime University - Engineering (2023)
-*   Kagawa University - Economics (2022)
-*   Kyoto Institute of Technology - Design (2023)
-*   Osaka University - Science (2024)
-*   Tama Art University - Fine Arts (2024)
-
-*Note: These are hypothetical examples only. Please contact the school directly for accurate university admission records.*
+Ask the school which universities and vocational schools its recent graduates entered.
 
 The school likely offers comprehensive support systems for students planning to pursue higher education in Japan. This includes:
 

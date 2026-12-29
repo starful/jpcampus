@@ -58,8 +58,6 @@ tuition: {}
 ---
 
 
-
-
 ## School Overview & Philosophy
 
 Sakura Japanese Language Academy (さくら日本語学院), located in the charming town of Shingu-machi, Fukuoka Prefecture, is a reputable institution dedicated to supporting the academic goals of international students. With a capacity of 496 students, the academy offers a supportive and structured environment for those aiming to pursue higher education in Japan. Situated away from the busy city center, Sakura provides a peaceful learning atmosphere, allowing students to focus on their studies while maintaining convenient access to the greater Fukuoka metropolitan area. The Academy aims to develop not only language skills but also the comprehensive abilities and cultural understanding necessary for success in Japanese universities, graduate schools, and vocational colleges.
@@ -102,7 +100,7 @@ This one-year course, starting in April, mirrors the comprehensive curriculum an
 
 ## Student Body & Campus Life
 
-While the provided data indicates limited information on the specific international student demographics at Sakura Japanese Language Academy, the school's capacity of 496 students suggests the potential for a diverse student body, depending on the intake policies. Typically, Japanese language schools attract students from various countries, including China, Korea, Vietnam, Nepal, Indonesia, and Western nations. A diverse student body enriches the learning environment, providing opportunities for cross-cultural exchange and friendship.
+A diverse student body enriches the learning environment, providing opportunities for cross-cultural exchange and friendship. Ask the school how many international students it has now and which countries they come from.
 
 Based on common practices in Japanese language schools, Sakura Japanese Language Academy likely offers a range of campus facilities to support student learning and well-being. These may include well-equipped classrooms, a library or resource center, computer labs, and common areas for relaxation and socializing. Wi-Fi access is generally available throughout the campus, allowing students to stay connected and access online resources.
 
@@ -110,7 +108,7 @@ In addition to academic studies, Sakura Japanese Language Academy likely organiz
 
 ## University & Career Pathways
 
-While specific university admission records for Sakura Japanese Language Academy are not available in the provided data, language schools dedicated to university preparation typically maintain strong relationships with universities and vocational schools in Japan. They provide students with comprehensive support in navigating the application process, including guidance on selecting suitable programs, preparing application materials, and practicing for interviews.
+They provide students with comprehensive support in navigating the application process, including guidance on selecting suitable programs, preparing application materials, and practicing for interviews. Ask the school which universities and vocational schools its recent graduates entered.
 
 Based on general practices, Sakura Japanese Language Academy likely offers the following support systems for students aiming for higher education:
 
@@ -129,21 +127,9 @@ While the primary focus is on university advancement, some language schools also
 *   **Networking Events:** Opportunities to network with potential employers.
 *   **Information on Japanese work culture:** Guidance on customs and etiquette for working in Japan.
 
-**Example University Admission Record Table (Hypothetical):**
-
-| University Name                  | Faculty                 | Number of Students Admitted (Past Year) |
-| :------------------------------- | :---------------------- | :------------------------------------------ |
-| Kyushu University                 | Engineering             | 5                                             |
-| Fukuoka University                | Economics               | 3                                             |
-| Seinan Gakuin University          | Literature              | 2                                             |
-| Ritsumeikan Asia Pacific University | International Business  | 4                                             |
-| Kitakyushu University            | Foreign Languages       | 1                                             |
-
-**Note:** This table is hypothetical and based on typical university admissions from Japanese language schools. Actual admissions data may vary.
-
 ## Accommodation & Living Support
 
-Sakura Japanese Language Academy offers dormitory accommodation for its students. Specific details regarding the types of dormitory rooms available (e.g., single, double, shared), costs, and distance from the school are not included in the provided data. However, it is common for language school dormitories to offer basic amenities such as beds, desks, chairs, and shared bathrooms and kitchen facilities. Dormitory fees typically range from ¥30,000 to ¥60,000 per month, depending on the type of room and location. The distance from the school can vary, but many dormitories are within walking or cycling distance to ensure students can easily commute to classes.
+Sakura Japanese Language Academy offers dormitory accommodation for its students. Ask the school about room types, monthly costs and the distance to the classrooms.
 
 In addition to dormitory accommodation, Sakura Japanese Language Academy likely assists students with their initial setup in Japan. This may include:
 
@@ -167,7 +153,7 @@ The tuition fees for the University Advancement courses at Sakura Japanese Langu
 | University Advancement Course D | January         | ¥1,015,000       |
 | University Advancement Course E | April           | ¥850,000         |
 
-A detailed breakdown of first-year costs is not available in the provided data, but typically includes:
+Ask the school for the full fee breakdown and what you pay in the first year.
 
 | Expense                         | Estimated Cost (JPY) | Notes                                                                         |
 | :------------------------------ | :------------------- | :---------------------------------------------------------------------------- |
@@ -181,7 +167,7 @@ A detailed breakdown of first-year costs is not available in the provided data, 
 
 **Note:** These are estimated costs and may vary depending on individual circumstances.
 
-Information on internal and external scholarships offered by Sakura Japanese Language Academy is not available in the provided data. However, it is common for language schools to offer some form of financial assistance to deserving students.
+Ask the school whether it has its own scholarships. You can also check scholarships from outside organisations, such as JASSO.
 
 Potential scholarship sources for international students in Japan include:
 

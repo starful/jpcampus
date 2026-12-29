@@ -83,7 +83,7 @@ KAI Japanese Language School distinguishes itself through its commitment to stud
 
 ## Student Body & Campus Life
 
-While the provided data indicates limited information on the specific nationality mix of the student body, KAI Japanese Language School likely attracts a diverse group of students from various countries, primarily from Asia, reflecting the general demographics of international students in Japan. Students from China, South Korea, Vietnam, and other Southeast Asian countries are likely well-represented. The school's strong academic focus and specialized support for STEM students might also attract students from countries with a strong emphasis on science and technology education. A broader student body offers opportunities for cross-cultural exchange and broadened perspectives.
+A broader student body offers opportunities for cross-cultural exchange and broadened perspectives. Ask the school how many international students it has now and which countries they come from.
 
 Given the school's capacity of 194 students, campus life is expected to foster a close-knit community where students can interact with each other and the faculty. Although specific details regarding campus facilities are not provided, language schools in Japan typically offer essential amenities such as classrooms, a library or study area, computer access, and a student lounge. The student lounge would likely be a place where students can relax, socialize, and study together. The school may also provide support services such as counseling, career guidance, and visa assistance.
 
@@ -99,7 +99,7 @@ In addition to supporting students pursuing higher education, KAI Japanese Langu
 
 ## Accommodation & Living Support
 
-While the provided data mentions the availability of a student dormitory, further details regarding the type, cost, and distance from the school are not specified. Typically, dormitories offered by language schools in Japan are basic but comfortable, providing students with a convenient and affordable housing option. These dormitories usually consist of single or shared rooms, with shared bathrooms and kitchen facilities. The cost of dormitory accommodation can vary depending on the size of the room, the location of the dormitory, and the amenities offered. It is likely that KAI Japanese Language School's dormitory is located within a reasonable distance from the school, allowing students to easily commute to classes.
+The cost of dormitory accommodation can vary depending on the size of the room, the location of the dormitory, and the amenities offered. Ask the school about room types, monthly costs and the distance to the classrooms.
 
 The school probably assists students with the initial setup in Japan, including finding accommodation, opening a bank account, and registering with the local authorities. Staff members are typically available to provide guidance and support to students as they navigate the complexities of life in a new country. The school may also offer airport pickup services and orientation programs to help students settle in quickly. Given its location in Kyoto, the school may provide information on local resources and services, such as supermarkets, hospitals, and transportation options. The availability of a dormitory can significantly ease the transition for new students, providing them with a secure and supportive living environment.
 

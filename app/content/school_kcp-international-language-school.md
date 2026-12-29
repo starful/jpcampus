@@ -90,7 +90,7 @@ KCP International Japanese Language School aims to provide not only academic exc
 
 ## Student Body & Campus Life
 
-While specific data on the current nationality mix is not provided (international_students = 0), KCP International Japanese Language School typically attracts students from various countries across Asia, Europe, and the Americas. Based on the school's focus on global citizenship, it is likely that the student body represents a diverse range of cultural backgrounds. This diversity creates a rich learning environment where students can learn from each other and broaden their perspectives.
+Ask the school how many international students it has now and which countries they come from.
 
 While specific details on campus facilities are not provided, it is reasonable to assume that KCP International Japanese Language School offers essential amenities for student learning and comfort. This likely includes well-equipped classrooms, a library or resource center, computer labs, and Wi-Fi access. The school's location in Shinjuku also provides easy access to a wide range of off-campus facilities, such as restaurants, cafes, shops, and entertainment venues.
 
@@ -139,7 +139,7 @@ The school's comprehensive living support services aim to ensure that internatio
 
 ## Tuition, Fees & Scholarships
 
-Here's a detailed table of first-year costs for each course based on the provided data, assuming an April entry for 2-year courses and October entry for 1.5-year courses, including application fee, tuition and facility fees:
+Here's a detailed table of first-year costs for each course, assuming an April entry for 2-year courses and October entry for 1.5-year courses, including application fee, tuition and facility fees:
 
 | Course Name                                    | Admission Month | Total Fees (JPY) |
 | ---------------------------------------------- | --------------- | ---------------- |

@@ -103,7 +103,7 @@ Jet Japanese Language School is also deeply committed to helping students achiev
 
 ## Student Body & Campus Life
 
-Given the school's location in a relatively quiet part of Tokyo, and its specialization in preparing students for higher education, the student body is likely composed of a diverse range of nationalities, with a significant proportion of students from Asian countries such as China, Korea, Vietnam, and Indonesia. Students from Western countries like the United States, Canada, and Europe may also be represented, albeit in smaller numbers. The school's focus on art and design could also attract a unique demographic of students specifically interested in pursuing creative fields in Japan. While the provided data indicates `international_students: 0`, this is likely a data error; language schools by their nature cater to international students.
+Ask the school how many international students it has now and which countries they come from.
 
 While specific details on campus facilities are limited, Jet Japanese Language School likely provides essential amenities such as classrooms equipped with audio-visual equipment, a library or resource center with Japanese language learning materials, and computer labs for students to access online resources and complete assignments. The school may also have common areas where students can relax, socialize, and practice their Japanese with each other. Given the school's relatively small size, the atmosphere is likely to be intimate and supportive, fostering a sense of community among students and staff.
 
@@ -113,15 +113,7 @@ Extracurricular activities likely play a vital role in the school's efforts to i
 
 While specific university admission records aren't directly provided, Jet Japanese Language School clearly places a strong emphasis on supporting students pursuing higher education. Therefore, they likely maintain a database of past university admissions and have experience guiding students through the application process.
 
-**Potential University Admission Records (Example):**
-
-| University Name | Faculty | Program | Student Nationality |
-|---|---|---|---|
-| Tokyo University of the Arts | Fine Arts | Painting | South Korea |
-| Musashino Art University | Design | Graphic Design | China |
-| Tama Art University | Art and Science | Information Design | Vietnam |
-| Waseda University | Social Sciences | International Relations | United States |
-| Keio University | Economics | Economics | Indonesia |
+Ask the school which universities and vocational schools its recent graduates entered.
 
 The school offers comprehensive support systems for students aiming for higher education. This likely includes:
 
