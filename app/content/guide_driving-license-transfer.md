@@ -7,124 +7,99 @@
   "tags": [
     "Settlement"
   ],
-  "description": "The 'Gaimen Kirikae' process at the license center.",
+  "description": "How to change a foreign driving licence to a Japanese one (gaimen kirikae): who can apply, documents, the 50-question check, exempt countries and Tokyo fees.",
   "thumbnail": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=500",
   "date": "2026-08-13"
 }
 ---
 
+## How do I change a foreign driving licence to a Japanese one?
 
-## Understanding Gaimen Kirikae: What This Process Actually Involves
+The procedure is called **gaimen kirikae** (外免切替). You apply at the driver's licence centre of the prefecture where you are registered as a resident. You need a valid foreign licence, a Japanese translation of it, a resident record (*juminhyo*), and proof that you stayed in the country that issued the licence for **at least three months in total after you got it**. Most applicants take a knowledge check and a driving check, but holders of licences from 29 countries and regions skip both.
 
-If you're an international resident in Japan holding a valid driving license from your home country, you cannot simply use it indefinitely. Depending on your nationality, your foreign license is only valid for driving in Japan for either one year from your entry date or until it expires, whichever comes first. To keep driving legally beyond that window, you need to convert it into a Japanese license through a process called **gaimen kirikae** (外免切替), literally "foreign license switch." This is handled at your local prefectural Driver's License Center (unmenkyo center), not at a regular government office, and it's distinct from taking the full Japanese driving test from scratch, which would require attending a driving school and passing a far more rigorous exam. Gaimen kirikae is the shortcut — but "shortcut" doesn't mean "easy." You'll still need to prove you actually drove in your home country, pass a knowledge check, an eyesight test, and a practical driving exam that trips up a surprising number of experienced drivers on their first attempt.
+The rules became stricter on October 1, 2025. The details below were checked on December 30, 2026 against the police pages listed at the end.
 
-## Who Qualifies and the One-Year Driving Rule
+## How long can I drive on my foreign licence?
 
-The single biggest eligibility hurdle isn't your nationality — it's proving you held and used a valid license in the issuing country for at least **90 days before you first entered Japan after obtaining it**, and that the license was originally issued at least a full year before that entry date. This "one-year rule" trips up people who got their license shortly before moving to Japan, or who let it lapse and renewed it in a way that resets the issue date on official records.
+There are three ways to drive legally in Japan.
 
-You'll need to prove your time abroad with your license using your passport's entry/exit stamps or a residence certificate, so keep old passports even after they expire — the license center will ask to see them.
-
-| Requirement | What It Means | Common Pitfall |
+| Licence | Who can use it | How long |
 |---|---|---|
-| License issued 1+ year before entering Japan | Date on license or official transcript must predate your entry stamp by 365 days | Renewed/reissued licenses may show a new issue date |
-| 90+ days of in-country presence with the license | Verified via passport stamps or entry logs | Short home visits between long stays in Japan don't always count |
-| License still valid (or within grace period) | Most centers accept recently expired licenses with proof of prior validity | Expired licenses from some countries are rejected outright |
-| Nationality/country of issuance | Some countries have simplified agreements; others require full testing | US and India applicants apply per-state/per-state license, not nationality |
+| Japanese licence | Anyone who holds one | Until it expires |
+| International Driving Permit | Permits issued under the **1949 Geneva Convention** only | One year from the day you land in Japan, or until the permit expires, whichever is shorter. A permit is valid for one year from issue |
+| Foreign licence with an official Japanese translation | Licences from Switzerland, Germany, France, Belgium, Monaco and Taiwan only | One year from the day you land in Japan, or until the licence expires, whichever is shorter |
 
-Note that for U.S. license holders, eligibility and process details can vary by the issuing state, since Japan evaluates the reciprocity terms differently depending on where the license was issued.
+If you are registered as a resident and leave Japan for less than three months, coming back does not restart the one-year period. A short trip home will not give you another year. If you plan to stay in Japan, start the conversion well before the year ends.
 
-## Documents You Need to Bring
+## Who can apply?
 
-Document requirements are fairly standardized nationwide, but some centers request originals plus copies, and translation rules differ by country. Start gathering these well before your appointment, since a translated document ordered late can delay you by weeks.
+- You are registered as a resident in Japan. Short-stay visitors generally cannot apply, because a resident record is now required.
+- Your foreign licence is still valid. An International Driving Permit cannot be converted.
+- After getting the licence, you stayed in the country that issued it for at least three months in total.
+- You are old enough for the Japanese licence and meet the eyesight standard.
+- You apply in person. Nobody can apply for you.
 
-- **Valid foreign driver's license** (original, not expired beyond your country's grace period)
-- **Japanese translation of your license** — for most countries, this must come from the Japan Automobile Federation (JAF), your country's embassy/consulate in Japan, or the original issuing authority. Self-translations are not accepted.
-- **Passport** (current and any expired ones covering the relevant travel history)
-- **Residence card (Zairyu Card)** or equivalent proof of residence status
-- **Proof of address** — Juminhyo (resident record) issued within the last month
-- **One passport-style photo** (typically 3cm x 2.4cm, taken within the last 6 months)
-- **Application form** — available at the center; fill it out on-site or download in advance if your prefecture offers it
-- **Application fee** in cash (fees are non-refundable if you fail a test, so budget for repeat attempts)
+The three-month rule is the one that causes the most trouble. You prove it with entry and exit stamps in your passport, so bring old passports too. If you have no stamps from that country, you need other proof. Ibaraki Prefectural Police, for example, asks for an official entry and exit record, or original documents such as proof of employment, payslips or a school enrolment certificate. Japanese stamps alone are not enough there.
 
-If your home country issues an International Driving Permit (IDP) under the Geneva Convention, bring it too — it can support your application even though the conversion process itself relies primarily on your national license.
+## Which countries skip the checks?
 
-## Step-by-Step: What Happens at the License Center
+According to the Tokyo Metropolitan Police, holders of licences from these 29 countries and regions are exempt from both the knowledge check and the driving check:
 
-Every prefecture runs this slightly differently, but the overall flow is consistent. Expect your first visit to be mostly administrative, with testing happening on the same day or a scheduled follow-up.
+Australia, Austria, Belgium, Canada, Czechia, Denmark, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Luxembourg, Monaco, the Netherlands, New Zealand, Norway, Poland, Portugal, Slovenia, South Korea, Spain, Sweden, Switzerland, Taiwan, the United Kingdom, and the US states of Colorado, Hawaii, Maryland, Ohio, Oregon, Virginia and Washington.
 
-1. **Document screening** — A staff member reviews your paperwork, checks your entry/exit history against your passport, and confirms the one-year rule is satisfied. This can take 30–60 minutes, and incomplete paperwork means you'll be sent home to gather more.
-2. **Eyesight test** — A basic vision check at a machine, similar to an eye chart, testing visual acuity and sometimes color recognition and peripheral vision.
-3. **Knowledge test** — A short test (usually 10 questions, true/false format) on Japanese traffic rules and signs. It sounds simple, but Japan's road rules differ from many countries in specific ways (e.g., stopping distance rules at railway crossings, priority at certain unmarked intersections).
-4. **Practical driving test** — Conducted on a closed course at the license center, not on public roads. An examiner rides along and evaluates your handling of the vehicle through a fixed route.
-5. **License issuance** — If you pass everything, your new Japanese license is typically issued the same day or within a short wait, often accompanied by a short photo session at the center itself.
+Licences from the US state of Indiana are exempt from the driving check only. Exempt applicants still go through document screening and the eyesight test.
 
-Centers in major metro areas like Tokyo (Samezu, Fuchu, or Koto centers), Osaka, and Yokohama tend to have English-language pamphlets and sometimes English-speaking staff on certain days, but smaller prefectural centers may require you to bring a Japanese-speaking friend or an interpreter, since instructions during the practical test are given in Japanese.
+## What documents do I need?
 
-## The Knowledge and Eyesight Tests in Detail
+- Application form and a health questionnaire, both available at the centre
+- One photo, 3.0 cm × 2.4 cm, taken within the last six months
+- **Resident record (*juminhyo*)** showing your status of residence and period of stay
+- One identity document, such as your passport or My Number card
+- **Your foreign licence**
+- **An official Japanese translation of the licence**
+- Passports or other documents showing you stayed three months or more in the issuing country
+- The fee
 
-The written knowledge test for gaimen kirikae is deliberately shorter and simpler than the exam new drivers take, but it's not a rubber stamp. It focuses on rules that are either unique to Japan or commonly misunderstood by foreign drivers:
+The translation must come from an accepted source: the authority that issued the licence, that country's embassy or consulate in Japan, the Japan Automobile Federation (JAF), Zipplus Co., Ltd., or the Association for Supporting Visiting Drivers in Japan (訪日運転者支援協会). For Taiwan, the Taiwan-Japan Relations Association can issue it, and for Germany, the German automobile club ADAC. Translations by you or by a private translator are not accepted.
 
-- Right-of-way rules at intersections without traffic signals
-- Required stopping behavior at railway crossings (a full stop is mandatory, even if the crossing looks clearly clear)
-- Speed limit defaults on roads without posted signs
-- Rules around use of horns, hazard lights, and turn signals in specific situations
-- Parking and stopping restrictions in different zone types
+Some centres ask for more, such as proof of how you got the licence. Check your own prefecture's page before you go.
 
-Passing usually requires answering most questions correctly (commonly a 7-out-of-10 or similar threshold, though this can vary slightly by prefecture). Many applicants study using JAF's official practice materials or free online mock tests in English before their appointment, since the actual test is administered in Japanese, English, or sometimes other languages depending on the center.
+## What happens at the licence centre?
 
-The eyesight test typically requires:
+1. **Document screening and interview.** Staff check your papers and may ask how you got your licence.
+2. **Eyesight test.** For an ordinary licence you need 0.7 or better with both eyes and 0.3 or better with each eye. If one eye is below 0.3, the other eye needs 0.7 or better and a field of vision of 150 degrees or more. Glasses and contact lenses are allowed.
+3. **Knowledge check.** There are **50 questions and you need at least 45 correct (90%)**. Before October 2025 it was 10 illustrated questions, so older practice tests are no longer a good guide.
+4. **Driving check.** You drive on a course inside the centre. The checks were tightened in October 2025, so ask the centre which points it looks at.
+5. **Issue of the licence.** If you pass, you pay the issuing fee and receive the licence.
 
-| Test Component | Minimum Standard (General Vehicle License) |
+If you do not speak Japanese, you may be asked to bring an interpreter.
+
+## Where do I apply in Tokyo, and what does it cost?
+
+| Item | Tokyo |
 |---|---|
-| Visual acuity (both eyes together) | 0.7 or better, with neither eye below 0.3 |
-| Visual acuity (one eye, if the other is impaired) | 0.7 or better, plus 150° horizontal field of vision |
-| Color recognition | Ability to distinguish red, yellow (amber), and blue/green |
-| Depth perception (for larger vehicle categories) | Additional depth test required for some license classes |
+| Fuchu and Samezu centres | All foreign licences |
+| Koto centre | Only the 29 exempt countries and regions |
+| Reception | Weekdays, 8:30 to 15:00, except 11:00 to 13:00. Closed December 29 to January 3 |
+| Booking | By reservation |
+| Application fee, ordinary car | ¥2,500 |
+| Application fee, moped | ¥1,600 |
+| Issuing fee | ¥2,350 |
 
-If you wear glasses or contacts, bring them — you can be tested with corrective lenses, and the resulting license will typically include a corrective lenses condition.
+Translation fees are separate. Hours, bookings and required papers differ in other prefectures, so look at the page of the police in the prefecture where you live.
 
-## The Practical Driving Exam: Where Most People Struggle
+## How should I prepare?
 
-This is the stage that catches even highly experienced drivers off guard, and repeat attempts are common — some applicants need two or three tries. The exam is not about raw driving skill; it's about demonstrating you drive according to Japanese procedural expectations, which are more formal and checklist-driven than in many countries.
+- **Check your three months first.** If you got your licence just before leaving home, you may not qualify.
+- **Order the translation early,** then book your visit.
+- **Study the current rules.** With 50 questions and a 90% pass line, reading a full traffic rules textbook helps more than memorising a few sample questions.
+- **Take a practice lesson.** Licence centres do not offer practice, but some driving schools do for the driving check.
+- **Do not drive after your one-year period ends** while you wait for a test date. Driving without a valid licence is a crime and can affect your residence status.
 
-Examiners commonly deduct points for:
+If you do not meet the conditions, you can take the regular Japanese licence tests, usually through a driving school.
 
-- **Insufficient mirror and shoulder checks** — Japan expects visibly exaggerated head turns and mirror glances before lane changes, turns, and starting from a stop, more than what many countries require.
-- **Improper crossing at railway tracks** — you must come to a complete stop, open the window slightly (in some course setups), look and listen both ways, then proceed.
-- **S-curve and crank (right-angle) course sections** — narrow test-course features requiring precise low-speed steering that many drivers have never practiced.
-- **Positioning in the lane** — hugging the correct side of the lane at the correct distance from the curb, especially when turning.
-- **Speed control** — driving too cautiously is also penalized, since the test evaluates whether you drive at an appropriately confident, safe pace, not just slowly.
-- **Failure to verbalize or signal transitions early enough** — signals should generally be given at set distances (e.g., 30 meters before a turn) rather than at the last moment.
+## Official sources
 
-| Practical Exam Element | What Examiners Check | Typical Reason for Point Loss |
-|---|---|---|
-| Starting procedure | Seatbelt, mirror adjustment, safety checks before moving | Skipping visible shoulder check |
-| Lane changes/turns | Signal timing, mirror + shoulder check, smooth execution | Signaling too late or not checking blind spot |
-| S-curve / crank course | Precise steering without touching curbs or stopping | Overcorrecting or stalling mid-curve |
-| Railway crossing | Full stop, look/listen, proceed only when clear | Rolling stop instead of full stop |
-| Intersection handling | Correct right-of-way judgment, appropriate speed | Misjudging priority at unmarked intersections |
-| Overall vehicle control | Smooth acceleration/braking, lane centering | Jerky braking or drifting within the lane |
-
-Because the practical test is run on the center's own closed course, it's worth visiting in advance if your prefecture allows observation, or looking up course diagrams and walkthrough videos specific to your local center — courses vary in layout, and some prefectures publish diagrams online.
-
-## Costs, Timeline, and Practical Tips for a Smooth Process
-
-Budget both money and time generously. While application fees themselves are modest, translation costs, repeat testing fees, and the time required for document gathering add up.
-
-| Item | Approximate Cost | Notes |
-|---|---|---|
-| Application/examination fee | ¥2,550–¥4,200 | Paid per attempt at some centers; varies by prefecture |
-| License issuance fee | ¥2,050 | Charged once you pass, on top of the exam fee |
-| JAF translation service | ¥4,000–¥5,000 | Turnaround often 1–2 weeks by mail, faster in person |
-| Retake fee (if you fail the practical test) | Similar to initial exam fee | No limit on attempts, but each requires a new booking |
-| Optional practice lesson at a driving school | ¥5,000–�,000+ per session | Some schools offer "gaimen kirikae prep" courses on the actual test-style course |
-
-A few practical notes that make the process smoother:
-
-- **Book appointments early.** Many centers only accept gaimen kirikae applications on specific weekdays, and slots can fill up weeks in advance in busy prefectures.
-- **Arrive early on test day.** Reception often closes for new applications by mid-morning even if the center is open longer.
-- **Consider a practice session.** Several driving schools near major license centers offer short paid sessions specifically to practice the local test course, which can significantly improve your odds on the first attempt.
-- **Bring a Japanese speaker if your Japanese is limited**, especially outside major cities where English support is minimal.
-- **Keep your foreign license after conversion** — you may need it again if you return to your home country to drive, and some centers ask to see it again for record verification if you ever apply for an International Driving Permit based on your Japanese license later.
-
-With the right documents in hand and a bit of course-specific practice, gaimen kirikae is very achievable — it's simply a process that rewards preparation over improvisation.
+- [National Police Agency: people with a foreign licence](https://www.npa.go.jp/policies/application/license_renewal/have_DL_issed_another_country.html)
+- [Tokyo Metropolitan Police: changing a foreign licence to a Japanese one](https://www.keishicho.metro.tokyo.lg.jp/menkyo/menkyo/kokugai/kokugai05.html)
+- [Ibaraki Prefectural Police: gaimen kirikae](https://www.pref.ibaraki.jp/kenkei/a03_license/exam/gaimen.html)
