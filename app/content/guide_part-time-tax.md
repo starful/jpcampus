@@ -2,143 +2,122 @@
 {
   "layout": "guide",
   "id": "part-time-tax",
-  "title": "Japan Part-Time Tax Guide 2026: 1.03M Yen Threshold + Tax Deductions Explained",
+  "title": "Japan Part-Time Job Tax Guide 2026: The ¥1.78M Line, Withholding and Refunds",
   "category": "Part-time",
   "tags": [
     "Part-time"
   ],
-  "description": "Part-time worker tax guide for Japan: 1.03M yen income limit, withholding tax, filing requirements, and tax deduction strategies explained.",
+  "description": "How income tax works for international students with part-time jobs in Japan: the 2026 ¥1.78M line, resident tax, withholding on payslips, and how to get a refund.",
   "thumbnail": "https://images.unsplash.com/photo-1556740758-90de374c12ad?w=500",
   "date": "2026-07-20",
-  "seo_title": "Japan Part-Time Tax Guide 2026: 1.03M Yen Threshold + Tax Deductions Explained",
-  "seo_description": "Part-time worker tax guide for Japan: 1.03M yen income limit, withholding tax, filing requirements, and tax deduction strategies explained."
+  "seo_title": "Japan Part-Time Job Tax Guide 2026: The ¥1.78M Line, Withholding and Refunds",
+  "seo_description": "How income tax works for international students with part-time jobs in Japan: the 2026 ¥1.78M line, resident tax, withholding on payslips, and how to get a refund."
 }
 ---
 
+# Part-Time Job Tax in Japan for International Students (2026)
 
+If you are a tax resident and part-time pay is your only income, you owe no national income tax for 2026 as long as your pay for the year is **¥1,780,000 or less**. The old "¥1.03 million wall" no longer applies. Resident tax, which you pay to your city, starts at a lower level, and your employer may still withhold tax each month even when you end up owing nothing.
 
-
-
-
-
-
-# Navigating the '1.03 Million Yen Wall': A Comprehensive Tax Guide for International Students in Japan
-
-Welcome to Japan! As an international student, your primary focus is undoubtedly your studies, but the reality of living in cities like Tokyo, Osaka, or Fukuoka often means taking up a part-time job, or *arubaito*. Working in Japan is a fantastic way to improve your Japanese skills, make local friends, and support your lifestyle. However, the Japanese tax system can be a maze of complex terms and hidden thresholds.
-
-One phrase you will hear repeatedly from your senior classmates and Japanese colleagues is the **"1.03 Million Yen Wall" (103-man-en no kabe)**. It sounds like a barrier because, in many ways, it is. Crossing this threshold changes how you are taxed and can affect your financial planning. In this guide, we will break down the basics of income tax, explain the mechanics of the 1.03 million yen limit, and clarify the mysterious process of "withholding tax" (*gensen-choshu*).
+The figures below were checked on December 30, 2026 against the official pages listed at the end.
 
 ---
 
-## 1. Understanding the Basics: Income Tax for Students
+## 1. Are you a tax resident?
 
-In Japan, anyone who earns an income is subject to income tax (*shotoku-zei*). This includes international students working part-time. The Japanese tax year follows the calendar year, running from **January 1st to December 31st**.
+Japan taxes calendar-year income, from January 1 to December 31. The rules depend on whether you are a resident for tax purposes, which is not the same as your residence status.
 
-### Are You a Resident for Tax Purposes?
-Before diving into the numbers, it is important to know that your tax rate depends on your residency status. Most international students enrolled in a degree program or a long-term language course are considered **"Residents"** for tax purposes if they have lived in Japan for one year or more, or if their course of study is intended to last for more than one year.
+- **Resident:** you have your home in Japan, or have lived here for one year or more. Someone who comes for a course that normally requires staying a year or longer is generally treated as a resident from arrival.
+- **Non-resident:** you are here for less than a year. Pay for work in Japan is generally taxed at a flat 20.42%, and the ¥1.78 million line does not apply.
 
-*   **Residents:** Taxed on income earned in Japan (and sometimes abroad) at standard rates.
-*   **Non-Residents:** Usually taxed at a flat rate of 20.42% on their Japanese income from day one, regardless of the amount.
-
-Assuming you are a resident (which applies to most of you reading this), the government allows you to earn a certain amount of money before you actually have to pay income tax. This brings us to the most famous number in the world of Japanese part-time work.
-
-### The Components of Your Taxable Income
-Tax isn't calculated on your gross (total) earnings immediately. Instead, the government applies certain "deductions" (*koujo*) to your total income. Deductions are portions of your income that are considered "tax-free" to cover basic living costs. 
-
-For a student working an *arubaito*, your taxable income is calculated as:
-**Total Annual Income - (Employment Income Deduction + Basic Deduction) = Taxable Income**
+Some countries have a tax treaty with Japan that covers students. Ask your tax office or your school whether one applies to you before you start working.
 
 ---
 
-## 2. Decoding the '1.03 Million Yen Wall'
+## 2. How much can you earn before paying income tax in 2026?
 
-The "1.03 Million Yen Wall" is the annual income threshold below which your taxable income becomes zero. If you earn exactly 1,030,000 yen or less in a calendar year, you effectively owe **0 yen** in national income tax. 
+Two deductions are taken off your pay before tax is calculated.
 
-### The Math Behind the 1.03 Million Yen
-Where does this specific number come from? It is the sum of two major deductions available to almost all workers:
+| Deduction | Amount for 2026 income |
+| :--- | :--- |
+| Employment income deduction (minimum) | ¥740,000 |
+| Basic deduction (total income up to ¥4.89 million) | ¥1,040,000 |
+| **Pay with no income tax** | **¥1,780,000** |
 
-1.  **Employment Income Deduction (*Kyuyo Shotoku Koujo*):** 550,000 yen. This is a standard deduction given to anyone who receives a salary to cover "work-related expenses" like commuting or work clothes.
-2.  **Basic Deduction (*Kiso Koujo*):** 480,000 yen. This is a deduction available to all taxpayers to cover basic survival costs.
+If you earn more than this, tax applies only to the part above the line, not to all of your pay. The lowest income tax rate is 5%, plus a small reconstruction surtax.
 
-**550,000 + 480,000 = 1,030,000 yen.**
+The larger deductions took effect on December 1, 2026 and cover the whole of 2026. Monthly withholding did not change during the year, so the difference is settled in the December year-end adjustment or in your tax return.
 
-If you earn 1,030,001 yen, you officially have 1 yen of taxable income, and the tax office will begin to apply the 5% tax rate to your earnings above the threshold.
+### What about the working student deduction?
 
-### The Comparison of Income Thresholds
-While 1.03 million is the "main" wall for income tax, there are other "walls" you should be aware of.
+The working student deduction (*kinro gakusei kojo*) is ¥270,000. For 2026 it is available when your total income is ¥890,000 or less, which means pay of up to ¥1,630,000, and when income from anything other than work is ¥100,000 or less. If your only income is pay within that limit, your income tax is already zero without it. It can still matter for resident tax, so ask your city office.
 
-| Threshold | Name | Primary Impact |
+Not every school qualifies. Universities do, but vocational schools and Japanese language schools qualify only if they meet certain conditions. Your school can tell you.
+
+---
+
+## 3. The other lines to know
+
+| What | Where the line is | Notes |
 | :--- | :--- | :--- |
-| **1,000,000 JPY** | Resident Tax Wall | You may start owing local "Resident Tax" (*Jumin-zei*) to your city/ward. |
-| **1,030,000 JPY** | Income Tax Wall | You begin to owe National Income Tax. |
-| **1,060,000 JPY** | Social Insurance Wall | At large companies, you may be required to join Health Insurance and Pension. |
-| **1,300,000 JPY** | Social Insurance Wall | Requirement to pay your own Health Insurance/Pension regardless of company size. |
+| Resident tax | Differs by city | Edogawa and Shibuya wards in Tokyo charge none on 2026 pay of up to ¥1,190,000 if you have no dependants |
+| National income tax | ¥1,780,000 for 2026 | Residents whose only income is pay |
+| Employee health insurance and pension | 20 hours or more a week at covered workplaces | Students are generally excluded from this part-time rule. The old monthly pay condition has been removed |
+| Your work permission | 28 hours a week | This is an immigration rule and has nothing to do with tax |
 
-### The "Working Student Deduction" (*Kinrou Gakusei Koujo*)
-There is a special "bonus" for students. If your annual income is below 1,300,000 yen and your "non-work" income (like investments) is low, you can apply for the **Working Student Deduction**. This adds an extra 270,000 yen to your tax-free allowance.
+**Resident tax** is calculated by your city from last year's income, and bills usually arrive around June. You can owe resident tax even when you owe no income tax. The city where you lived on January 1 sends the bill.
 
-*   **Standard Wall:** 1,030,000 yen
-*   **With Student Deduction:** 1,300,000 yen
-
-**Wait! Why don't all students just earn 1.3 million?**
-Even if you don't pay *income tax* up to 1.3 million, you will still have to pay **Resident Tax** (which usually starts around 1 million yen). Furthermore, if you are a dependent of someone living in Japan (like a spouse or a parent working here), crossing the 1.03 million mark might cause *their* taxes to increase significantly because they can no longer claim you as a dependent.
+**If a family member in Japan supports you,** their tax deduction and their health insurance each have a separate income limit for you. Ask their employer before you add shifts.
 
 ---
 
-## 3. Understanding 'Gensen-choshu' (Withholding Tax)
+## 4. Why is tax taken from my pay every month?
 
-Have you ever looked at your payslip and noticed that the amount deposited into your bank account is slightly less than your "Gross Pay"? This is likely due to **Gensen-choshu**, or Withholding Tax.
+Employers must withhold income tax from wages. This is called *gensen choshu*. The amount depends on your pay for the month and on whether you gave the employer a **Declaration of Dependent Deductions** (*fuyo kojo-to shinkokusho*).
 
-### What is Withholding Tax?
-In Japan, employers are legally required to deduct income tax from an employee's salary before paying them. This is a "pay-as-you-go" system designed to ensure the government receives tax revenue throughout the year rather than waiting until the end.
-
-Even if you plan to stay under the 1.03 million yen wall, your employer might still deduct tax if your monthly salary exceeds a certain amount (usually around 88,000 yen per month). 
-
-### How is it Calculated?
-The amount withheld depends on whether you have submitted a form called the **"Declaration of Exemption for Dependents"** (*Kyuyo Shotoku-sha no Fuyo Koujo-tou Shinkokusho*). 
-
-| Submission Status | Monthly Income | Withholding Tax Treatment |
+| Form submitted? | 2026 monthly pay | From January 2027 |
 | :--- | :--- | :--- |
-| **Submitted (Kou-ran)** | Under 88,000 JPY | Usually 0 JPY withheld. |
-| **Submitted (Kou-ran)** | Over 88,000 JPY | Small percentage withheld based on tax tables. |
-| **Not Submitted (Otsu-ran)** | Any Amount | A flat, high rate (approx. 3.06% to 10.21%) is withheld. |
+| Yes, no dependants | No tax under ¥105,000 | No tax under ¥111,000 |
+| No | 3.063% under ¥105,000, higher above that | 3.063% under ¥111,000, higher above that |
 
-**Expert Tip:** Always submit this form to your primary employer. If you work two jobs, you can only submit it to *one* employer (the one that pays you the most). The second job will automatically be taxed at the higher "Otsu-ran" rate.
+"Monthly pay" here means pay after social insurance is taken off.
 
-### How to Get Your Money Back: The Tax Return
-If you earned less than 1.03 million yen in total for the year, but your employer withheld tax from your monthly paychecks, the government actually owes you money! You can reclaim this money through:
-
-1.  **Year-End Adjustment (*Nenmatsu Chosei*):** Your employer does the math for you in December and reflects the refund in your December or January paycheck.
-2.  **Final Tax Return (*Kakutei Shinkoku*):** If your employer doesn't do the year-end adjustment (common for short-term or multiple jobs), you must go to the tax office between February 15th and March 15th to file yourself.
+You can submit the form to only one employer at a time. Give it to your main job. Your second job will withhold at the higher rate, and you settle the difference in a tax return.
 
 ---
 
-## 4. Practical Tips for Managing Your Arubaito Income
+## 5. How do I get the money back?
 
-Staying under the "walls" requires a bit of organization. Here is how you can manage your finances like a pro and avoid nasty surprises from the tax office.
+1. **Year-end adjustment (*nenmatsu chosei*).** If you submitted the form and still work there in December, your employer recalculates your tax for the year and usually pays back the difference in your December or January pay.
+2. **Tax return (*kakutei shinkoku*).** File one yourself if you left the job during the year, worked two jobs, or your employer did not make the adjustment. The normal filing period for 2026 income is February 16 to March 15, 2027. A return that only claims a refund can be filed from January 1 and for five years.
 
-### 1. Keep Every 'Gensen-choshu-hyo'
-At the end of the year or when you quit a job, your employer will give you a small slip of paper called a *Gensen-choshu-hyo* (Certificate of Income and Withholding Tax). **Do not lose this.** It is the official proof of how much you earned and how much tax you already paid. You need this to file for a tax refund.
+You need the **withholding slip (*gensen choshu-hyo*)** from every employer. It shows how much you earned and how much tax was withheld. Employers issue it after the year ends or when you leave a job, so keep each one.
 
-### 2. Track Your Monthly Cumulative Total
-Many students accidentally cross the 1.03 million yen wall because they only look at their monthly pay. Use a simple spreadsheet or a budgeting app to track your *cumulative* earnings from January onwards. If you see yourself hitting 900,000 yen in October, you might want to reduce your shifts in November and December.
+### Example
 
-### 3. Remember the "28-Hour Rule"
-While the 1.03 million yen wall is a tax limit, don't forget your immigration limit! As an international student with "Permission to Engage in Activity other than that Permitted under the Status of Residence Previously Granted," you are generally limited to **28 hours of work per week** (and up to 8 hours per day during long school holidays). If you cross the 1.03 million yen wall, it is a signal to immigration that you might be working too many hours, which could jeopardize your visa renewal.
-
-### 4. Watch Out for Resident Tax
-Even if you stay under 1.03 million and pay 0 yen in National Income Tax, your local city office might send you a bill for **Resident Tax** (*Jumin-zei*) the following June. This happens if you earn more than roughly 1,000,000 yen (the exact threshold varies slightly by city). If you earn 1,020,000 yen, you are safe from income tax, but you might still owe about 5,000–10,000 yen in local taxes.
+You worked for one employer all year and earned ¥1,300,000. Your income tax for 2026 is zero, so anything withheld comes back to you. You may still receive a resident tax bill the next year, because ¥1,300,000 is above the line in many cities.
 
 ---
 
-## Conclusion: Balancing Work and Study
+## 6. A short checklist
 
-Understanding the "1.03 Million Yen Wall" and the concept of *gensen-choshu* is an essential part of "adulting" in Japan. By staying informed, you can maximize your earnings without falling into tax traps or accidentally increasing your financial burden.
+- Submit the dependent deduction form to your main employer, even if you have no dependants.
+- Add up your pay from January, not month by month.
+- Keep every withholding slip.
+- Check your city's resident tax line on its website.
+- Stay within 28 hours a week in total across all jobs. During long school holidays set by your school, the limit is 8 hours a day. Earning less than a tax line does not make extra hours legal.
 
-Remember:
-*   **Stay under 1.03 million** to avoid paying national income tax.
-*   **Submit your deduction forms** to your employer to minimize monthly withholding.
-*   **Keep your tax certificates** to claim refunds at the end of the year.
-*   **Respect the 28-hour limit** to keep your student visa in good standing.
+If you are leaving Japan before you can file, ask your tax office about appointing a tax representative.
 
-Working in Japan is a rewarding experience that offers more than just a paycheck; it is a gateway to understanding Japanese society and its meticulous systems. Be diligent with your paperwork, keep an eye on your totals, and enjoy your time as a student worker in this beautiful country. If you ever feel overwhelmed, most universities have a student support desk or an international office that can help guide you through the basics of tax filing. Good luck with your studies and your *arubaito*!
+---
+
+## Official sources
+
+- [National Tax Agency: employment income deduction](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1410.htm)
+- [National Tax Agency: basic deduction](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1199.htm)
+- [National Tax Agency: working student deduction](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1175.htm)
+- National Tax Agency withholding tables: [2026](https://www.nta.go.jp/publication/pamph/gensen/zeigakuhyo2026/01.htm) and [2027](https://www.nta.go.jp/publication/pamph/gensen/zeigakuhyo2027/01.htm)
+- Resident tax: [Edogawa Ward](https://www.city.edogawa.tokyo.jp/e013/kurashi/zeikin/juminzei/r9kaisei.html) and [Shibuya Ward](https://www.city.shibuya.tokyo.jp/kurashi/juminzei/zesei/zeisei_kaisei09.html)
+- [Japan Pension Service: part-time workers and employee insurance](https://www.nenkin.go.jp/service/kounen/tekiyo/jigyosho/tanjikan.html)
+
+This guide is general information. For your own case, ask your local tax office.

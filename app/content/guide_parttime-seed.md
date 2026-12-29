@@ -60,13 +60,15 @@ Even backend or non-customer-facing jobs in these establishments, such as washin
 
 Your prospects for finding a part-time job in Japan depend heavily on your Japanese language proficiency. However, even with limited Japanese, there are several sectors eager to hire international talent.
 
-| Job Sector | Typical Roles | Average Hourly Wage | Required Japanese Level |
+| Job Sector | Typical Roles | Hourly Wage | Required Japanese Level |
 | :--- | :--- | :--- | :--- |
-| **Convenience Stores (Konbini)** | Cashier, stocking shelves, preparing hot food, cleaning | ¥1,050 – ¥1,200 | Conversational (N3 to N2) |
-| **Food Service / Restaurants** | Dishwasher, kitchen staff, hall staff (waiter/waitress) | ¥1,000 – ¥1,300 | None to Conversational (N4 to N3) |
-| **Language Teaching / Tutoring** | English conversational teacher, private language tutor | ¥1,500 – ¥3,000 | None (Native/Fluent English required) |
-| **Hotel Hospitality & Tourism** | Front desk, luggage handling, translation assistance | ¥1,100 – ¥1,400 | Conversational to Business (N3 to N1) |
-| **Logistics & Warehousing** | Sorting packages, packing, barcode scanning, assembly | ¥1,050 – ¥1,300 | None to Basic (N5) |
+| **Convenience Stores (Konbini)** | Cashier, stocking shelves, preparing hot food, cleaning | Often near the minimum wage | Conversational (N3 to N2) |
+| **Food Service / Restaurants** | Dishwasher, kitchen staff, hall staff (waiter/waitress) | Often near the minimum wage | None to Conversational (N4 to N3) |
+| **Language Teaching / Tutoring** | English conversational teacher, private language tutor | Usually above the minimum wage | None (Native/Fluent English required) |
+| **Hotel Hospitality & Tourism** | Front desk, luggage handling, translation assistance | At or above the minimum wage | Conversational to Business (N3 to N1) |
+| **Logistics & Warehousing** | Sorting packages, packing, barcode scanning, assembly | At or above the minimum wage, plus 25% from 10:00 PM to 5:00 AM | None to Basic (N5) |
+
+Minimum wages differ by prefecture. In 2026 they are ¥1,280 in Tokyo (from October 1), ¥1,231 in Osaka (from October 1) and ¥1,114 in Fukuoka (from October 4), and every prefecture is at ¥1,085 or more. Compare the job ad with the [official table for your prefecture](https://www.mhlw.go.jp/content/11200000/001753404.pdf). Employers cannot pay less.
 
 ### Convenience Stores (Konbini)
 Convenience stores like 7-Eleven, Lawson, and FamilyMart are the backbone of Japanese daily life. Working here is highly popular among students. While it requires you to learn how to operate complex cash registers and handle various payment systems (including utility bills), it is one of the best ways to practice your honorific Japanese (*Keigo*).
@@ -131,8 +133,8 @@ To succeed in your part-time job without sacrificing your academic performance, 
 | **Onboarding** | Master the routine | Learn Japanese workplace rules like *Horenso* and punctuality. |
 | **Compliance** | Maintain your status | Keep track of your hours to ensure you never exceed the 28-hour limit. |
 
-### The "1.03 Million Yen Barrier" (Tax Implications)
-In Japan, if your annual income from part-time work is under **1.03 million yen** (roughly $7,000 USD, depending on exchange rates), your income is exempt from income tax, and you can file for a tax refund. If you exceed this limit, you will be subject to local inhabitant taxes and income taxes, which will be deducted directly from your paycheck. Keep an eye on your cumulative monthly pay slips to manage this threshold.
+### How Much Can You Earn Before Income Tax?
+For 2026, a tax resident whose only income is part-time pay owes no national income tax on pay of up to **¥1,780,000** a year. The old "1.03 million yen barrier" no longer applies. Resident tax starts at a lower amount that differs by city, and your employer may withhold tax each month and return the difference at the end of the year. See our [part-time job tax guide](/guide/part-time-tax?lang=en) for the figures and how to get a refund. These tax lines do not change the 28-hour work limit.
 
 ### Essential Workplace Etiquette
 *   **Extreme Punctuality:** In Japan, being "on time" means arriving at least 10 minutes before your shift starts, changed into your uniform, and ready to work. If your shift is at 5:00 PM, you should be on the floor by 4:50 PM.
