@@ -409,7 +409,7 @@ Although detailed information on extracurricular activities is limited, Shurin l
 
 ## University & Career Pathways
 
-Shurin Japanese School places significant emphasis on university placement. Detailed historical records of university admissions are unavailable in the provided data, but given the focus of their "University Prep" and "Special Advancement" courses, it is reasonable to assume a strong track record of successful placements at various Japanese universities.
+Shurin Japanese School places significant emphasis on university placement. Ask the school which universities and vocational schools its recent graduates entered.
 
 To support students seeking higher education, Shurin likely offers a comprehensive range of services. This includes:
 
@@ -429,10 +429,8 @@ It's important to note that Shurin's primary strength lies in preparing students
 
 ## Accommodation & Living Support
 
-Shurin Japanese School offers dormitory accommodations to provide a convenient and secure housing option for international students. Details regarding the specific types of dormitories, costs, and distances from the school are not provided in the metadata but should be investigated directly through the school. Generally, dormitory options might include:
+Shurin Japanese School offers dormitory accommodations to provide a convenient and secure housing option for international students. Ask the school about room types, monthly costs and the distance to the classrooms.
 
-*   **Single Rooms:** Private rooms offering more space and privacy.
-*   **Shared Rooms:** More affordable options where students share a room with one or more roommates.
 
 The cost of dormitory accommodation can vary depending on the type of room, location, and amenities. It's important to confirm the specific costs and payment terms with the school. The distance from the school can also vary, with some dormitories located within walking distance and others requiring a short commute by train or bus.
 
@@ -448,7 +446,7 @@ These support services can be invaluable for international students who are new 
 
 ## Tuition, Fees & Scholarships
 
-Here's a breakdown of estimated first-year costs at Shurin Japanese School, based on the provided data and general expectations for language schools in Japan. *Please note that these are estimates and actual costs may vary. Always confirm the exact amounts with the school directly.*
+Here's a breakdown of estimated first-year costs at Shurin Japanese School. *Please note that these are estimates and actual costs may vary. Always confirm the exact amounts with the school directly.*
 
 Here's a summary of estimated costs:
 

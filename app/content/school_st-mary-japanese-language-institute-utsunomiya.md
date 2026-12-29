@@ -125,7 +125,7 @@ St. Mary Japanese Language Institute offers competitive tuition rates, especiall
 
 **Detailed Course Fee Structure Analysis (Approximate Totals):**
 
-The following table outlines the total fees (inclusive of application, admission, tuition, and facility fees, based on the provided data for the respective course durations, typically 1 to 2 years):
+The following table outlines the total fees (inclusive of application, admission, tuition, and facility fees for the respective course durations, typically 1 to 2 years):
 
 | Course Name (English Translation) | Admission Month | Total Fees (JPY) | Approximate Duration/Notes |
 | :---------------------------------- | :--------------- | :--------------- | :-------------------------- |
@@ -136,7 +136,7 @@ The following table outlines the total fees (inclusive of application, admission
 | Progression Course D                | October          | ¥1,050,000      | 18-month progression path |
 | Progression Course A                | January          | ¥900,000        | 15-month intensive progression path |
 
-*Note: These figures are total program fees based on the input data and may be subject to minor annual changes. Prospective students should verify the exact breakdown of the first-year payment, which typically includes admission and facility fees, separate from the running tuition costs.* The shorter duration and later start dates (Progression A, C, D) often appeal to students who have already achieved an N3 or N4 proficiency level and are seeking a high-speed path to EJU readiness.
+*Note: These figures are total program fees and may be subject to minor annual changes. Prospective students should verify the exact breakdown of the first-year payment, which typically includes admission and facility fees, separate from the running tuition costs.* The shorter duration and later start dates (Progression A, C, D) often appeal to students who have already achieved an N3 or N4 proficiency level and are seeking a high-speed path to EJU readiness.
 
 **Scholarship Opportunities (장학금):**
 St. Mary is committed to supporting financially challenged but academically deserving students through various scholarship programs. These programs often draw from three main sources:

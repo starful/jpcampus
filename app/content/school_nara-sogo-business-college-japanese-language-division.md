@@ -100,11 +100,11 @@ The Scholarship tag indicates that financial aid opportunities are available. Th
 
 ### Estimated Tuition and Fees Breakdown (Yen - ¥)
 
-The figures below are estimated based on the total fees provided in the input data and a standard breakdown structure for Japanese language schools. Note that specific amounts for materials/insurance may vary.
+The figures below are estimated based on the school's total fees and a typical breakdown at Japanese language schools. Note that specific amounts for materials/insurance may vary.
 
 | Item | University Prep 2-Year Course (April Start) | University Prep 1.5-Year Course (October Start) |
 | :--- | :---: | :---: |
-| **Total Fees (Input Data)** | **¥1,540,000** | **¥1,195,000** |
+| **Total Fees** | **¥1,540,000** | **¥1,195,000** |
 | **Breakdown Estimate** | | |
 | Application Fee (Initial) | ¥20,000 | ¥20,000 |
 | Enrollment/Entrance Fee (One-time) | ¥100,000 | ¥100,000 |

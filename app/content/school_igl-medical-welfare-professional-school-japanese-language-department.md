@@ -85,7 +85,7 @@ This flexible course is for students who want to study Japanese for a shorter pe
 
 ## Student Body & Campus Life
 
-According to the provided data, the school currently has a relatively small international student population but aims to increase its diversity by attracting students from more countries. The school's location in Hiroshima offers a unique opportunity to experience a more authentic side of Japanese culture. Students will likely find themselves immersed in a friendly, supportive community.
+Ask the school how many international students it has now and which countries they come from. The school's location in Hiroshima offers a unique opportunity to experience a more authentic side of Japanese culture. Students will likely find themselves immersed in a friendly, supportive community.
 
 The campus facilities are designed to provide a comfortable learning environment. Classrooms are equipped with modern technology, and there are dedicated study spaces for individual or group work. The school also has a library with a range of Japanese language learning materials. Being part of a larger vocational college provides international students with access to resources such as the cafeteria and other general facilities. The school emphasizes intercultural exchange and offers activities that encourage interaction between international and Japanese students.
 
@@ -95,10 +95,7 @@ Extracurricular activities play a vital role in student life at IGL. The school 
 
 IGL College of Medical and Welfare Professional School is dedicated to supporting students in their pursuit of higher education. Although specific university admission records are not directly available, the school maintains strong relationships with numerous universities and vocational colleges throughout Japan. The curriculum aligns with the requirements of university entrance examinations, including the EJU.
 
-| University Name | Faculty/Department | Year of Admission |
-|---|---|---|
-| *Data not available* | *Data not available* | *Data not available* |
-| *Data not available* | *Data not available* | *Data not available* |
+Ask the school which universities and vocational schools its recent graduates entered.
 
 The school provides guidance and counseling throughout the university application process, including assistance with selecting universities and programs, preparing application materials, and practicing for interviews. The faculty and staff have experience in guiding international students through the Japanese higher education system. Mock interviews are conducted to prepare students for the actual interview process.
 

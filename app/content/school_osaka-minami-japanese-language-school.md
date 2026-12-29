@@ -116,7 +116,7 @@ The school also provides guidance on navigating Japanese customs and etiquette, 
 
 ## Tuition, Fees & Scholarships
 
-Here's a breakdown of estimated first-year costs based on the provided data, adjusted to highlight potential additional expenses.
+Here's a breakdown of estimated first-year costs, adjusted to highlight potential additional expenses.
 
 | Item | Estimated Cost (JPY) | Notes |
 |---|---|---|

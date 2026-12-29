@@ -100,19 +100,11 @@ TCJ actively encourages extracurricular activities to enhance students' learning
 
 ## University & Career Pathways
 
-| University Name (Example) | Faculty/Department (Example) | Previous Graduates Admitted (Example) |
-| :------------------------- | :--------------------------- | :---------------------------------------: |
-| University of Tokyo         | Engineering                  |                     2                     |
-| Waseda University          | Political Science              |                     5                     |
-| Keio University            | Economics                    |                     3                     |
-| Sophia University          | International Studies        |                     4                     |
-| Meiji University           | Law                          |                     6                     |
-
-*Note: This table is an example; actual admission records were not provided and would need to be obtained from the school.*
+Ask the school which universities and vocational schools its recent graduates entered.
 
 TCJ places a strong emphasis on supporting students in their pursuit of higher education. The school provides comprehensive academic advising services, helping students to identify their academic goals, choose appropriate universities and programs, and navigate the application process. Experienced counselors are available to provide guidance on EJU preparation, personal statement writing, and interview skills. The school also organizes information sessions and workshops on various aspects of university admissions.
 
-For students seeking career opportunities in Japan, TCJ offers career guidance services and resources. The school helps students to develop their resumes, prepare for job interviews, and network with potential employers. TCJ also provides information on Japanese business culture and etiquette, helping students to adapt to the workplace. While specific details of career support are not mentioned in the provided data, it's common for language schools that cater to long-term residents to offer at least basic assistance in this area. The school likely has connections with local businesses and organizations, providing students with access to internship and job opportunities.
+For students seeking career opportunities in Japan, TCJ offers career guidance services and resources. The school helps students to develop their resumes, prepare for job interviews, and network with potential employers. TCJ also provides information on Japanese business culture and etiquette, helping students to adapt to the workplace. Ask the school what job-hunting support it offers.
 
 ## Accommodation & Living Support
 

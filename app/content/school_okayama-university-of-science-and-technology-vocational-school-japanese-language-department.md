@@ -69,15 +69,12 @@ The school's commitment to academic excellence, combined with its strategic loca
 
 ## Student Body & Campus Life
 
-Based on the provided data, the international student population is indicated as 0. This suggests that while the school is equipped to handle international students, the data may not accurately reflect the current enrollment. Further investigation would be needed to determine the actual number and nationalities represented. It's likely that the school has hosted students from various Asian countries, as well as other regions, in the past. A diverse student body enhances the learning experience by fostering cross-cultural understanding and promoting a global perspective.
+A diverse student body enhances the learning experience by fostering cross-cultural understanding and promoting a global perspective. Ask the school how many international students it has now and which countries they come from.
 
 The campus facilities at the Okayama Institute of Science and Technology Vocational School are designed to support both academic and personal development. Classrooms are equipped with modern technology to facilitate interactive learning. The school likely has a library with resources tailored for Japanese language learners. As part of a vocational school, access to specialized workshops or labs related to science and technology may be available, allowing students to explore their interests beyond language studies.
 
-While the provided data does not explicitly mention extracurricular activities, vocational schools in Japan often organize a variety of events and clubs to promote student engagement and cultural exchange. These may include:
+Ask the school which events and club activities it holds.
 
-*   Japanese cultural activities such as calligraphy, tea ceremony, or traditional arts and crafts.
-*   Sports clubs, such as soccer or badminton.
-*   Seasonal events, like festivals and excursions to local attractions, would likely be organized to provide students with opportunities to experience Japanese culture firsthand and build camaraderie with their classmates. Given its location, exploration of Okayama's famous Korakuen Garden and Okayama Castle would be natural extracurricular activities.
 
 ## University & Career Pathways
 
@@ -86,7 +83,7 @@ The primary focus of the Japanese Language Department is preparing students for 
 *   Rigorous training in Japanese language proficiency.
 *   Comprehensive preparation for the Examination for Japanese University Admission (EJU).
 
-Unfortunately, specific past university admission records are not available within the provided data. However, given the school's focus on university preparation, it is reasonable to assume that graduates have successfully gained admission to a range of universities and vocational schools across Japan. It would be beneficial to inquire with the school directly for a more detailed list of past university placements.
+Ask the school which universities and vocational schools its recent graduates entered.
 
 The school provides comprehensive support systems to guide students through the university application process. This includes:
 
@@ -112,7 +109,7 @@ The school likely provides orientation sessions to familiarize students with Jap
 
 ## Tuition, Fees & Scholarships
 
-Here's a breakdown of estimated first-year costs based on the provided data for the 2-year course. Note that these are estimates and may not include all expenses.
+Here's a breakdown of estimated first-year costs. Note that these are estimates and may not include all expenses.
 
 | Expense                          | Estimated Cost (¥) | Notes                                                                                                      |
 | :------------------------------- | :----------------- | :--------------------------------------------------------------------------------------------------------- |

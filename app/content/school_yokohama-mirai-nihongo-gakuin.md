@@ -61,9 +61,7 @@ The school's philosophy centers around a balanced approach, combining rigorous a
 
 Located in Yokohama City, Kanagawa Prefecture, the Yokohama Mirai Japanese Language Academy offers students the opportunity to study in a vibrant and culturally rich urban environment. The address, 神奈川県横浜市南区六ツ川1-873 東洋物産ビル303, places it in Minami-ku, Yokohama. Its proximity to central Yokohama provides access to a wide array of cultural attractions, shopping centers, and entertainment options. While the exact distance from major stations isn't specified, Yokohama's well-developed public transport system should ensure relatively easy access. Based on the address, the surrounding area is likely a mix of residential and commercial properties, providing a safe and convenient environment for students. The presence of convenience stores and local amenities nearby contributes to student comfort and ease of living. Further research on nearby train stations and travel times is recommended.
 
-| Station                                                           | Estimated Travel Time (minutes)                            | Notes                                                        |
-| ----------------------------------------------------------------- | ---------------------------------------------------------- | ------------------------------------------------------------ |
-| [Nearest Major Station - Needs further research based on address] | [Estimated Time - Needs further research based on address] | [Connection Notes - Needs further research based on address] |
+Check the route and travel time from the nearest station before you decide.
 
 ## Curriculum & Courses
 
@@ -101,14 +99,7 @@ Students interested in specific universities or fields of study should inquire a
 
 ## Accommodation & Facilities
 
-The school offers dormitory accommodation for its students, providing a convenient and supportive living environment. Details about the dormitory types (single, shared), amenities (internet access, laundry facilities), and commute time to the school are not available in the provided information, but the presence of dormitories is a significant advantage. Inquire directly with the school about availability, cost, and features.
-
-Dormitory Fees (Example - This is **EXAMPLE ONLY** and MUST be verified with the school):
-
-| Room Type   | Monthly Rent (approx.) | Initial Fees (Deposit, etc.) | Commute Time to School |
-| ----------- | ---------------------- | ---------------------------- | ---------------------- |
-| Single Room | ¥50,000                | ¥100,000                     | 15 minutes by train    |
-| Shared Room | ¥35,000                | ¥70,000                      | 20 minutes by bus      |
+The school offers dormitory accommodation for its students, providing a convenient and supportive living environment. Ask the school about room types, monthly costs and the distance to the classrooms.
 
 ## Tuition & Scholarships
 
@@ -117,16 +108,7 @@ The tuition fees for Yokohama Mirai Japanese Language Academy are as follows:
 *   **University Preparatory 1.5-Year Course**: Total fees ¥1,147,500 (Original name: 進学1年6か月コース)
 *   **University Preparatory 2-Year Course**: Total fees ¥1,510,000 (Original name: 進学2年コース)
 
-It is crucial to confirm the breakdown of these fees (admission fee, tuition, materials, etc.) and the availability of installment payment options directly with the school. Information on available scholarships is not provided in the basic data. Prospective students should inquire about scholarship opportunities and eligibility criteria.
-
-Tuition Breakdown (Example - This is **EXAMPLE ONLY** and MUST be verified with the school):
-
-| Fee Type      | 1.5-Year Course (¥) | 2-Year Course (¥) |
-| ------------- | ------------------- | ----------------- |
-| Admission Fee | 100,000             | 100,000           |
-| Tuition       | 947,500             | 1,310,000         |
-| Materials Fee | 100,000             | 100,000           |
-| **Total**     | **1,147,500**       | **1,510,000**     |
+It is crucial to confirm the breakdown of these fees (admission fee, tuition, materials, etc.) and the availability of installment payment options directly with the school. Prospective students should inquire about scholarship opportunities and eligibility criteria.
 
 ## Summary & Recommendation
 

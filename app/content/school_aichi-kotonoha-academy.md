@@ -84,7 +84,7 @@ Aichi Kotonoha Academy provides extensive support for students pursuing higher e
 *   **Interview Practice:** Training on interview skills and etiquette for university entrance exams.
 *   **Visa Support:** Assistance with visa application and renewal procedures.
 
-Specific university acceptance records are not provided in the basic data. Prospective students are encouraged to inquire directly with the academy for detailed information on student placement. Regarding employment support, while not explicitly stated, many language schools offer basic career guidance, resume workshops, and introductions to part-time job opportunities.
+Prospective students are encouraged to inquire directly with the academy for detailed information on student placement. Regarding employment support, while not explicitly stated, many language schools offer basic career guidance, resume workshops, and introductions to part-time job opportunities.
 
 ## Accommodation & Facilities
 
@@ -94,11 +94,8 @@ Aichi Kotonoha Academy offers dormitory accommodation for international students
 *   **Facilities:** Common areas (kitchen, lounge), laundry facilities, Wi-Fi (likely included)
 *   **Commute Time:** Very short (walking distance)
 
-Unfortunately, information on specific dormitory fees is unavailable from the provided data. Typical fees for dormitories offered by Japanese language schools can be approximated, but these are subject to change:
+Ask the school about room types, monthly costs and the distance to the classrooms.
 
-*   **Dorm Rent:** ¥30,000 - ¥60,000 per month (Varies based on room type (single/shared) and included amenities.)
-*   **Utilities:** ¥5,000 - ¥10,000 per month (Covers electricity, water, and gas. Often included in the rent.)
-*   **Deposit:** 1-2 months rent (Refundable upon departure, assuming no damage to the property.)
 
 _Note: These are approximate figures. Contact Aichi Kotonoha Academy directly for accurate and up-to-date dormitory fee information._
 
@@ -109,7 +106,7 @@ Here's a breakdown of the tuition fees for the available courses:
 *   **2-Year Course (April Admission):** 1,470,000 JPY (Includes tuition, textbooks, and other educational materials.)
 *   **1.5-Year Course (October Admission):** 1,150,000 JPY (Includes tuition, textbooks, and other educational materials.)
 
-Further breakdown of fees (admission fee, tuition, facilities fee, etc.) is not available in the data. Contact the school directly for a comprehensive fee schedule. Information on scholarship availability is also not provided. International students are encouraged to inquire about scholarship options during the application process. Many scholarships require excellent academic performance or demonstrated financial need.
+Ask the school for the full fee breakdown and what you pay in the first year.
 
 Installment payment plans are not mentioned, but it's always worth asking the admissions office directly about available payment options.
 

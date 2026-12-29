@@ -104,7 +104,7 @@ To address this, Shinsekai provides comprehensive, step-by-step pathway guidance
 * **Graduate School Prep:** For students who already hold a bachelor's degree from their home country, teachers offer specialized coaching on how to write a compelling research proposal (*kenkyu-keikakusho*) and how to professionally contact prospective university professors.
 * **Mock Interviews:** Culturally, Japanese university interviews require a high level of formal etiquette (*keigo*), precise body language, and articulate self-expression. Shinsekai conducts multiple rounds of realistic mock interviews to ensure you can present your ideas with confidence and polish.
 
-While specific university acceptance lists are not published in their raw dataset, the school’s academic curriculum is engineered precisely to pave the way into reputable domestic higher education institutions.
+Ask the school which universities and vocational schools its recent graduates entered.
 
 ---
 

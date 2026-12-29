@@ -71,7 +71,7 @@ The Shizuoka Japanese Language Education Center offers three primary long-term c
 
 ### Teaching Style and Methodology
 
-The school adopts a highly practical, goal-oriented teaching style. While classroom lessons cover grammar and vocabulary comprehensively, significant time is dedicated to application through mock interviews, presentation practice, and practical conversational exercises, reflecting the school’s feature tag of '会話' (Conversation). Teachers are seasoned professionals, many of whom have specific expertise in administering EJU guidance. The methodology involves not just lecturing, but facilitating active learning where students are expected to participate, debate, and present findings in Japanese, simulating the environment of a Japanese university seminar. Furthermore, the school utilizes up-to-date digital resources and standardized textbooks widely accepted in the Japanese language education field, ensuring that the curriculum remains relevant to current testing standards and academic expectations.
+The school adopts a highly practical, goal-oriented teaching style. While classroom lessons cover grammar and vocabulary comprehensively, significant time is dedicated to application through mock interviews, presentation practice, and practical conversational exercises. Teachers are seasoned professionals, many of whom have specific expertise in administering EJU guidance. The methodology involves not just lecturing, but facilitating active learning where students are expected to participate, debate, and present findings in Japanese, simulating the environment of a Japanese university seminar. Furthermore, the school utilizes up-to-date digital resources and standardized textbooks widely accepted in the Japanese language education field, ensuring that the curriculum remains relevant to current testing standards and academic expectations.
 
 ## 🌍 Student Body & Campus Life
 
@@ -96,7 +96,7 @@ Upon graduation from the Japanese Language Center, students are expected to poss
 
 ## 🏡 Accommodation & Living Support
 
-One of the most appealing and reassuring features of the Shizuoka Japanese Language Education Center, especially for parents and students new to Japan, is the strong emphasis on structured living support, often involving mandatory or heavily recommended dormitory placement, denoted by the '기숙사' (Dormitory) feature tag. This provision removes the significant stress associated with finding accommodation in Japan, navigating complex lease agreements, securing utility contracts, and purchasing furniture—challenges that can severely impede early language study.
+One of the most appealing and reassuring features of the Shizuoka Japanese Language Education Center, especially for parents and students new to Japan, is the strong emphasis on structured living support, often involving mandatory or heavily recommended dormitory placement. This provision removes the significant stress associated with finding accommodation in Japan, navigating complex lease agreements, securing utility contracts, and purchasing furniture—challenges that can severely impede early language study.
 
 ### Dormitory Life and Benefits
 
@@ -114,7 +114,7 @@ The Shizuoka Japanese Language Education Center is notable for offering competit
 
 ### Standard Course Fees (First Year)
 
-The following table outlines the tuition structure for the various long-term advancement courses based on the provided input data. *Note: These figures typically represent the total costs payable for the first designated period (6 months to 1 year, depending on the school's payment schedule) and exclude costs like insurance, textbooks, external EJU subject prep materials, and mandatory dormitory fees, which must be budgeted separately.* The figures below are the total costs provided, representing the full duration of the specified course.
+The following table outlines the tuition structure for the various long-term advancement courses. *Note: These figures typically represent the total costs payable for the first designated period (6 months to 1 year, depending on the school's payment schedule) and exclude costs like insurance, textbooks, external EJU subject prep materials, and mandatory dormitory fees, which must be budgeted separately.* The figures below are the total costs provided, representing the full duration of the specified course.
 
 | Course Name (English Translation) | Admission Month | Total Course Duration | Total Fees Payable (JPY) |
 | :--- | :---: | :---: | :---: |

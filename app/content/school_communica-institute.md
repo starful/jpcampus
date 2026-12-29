@@ -83,7 +83,7 @@ Moreover, Communica Institute recognizes the unique challenges faced by students
 
 ## Student Body & Campus Life
 
-While specific data on the nationality mix is currently unavailable (international_students: 0), it can be inferred that Communica Institute aims to attract a diverse student body from various countries. This is evidenced by their comprehensive course offerings and support systems designed for international students seeking higher education in Japan. A truly diverse student body enriches the learning environment and fosters cross-cultural understanding. Assuming a future diverse student body, students will have opportunities to interact with peers from different backgrounds, learn about different cultures, and develop valuable intercultural communication skills.
+A truly diverse student body enriches the learning environment and fosters cross-cultural understanding. Ask the school how many international students it has now and which countries they come from.
 
 Information regarding specific campus facilities is limited. However, given the school's focus on academic preparation and its location in an urban environment, it can be reasonably assumed that Communica Institute provides students with essential resources such as classrooms, study areas, a library or resource center, and computer access. The availability of these facilities would support students in their studies and research.
 
@@ -91,14 +91,7 @@ While details about extracurricular activities are scarce, the school likely org
 
 ## University & Career Pathways
 
-| University Name           | Faculty                         | Department                     | Year of Admission |
-| :------------------------ | :------------------------------ | :----------------------------- | :---------------- |
-| (Example) Kobe University | Engineering                     | Mechanical Engineering         | 2023              |
-| (Example) Osaka University | Science                         | Physics                        | 2022              |
-| (Example) Kyoto University | Medicine                        | Medicine                       | 2021              |
-| (Example) Ritsumeikan University | Information Science and Engineering | Computer Science               | 2023              |
-
-*Note: This table is a placeholder. Actual university admission records for Communica Institute would need to be obtained directly from the school.*
+Ask the school which universities and vocational schools its recent graduates entered.
 
 Communica Institute provides extensive support to students aiming for higher education in Japan. This includes personalized academic advising, assistance with university applications, and intensive EJU (Examination for Japanese University Admission for International Students) preparation. The school's faculty members are experienced in guiding students through the complex university entrance process, providing them with valuable insights and strategies for success. The specialized STEM track support further enhances the school's ability to prepare students for competitive science and engineering programs.
 

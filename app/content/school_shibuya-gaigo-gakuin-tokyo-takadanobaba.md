@@ -98,7 +98,7 @@ Shibuya Gaigo Gakuin offers competitive and transparent tuition fees, reflecting
 
 ### Detailed Cost Structure (Estimated 2-Year Progression Course)
 
-Based on the provided data and standard Tokyo language school practices, below is a typical financial breakdown for a student enrolling in the 2-Year Comprehensive Progression Course. Note that the tuition often includes specialized EJU subject preparation classes.
+Below is a typical financial breakdown for a student enrolling in the 2-Year Comprehensive Progression Course. Note that the tuition often includes specialized EJU subject preparation classes.
 
 | Fee Category | Cost (JPY) | Details |
 | :--- | :--- | :--- |

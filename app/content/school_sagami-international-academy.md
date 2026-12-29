@@ -51,7 +51,6 @@ seo_description: 'Study Japanese near Tokyo at Sagami International Academy (Sag
 ---
 
 
-
 ## School Overview & Philosophy
 
 Sagami International Academy (相模国際学院) is a Japanese language school located in Sagamihara, Kanagawa Prefecture, a vibrant city in the Greater Tokyo Area. Established with the mission of helping international students achieve their academic goals in Japan, the academy offers a supportive and academically challenging environment that promotes language acquisition and university preparation. The school is housed in a modern building in a quiet residential area of Sagamihara, providing a peaceful setting for focused learning. While not in the center of Tokyo, the school has excellent transportation links, making it easy for students to access the capital's cultural attractions, job opportunities, and university campuses.
@@ -85,15 +84,7 @@ Sagami International Academy offers various extracurricular activities to enrich
 
 Sagami International Academy focuses on supporting students' academic aspirations and career goals. The school provides comprehensive guidance and resources to help students navigate the complex university application process in Japan.
 
-*Hypothetical Example of University Admissions (Actual admissions records should be obtained directly from the school):*
-
-*   **Tokyo Institute of Technology:** Engineering (2 students admitted)
-*   **University of Tokyo:** Science (1 student admitted)
-*   **Waseda University:** Science and Engineering (3 students admitted)
-*   **Keio University:** Science and Technology (2 students admitted)
-*   **Sophia University:** Science and Technology (1 student admitted)
-*   **Chuo University:** Science and Engineering (2 students admitted)
-*   **Hosei University:** Engineering (1 student admitted)
+Ask the school which universities and vocational schools its recent graduates entered.
 
 The school offers personalized counseling sessions to help students identify their academic strengths, interests, and career goals. Counselors provide guidance on selecting the right university and faculty, preparing for the EJU and university entrance exams, and writing compelling personal statements. The school also organizes mock interviews to help students prepare for university entrance interviews.
 

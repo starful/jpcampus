@@ -198,7 +198,7 @@ The costs associated with UJS Language Institute reflect its curriculum, class s
 | 1 Year 3 Months Progression | January | 30,000 | 70,000 | 680,000 | 780,000 *|
 | **1-Year Progression Course** | **April** | **30,000** | **70,000** | **680,000** | **780,000** |
 
-*Note: Total Initial Fees for courses longer than 1 year (e.g., 2-Year course) only cover the initial payment required for the first 12 months. The full total fees listed in the input data (e.g., ¥1,460,000 for 2 years) reflect the total expected payment over the entire course duration, excluding mandatory insurance, textbooks, and accommodation costs.
+*Note: Total Initial Fees for courses longer than 1 year (e.g., 2-Year course) only cover the initial payment required for the first 12 months. The full total fees (e.g., ¥1,460,000 for 2 years) reflect the total expected payment over the entire course duration, excluding mandatory insurance, textbooks, and accommodation costs.
 
 **Financial Aid and Scholarships:**
 

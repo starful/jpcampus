@@ -112,7 +112,7 @@ Tokyo Education Professional Institute, Tamagawa Campus, provides standardized t
 | 1 Year 9 Months University Prep Course | 21 Months   | July            | ¥1,075,000              | ¥614,286                            |
 | 1 Year 6 Months University Prep Course | 18 Months   | October         | ¥940,000               | ¥626,667                            |
 
-*Note: These figures represent the total fees required at the time of enrollment for the entire duration of the course, as provided in the source data. Annualized costs are provided for comparison only.*
+*Note: These figures represent the total fees required at the time of enrollment for the entire duration of the course. Annualized costs are provided for comparison only.*
 
 The annualized cost of approximately ¥605,000 to ¥627,000 is competitive. This affordability, combined with the low student-to-teacher ratio, suggests value for money, particularly for students prioritizing university admission. Students should factor in approximately ¥60,000 to ¥80,000 per month for living expenses, though housing costs in Ota Ward are more favorable.
 

@@ -140,7 +140,7 @@ By offering reliable accommodation with premium features like single rooms, ARMS
 
 ## Tuition, Fees & Scholarships
 
-ARMS Japanese Language School demonstrates a commitment to accessibility through its listed fees and extensive scholarship opportunities. The tuition structure reflects the duration and intensity of the programs, particularly the long-term Advanced Study tracks. *Note: The figures below represent the total course fees provided in the input data and may not include mandatory application, enrollment, facility, or insurance fees, which are typically required upon initial enrollment.* These costs are competitive for a school located in a major urban center like Nagoya.
+ARMS Japanese Language School demonstrates a commitment to accessibility through its listed fees and extensive scholarship opportunities. The tuition structure reflects the duration and intensity of the programs, particularly the long-term Advanced Study tracks. *Note: The figures below represent the total course fees and may not include mandatory application, enrollment, facility, or insurance fees, which are typically required upon initial enrollment.* These costs are competitive for a school located in a major urban center like Nagoya.
 
 ### Detailed Course Cost Structure (Examples)
 

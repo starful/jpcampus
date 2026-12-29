@@ -138,7 +138,7 @@ The Shizuoka Japanese Language Institute offers competitive and transparent tuit
 
 ### Estimated Tuition and Initial Costs
 
-The following table outlines the total expected costs for the full duration of the standard university preparation courses, based on the provided data. These totals typically include the application fee, admission fee, and the tuition/facility fees for the respective duration.
+The following table outlines the total expected costs for the full duration of the standard university preparation courses. These totals typically include the application fee, admission fee, and the tuition/facility fees for the respective duration.
 
 | Course Name | Duration | Admission Month | Total Fees (JPY) | Approximate Annual Cost (JPY) |
 | :--- | :--- | :--- | :--- | :--- |

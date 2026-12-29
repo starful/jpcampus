@@ -92,15 +92,7 @@ The school provides well-equipped facilities to support student learning and wel
 
 HAJL Tokyo focuses on guiding students toward their desired academic and career paths. While a detailed list of past university admissions isn't provided, it's safe to assume that many graduates, given the school's focus on university preparation, matriculate into reputable universities and vocational schools across Japan.
 
-| University                               | Faculty          | Number of Admitted Students (Example) |
-| :--------------------------------------- | :--------------- | :-------------------------------------- |
-| Waseda University                         | Various Faculties | Data Unavailable                         |
-| Keio University                            | Various Faculties | Data Unavailable                         |
-| Sophia University                           | Various Faculties | Data Unavailable                         |
-| Meiji University                          | Various Faculties | Data Unavailable                         |
-| Ritsumeikan Asia Pacific University (APU) | Various Faculties | Data Unavailable                         |
-
-*Note: The table above contains placeholder information. Contact the school directly for specific admission statistics.*
+Ask the school which universities and vocational schools its recent graduates entered.
 
 The school offers a comprehensive support system to assist students in higher education and job seeking. For university-bound students, the school provides academic advising, guidance on university selection, assistance with application procedures, and interview practice. EJU preparation classes are an integral part of the curriculum, and students receive regular feedback. The school may also organize university visits and information sessions.
 
@@ -118,7 +110,7 @@ The school likely assists with initial setup in Japan, including airport pick-up
 
 ## Tuition, Fees & Scholarships
 
-The following table provides an estimate of first-year costs based on the provided data for tuition fees. Please note that these are approximate figures and may vary depending on the course and individual circumstances.
+The following table provides an estimate of first-year costs. Please note that these are approximate figures and may vary depending on the course and individual circumstances.
 
 | Item                                                      | Estimated Cost (JPY)                     | Notes                                                                 |
 | :-------------------------------------------------------- | :--------------------------------------- | :-------------------------------------------------------------------- |

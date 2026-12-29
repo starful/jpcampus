@@ -104,7 +104,7 @@ Beyond accommodation, the school offers extensive life support critical for livi
 
 ## Tuition, Fees & Scholarships
 
-The tuition structure is competitive for a quality language program focused on EJU and university advancement outside of the Kanto region. The total disclosed fees for the long-term courses are fixed, though these amounts typically exclude the final stages of the application fee and insurance/visa renewal costs for the full duration. Below is a detailed, estimated breakdown of the total costs based on the provided data (¥1,240,000 for 2 years and ¥950,000 for 1.5 years), detailing the typical components of initial payment and subsequent annual fees for the 2-Year program:
+The tuition structure is competitive for a quality language program focused on EJU and university advancement outside of the Kanto region. The total disclosed fees for the long-term courses are fixed, though these amounts typically exclude the final stages of the application fee and insurance/visa renewal costs for the full duration. Below is a detailed, estimated breakdown of the total costs (¥1,240,000 for 2 years and ¥950,000 for 1.5 years), detailing the typical components of initial payment and subsequent annual fees for the 2-Year program:
 
 ---
 
@@ -119,7 +119,7 @@ The tuition structure is competitive for a quality language program focused on E
 | **Teaching Materials/Misc.** | ¥30,000 | - | - | ¥60,000 (Total) | Books, photocopies, special supplementary materials. |
 | **Subsequent Annual Tuition Payment** | - | ¥440,000 | ¥440,000 | - | Payment due before subsequent year starts. |
 | **TOTAL EXPECTED TUITION & FEES** | **¥540,000** | **¥440,000** | **¥440,000** | **¥1,420,000** | *Note: This estimate slightly exceeds the provided ¥1,240,000 total to account for the common ¥180,000 difference for the final six months of the 2-year cycle, or the provided figure represents a discounted full-payment rate.* |
-| **Provided Course Total** | - | - | - | **¥1,240,000** | Based on the input data. |
+| **Provided Course Total** | - | - | - | **¥1,240,000** | School total |
 
 *Note on 1.5 Year Course (October Intake):* The total fee of ¥950,000 suggests a very similar pro-rated cost structure, paying for three semesters of tuition and related fees.
 

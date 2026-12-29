@@ -111,7 +111,7 @@ The teaching style here is dynamic and goes beyond standard textbook drills. The
 
 ## 👥 Student Body & Campus Life
 
-With a capacity of 200, the student body is diverse yet intimate. While the exact country-of-origin statistics are not currently published in our primary source data, the campus prides itself on fostering a warm, multi-cultural community where students from different linguistic backgrounds use Japanese as their common language.
+With a capacity of 200, the student body is diverse yet intimate. While the exact country-of-origin statistics are not published, the campus prides itself on fostering a warm, multi-cultural community where students from different linguistic backgrounds use Japanese as their common language.
 
 ### The Mandatory, High-Support Dormitory Living System
 One of the most distinctive features of this school is its **Mandatory, High-Support Dormitory Living System**. Moving to a foreign country can be daunting, and finding an apartment, dealing with Japanese guarantors, and setting up utilities can be incredibly stressful. 

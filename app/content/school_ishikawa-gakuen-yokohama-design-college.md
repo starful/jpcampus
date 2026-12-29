@@ -124,9 +124,9 @@ Ishikawa Gakuen emphasizes providing secure accommodation, evidenced by the ment
 
 ## Tuition, Fees & Scholarships
 
-Investment in education at Ishikawa Gakuen Yokohama Design College reflects the level of instruction and support provided. The following table details the costs associated with the Advancement Courses. These figures cover tuition, facility fees, administrative fees, and materials. The provided data gives the total fee for the course duration. For comparison, a 1-year breakdown is estimated.
+Investment in education at Ishikawa Gakuen Yokohama Design College reflects the level of instruction and support provided. The following table details the costs associated with the Advancement Courses. These figures cover tuition, facility fees, administrative fees, and materials. The table shows the total for the whole course.
 
-| Course Name | Duration | Admission Month | Total Fees (Input Data) | Estimated 1-Year Cost (For comparison) |
+| Course Name | Duration | Admission Month | Total Fees | Estimated 1-Year Cost (For comparison) |
 | :--- | :--- | :--- | :--- | :--- |
 | 進学課程2年コース (Advancement) | 24 Months | April | ¥1,455,000 | ¥727,500 (Annualized) |
 | 進学課程1.5年コース (Advancement) | 18 Months | October | ¥1,116,000 | ¥744,000 (Annualized) |

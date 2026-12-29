@@ -92,7 +92,7 @@ Toho International College provides a comprehensive range of courses carefully d
 
 ## Student Body & Campus Life
 
-Based on the provided data, Toho International College has a capacity for 460 students. While specific nationality statistics are not available, a diverse student body is expected, reflecting international interest in Japanese higher education. Common nationalities often found in Japanese language schools include students from China, Korea, Vietnam, Nepal, Taiwan, and other Asian countries. The diversity of the student body contributes to a vibrant and enriching learning environment, providing opportunities for intercultural exchange and friendship.
+Toho International College has a capacity for 460 students. While specific nationality statistics are not available, a diverse student body is expected, reflecting international interest in Japanese higher education. Common nationalities often found in Japanese language schools include students from China, Korea, Vietnam, Nepal, Taiwan, and other Asian countries. The diversity of the student body contributes to a vibrant and enriching learning environment, providing opportunities for intercultural exchange and friendship.
 
 The school offers various campus facilities to enhance the learning experience:
 
@@ -133,7 +133,7 @@ Although the primary focus is university preparation, Toho International College
 
 ## Accommodation & Living Support
 
-To ease the transition for international students, Toho International College offers dormitory accommodation. While specific details of the dormitory options (e.g., room types, amenities) are not available in the data, student dormitories generally provide a safe, convenient, and affordable housing option. Dormitories are likely located within a reasonable commuting distance of the school, potentially within walking distance or a short train/bus ride.
+To ease the transition for international students, Toho International College offers dormitory accommodation. Ask the school about room types, monthly costs and the distance to the classrooms.
 
 Dormitory living offers several advantages for international students:
 
@@ -150,7 +150,7 @@ Staff members are available to answer questions, provide translation assistance,
 
 ## Tuition, Fees & Scholarships
 
-The table below provides a detailed breakdown of the first-year costs for the various courses offered at Toho International College. Please note that these figures are based on the provided data and may be subject to change.
+The table below provides a detailed breakdown of the first-year costs for the various courses offered at Toho International College. Please note that these figures are estimates and may change.
 
 | Course Name | Total Fees (JPY) |
 |---|---|

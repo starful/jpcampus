@@ -183,7 +183,7 @@ Tuition fees at Aoyama School of Japanese Language vary depending on the course 
 *   University Preparation 1 Year 3 Month Course: ¥969,625
 *   University Preparation 1-Year Course: ¥786,700
 
-While specific scholarship information isn't detailed in the provided data, many Japanese language schools offer scholarships or can provide information on external scholarship opportunities. It is recommended that prospective students contact Aoyama School of Japanese Language directly to inquire about potential scholarships and financial aid options.
+Ask the school whether it has its own scholarships. You can also check scholarships from outside organisations, such as JASSO.
 
 ## Summary & Recommendation
 

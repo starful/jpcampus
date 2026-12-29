@@ -490,8 +490,6 @@ The school also provides ongoing support to students throughout their stay in Ja
 *   Staff members are available to answer questions, provide advice, and assist with any problems that may arise.
 *   The school organizes social events and activities to help students connect with each other and build a sense of community.
 
-While the data doesn't specify services such as airport pick-up, it can be assumed that basic services are provided for students who request it.
-
 ## 💰 Tuition, Fees & Scholarships
 
 The following table outlines the estimated first-year costs for international students at Kankyu Japanese Language Academy.
@@ -511,7 +509,7 @@ The following table outlines the estimated first-year costs for international st
 Kankyu Japanese Language Academy offers several scholarship opportunities to support deserving international students financially.
 
 **Internal Scholarships:**
-*   Details are not explicitly provided in the available data, but it is likely that Kankyu offers scholarships based on academic merit, financial need, or a combination of both.
+*   Ask the school whether it has its own scholarships. You can also check scholarships from outside organisations, such as JASSO.
 *   Prospective students should inquire directly with the school about the availability of internal scholarships, eligibility criteria, and application procedures.
 
 **External Scholarships:**

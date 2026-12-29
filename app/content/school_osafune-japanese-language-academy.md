@@ -109,7 +109,7 @@ Osafune Japanese Language Academy provides extensive support for students seekin
 *   Interview Practice: Mock interviews to help students prepare for university entrance interviews.
 *   Application Assistance: Support with completing application forms and submitting required documents.
 
-The academy has a strong track record of placing students in top Japanese universities. While specific placement data was not available, the EJU preparation and university counseling services suggest a focus on successful university placement. Specialized courses for science, art, and design further tailor the support to specific academic aspirations. Information regarding employment support was not available in the provided data.
+Ask the school which universities and vocational schools its recent graduates entered. Ask the school what job-hunting support it offers.
 
 ## Accommodation & Facilities
 

@@ -93,7 +93,7 @@ Asahi Bunka Gakuin provides comprehensive support for students aiming to pursue 
 *   **EJU Preparation:** Specialized courses and practice exams to help students excel in the EJU.
 *   **Application Assistance:** Support with the application process, including document preparation and interview practice.
 
-While the provided data doesn't explicitly mention employment support, the Business Japanese course likely provides students with skills relevant to the Japanese job market. Contacting the school directly for specifics is recommended.
+Ask the school what job-hunting support it offers.
 
 ## Accommodation & Facilities
 
@@ -133,7 +133,7 @@ While a detailed breakdown of the fees isn't available, typically, tuition inclu
 **Cons:**
 
 *   Limited details on employment support (requires further inquiry).
-*   Lack of detailed tuition breakdown in the provided data (requires direct confirmation with the school).
+*   Ask the school for the full fee breakdown and what you pay in the first year.
 
 **Who is this school for?**
 

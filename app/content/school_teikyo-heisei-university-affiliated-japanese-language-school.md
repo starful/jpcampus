@@ -98,7 +98,7 @@ Furthermore, the school distinguishes itself by catering to students interested 
 
 ## University & Career Pathways
 
-*   While the provided data doesn't include a detailed university admission record, the core purpose of Teikyo Heisei University Affiliated Japanese Language School is to prepare students for higher education in Japan, signifying that a substantial portion of graduates proceed to universities and vocational schools.
+*   Ask the school which universities and vocational schools its recent graduates entered.
 *   Given the school's affiliation, it is highly probable that a considerable number of students gain admission to Teikyo Heisei University.
 *   The university offers a wide range of undergraduate and graduate programs across various disciplines, including health sciences, information science, and humanities.
 *   However, the school also prepares students for admission to other universities throughout Japan, based on their individual academic goals and preferences.
@@ -114,7 +114,7 @@ Furthermore, the school distinguishes itself by catering to students interested 
 
 ## Accommodation & Living Support
 
-*   Specific details regarding dormitory options at Teikyo Heisei University Affiliated Japanese Language School are not provided in the metadata.
+*   Ask the school about room types, monthly costs and the distance to the classrooms.
 *   However, it is common for Japanese language schools to offer dormitory accommodations or assist students in finding suitable housing near the school.
 *   Typically, dormitory options may include single rooms, double rooms, or shared apartments.
 *   The cost of dormitory accommodation can vary depending on the type of room, location, and amenities provided.
@@ -131,7 +131,7 @@ Furthermore, the school distinguishes itself by catering to students interested 
 
 ## Tuition, Fees & Scholarships
 
-The following table outlines the approximate first-year costs for the two courses offered at Teikyo Heisei University Affiliated Japanese Language School. Please note that these figures are based on the provided data and may be subject to change. It is essential to confirm the exact tuition fees and other expenses with the school directly.
+The following table outlines the approximate first-year costs for the two courses offered at Teikyo Heisei University Affiliated Japanese Language School. Please note that these figures are estimates and may change. It is essential to confirm the exact tuition fees and other expenses with the school directly.
 
 | Expense                      | 2-Year Course                     | 1.5-Year Course                    | Notes                                                                                                                                        |
 | :--------------------------- | :-------------------------------- | :--------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------- |

@@ -76,14 +76,8 @@ The core of Shinjuku Gyoen Gakuin's philosophy is the belief that language learn
 
 ## Student Body & Campus Life
 
-While the provided data indicates the number of international students is 0, this is likely an outdated statistic or a data entry error. Given Shinjuku Gyoen Gakuin's focus on university advancement for international students, it can be assumed that the student body is comprised primarily of individuals from various countries seeking to pursue higher education in Japan. A typical Japanese language school aiming for university placement often hosts students from:
+Ask the school how many international students it has now and which countries they come from.
 
-*   China
-*   Korea
-*   Vietnam
-*   Nepal
-*   Other Southeast Asian nations
-*   Students from Western countries with an interest in Japanese culture and academics
 
 Without specific data, it's difficult to provide an exact nationality breakdown, but a diverse mix of students is typical.
 
@@ -94,30 +88,16 @@ Campus facilities are designed to support student learning and well-being. The s
 *   A student lounge where students can relax and socialize
 *   Access to computers and internet
 
-While the data doesn't explicitly mention extracurricular activities, many Japanese language schools offer a range of activities to enhance students' cultural immersion and build a sense of community. These activities may include:
+Ask the school which events and club activities it holds.
 
-*   **Cultural Excursions:** Visits to temples, shrines, museums, and other cultural landmarks in Tokyo and surrounding areas.
-*   **Seasonal Events:** Participation in traditional Japanese festivals, such as cherry blossom viewing (hanami) or summer festivals (matsuri).
-*   **Language Exchange Programs:** Opportunities to practice Japanese with native speakers and learn about their culture.
-*   **Sports and Recreation:** Organized sports activities, such as soccer, basketball, or volleyball.
-*   **Clubs and Societies:** Student-led clubs focused on various interests, such as manga, anime, music, or cooking.
 
 These activities provide students with opportunities to practice their Japanese language skills in a fun and engaging environment, learn about Japanese culture firsthand, and build lasting friendships with classmates.
 
 ## University & Career Pathways
 
-Unfortunately, specific university admission records for Shinjuku Gyoen Gakuin are not provided. However, given the school's emphasis on university advancement, it is highly probable that they maintain a record of their students' successful placements. A sample table of past university admissions might look something like this (assuming the school tracks this data):
+Unfortunately, specific university admission records for Shinjuku Gyoen Gakuin are not provided. However, given the school's emphasis on university advancement, it is highly probable that they maintain a record of their students' successful placements.
 
-| University Name                     | Faculty/Department                         | Year of Admission | Number of Students Admitted |
-| :---------------------------------- | :----------------------------------------- | :---------------- | :---------------------------- |
-| Waseda University                     | School of Political Science and Economics      | 2023              | 3                             |
-| Keio University                       | Faculty of Business and Commerce             | 2023              | 2                             |
-| Tokyo Institute of Technology         | School of Engineering                        | 2023              | 1                             |
-| Sophia University                      | Faculty of Liberal Arts                      | 2023              | 4                             |
-| Meiji University                      | School of Law                                | 2023              | 2                             |
-| Ritsumeikan Asia Pacific University | College of International Management          | 2023              | 5                             |
-
-(This is just an example. Actual university admissions would vary based on student performance and preferences.)
+Ask the school which universities and vocational schools its recent graduates entered.
 
 Shinjuku Gyoen Gakuin likely offers comprehensive support systems to help students achieve their higher education goals. This support typically includes:
 
@@ -131,7 +111,7 @@ For students interested in pursuing career opportunities in Japan after graduati
 
 ## Accommodation & Living Support
 
-Shinjuku Gyoen Gakuin offers dormitory accommodations, as highlighted in the metadata. While specific details regarding the types of dormitories, costs, and distances are not provided, it is safe to assume that the school offers a range of options to suit different budgets and preferences. Typically, dormitory options might include:
+Shinjuku Gyoen Gakuin offers dormitory accommodations. While specific details regarding the types of dormitories, costs, and distances are not provided, it is safe to assume that the school offers a range of options to suit different budgets and preferences. Typically, dormitory options might include:
 
 *   **Single Rooms:** Private rooms offering students their own personal space.
 *   **Shared Rooms:** More affordable options where students share a room with one or more roommates.
@@ -160,7 +140,7 @@ Based on the provided course data, here's a breakdown of the approximate first-y
 | October Course  | October         | ¥1,146,000       | 1 Year 6 Months    |
 | January Course  | January         | ¥966,000         | 1 Year 3 Months    |
 
-*Note: These fees are based on the provided data and may be subject to change. It's crucial to confirm the most current fees directly with the school.*
+*Note: These fees are estimates and may change. It's crucial to confirm the most current fees directly with the school.*
 
 **Typical Breakdown of First-Year Costs (Example for April Course):**
 
@@ -176,7 +156,7 @@ Based on the provided course data, here's a breakdown of the approximate first-y
 
 **Scholarships:**
 
-While specific internal scholarships offered by Shinjuku Gyoen Gakuin are not detailed in the provided data, many Japanese language schools offer scholarships to outstanding students based on academic performance, attendance, and financial need. It is recommended to inquire directly with the school about available internal scholarship opportunities.
+Ask the school whether it has its own scholarships. You can also check scholarships from outside organisations, such as JASSO.
 
 In addition to internal scholarships, several external scholarships are available to international students studying in Japan. These include:
 
