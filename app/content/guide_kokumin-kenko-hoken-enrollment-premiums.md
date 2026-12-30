@@ -51,7 +51,7 @@ Most students complete residence registration and Kokuho enrollment in the **sam
 2. **Complete residence registration first** at the "Juminhyo" or "Citizen Registration" counter — you'll receive a juminhyo copy, which the insurance counter will ask for.
 3. **Move to the Kokumin Kenko Hoken counter** (sometimes called "Hoken Nenkin-ka" or "Kokuho-ka"). Submit your residence card and juminhyo.
 4. **Fill out the enrollment form** — name, address, visa status, and estimated period of stay.
-5. **Receive your Hoken-sho (insurance card)** — in many municipalities this is issued on the spot; some cities now mail it within 1–2 weeks for security reasons.
+5. **Get proof of your insurance.** Japan stopped issuing new insurance cards (Hoken-sho) in December 2024. You either register your My Number Card as your insurance card, or receive a free **eligibility certificate** (Shikaku Kakuninsho, 資格確認書) from the city. Some cities hand it over on the spot and others mail it. See the [Digital Agency's explanation](https://www.digital.go.jp/policies/mynumber/insurance-card/optional-insured-status) (Japanese), checked on December 30, 2026.
 6. **Choose a payment method** — bank transfer slips (furikomi), automatic bank withdrawal, or convenience store payment, depending on the ward.
 
 Processing typically takes **20–40 minutes** if you arrive with complete documents. Weekday mornings in April (academic year start) are the busiest; if possible, go early or on a weekday afternoon.
@@ -95,7 +95,7 @@ Annual premiums are usually split into **10 installments** (June through March, 
 
 **If you miss a payment:**
 - A reminder notice (saikoku-jo) arrives first, usually with no penalty if paid promptly.
-- Continued non-payment can trigger a **late fee (overdue interest)**, sometimes shortens your insurance card's validity period to just a few months at a time, and in serious cases, the city can restrict your card issuance or pursue collection.
+- Continued non-payment can trigger a **late fee (overdue interest)**, and in serious cases the city can make you pay the full medical cost first or pursue collection.
 - Unpaid Kokuho premiums can also complicate **visa renewal or extension**, since immigration officers may ask for proof of insurance payment history.
 
 If you're genuinely struggling financially, **talk to your city hall before missing a deadline** — most municipalities offer installment adjustments or hardship deferrals, but only if you ask proactively.
@@ -104,20 +104,20 @@ If you're genuinely struggling financially, **talk to your city hall before miss
 
 If you move — whether for a new semester, a cheaper apartment, or after graduation — your Kokuho enrollment does **not automatically follow you**. You must:
 
-1. **Deregister (Shikaku Soshitsu) at your old city hall** — ideally on or just before your move-out date. Bring your insurance card and residence card.
+1. **Deregister (Shikaku Soshitsu) at your old city hall** — ideally on or just before your move-out date. Bring your eligibility certificate, if you have one, and residence card.
 2. **Complete your moving-out notification (Tenshutsu Todoke)** at the old city, if required (some cities combine this with the Kokuho deregistration).
 3. **Register your new address (Tennyu Todoke)** at the new city hall within 14 days of arrival.
-4. **Re-enroll in Kokuho at the new municipality** in the same visit — bring your old insurance card if you still have it, as some cities ask for it to confirm your coverage history.
+4. **Re-enroll in Kokuho at the new municipality** in the same visit — bring your residence card and the moving-out certificate from your old city.
 
 **Important nuance:** your premium amount will likely change when you move, since each municipality sets independent rates. A move from a lower-rate rural city to Tokyo (or vice versa) can shift your monthly bill noticeably, even with identical income. Any premium already paid to your old city for the current period is prorated — you won't be double-charged for overlapping months, but you do need to settle any outstanding balance with the old municipality before or shortly after transferring.
 
-## Using Your Insurance Card Correctly Once Enrolled
+## Using Your Insurance Correctly Once Enrolled
 
-Once issued, your Hoken-sho should be presented at **every** clinic or hospital visit, including dental and optometry appointments — without it, you'll be billed 100% of the cost upfront rather than the standard **30% co-pay** that Kokuho covers for most services.
+Show your registered My Number Card or eligibility certificate at **every** clinic or hospital visit, including dental and optometry appointments — without it, you'll be billed 100% of the cost upfront rather than the standard **30% co-pay** that Kokuho covers for most services.
 
 A few practical tips:
-- **Keep the card with you at all times**, not just for planned visits — emergencies don't wait for you to go home and grab it.
-- **Report address or name changes immediately**, since an outdated card can be rejected at the clinic counter.
-- **Renew annually** — most cities reissue cards each August, so watch for a renewal notice in the mail and don't assume last year's card is still valid indefinitely.
+- **Keep it with you**, not just for planned visits — emergencies don't wait for you to go home and grab it.
+- **Report address or name changes immediately**, since outdated details can cause problems at the clinic counter.
+- **Check the expiry date** — an eligibility certificate is valid only until the date printed on it, so watch your mail for the next one.
 
 Staying on top of Kokuho enrollment and payments isn't just a bureaucratic chore — it protects you from potentially enormous medical bills and keeps your visa status in good standing. When in doubt, your city hall's Kokuho counter staff are generally patient with foreign residents and often have English-language pamphlets or multilingual staff available, so don't hesitate to ask questions in person.
