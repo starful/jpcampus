@@ -15,140 +15,133 @@
 }
 ---
 
-**Quick answer:** JINS tends to win on frame variety and blue-light lens options, while Zoff often edges out on starter pricing and simple, fast pickup. Which one fits you depends on your budget and how soon you need glasses in hand — the full breakdown below compares real pricing tiers, lens quality, and speed at both chains.
+**Quick answer:** Zoff is the safer choice for speed, because it says standard lenses can be ready about 30 minutes after you pay. JINS is usually cheaper if you need thinner lenses: its included lens is already thin (1.60 index), and upgrades cost ¥3,300 to ¥5,500, compared with ¥5,500 to ¥9,900 at Zoff. For a strong prescription, also compare OWNDAYS, which includes high-index lenses in the frame price.
 
-# Clear Sight, Affordable Price: A Student's Guide to Buying Glasses at JINS and Zoff in Japan
-
-As an international student in Japan, navigating daily life can be an exciting adventure, but it also comes with practical challenges. Between registering your address at the ward office, opening a bank account, and keeping up with intensive Japanese classes, the last thing you want to worry about is breaking or losing your eyeglasses. 
-
-In many Western countries, buying prescription glasses is a tedious, expensive process. It often requires booking an appointment with an optometrist, waiting for insurance approvals, and paying hundreds of dollars, only to wait a week or two for your frames to arrive. 
-
-In Japan, the experience is completely different. The Japanese eyewear market is dominated by fast-fashion optical chains that offer stylish, high-quality, and incredibly affordable glasses. The two undisputed giants of this industry are **JINS** and **Zoff**. If you need a new prescription, a spare pair of glasses for late-night study sessions, or computer glasses to protect your eyes from blue light, this comprehensive guide will walk you through everything you need to know about buying glasses at JINS and Zoff.
+Both chains sell the frame and basic prescription lenses together and test your eyes in the store. The real differences are in the lens you get for free and what you pay to upgrade it.
 
 ---
 
 ## 1. JINS vs. Zoff: The Ultimate Comparison
 
-Both JINS and Zoff have hundreds of stores across Japan, usually located in popular shopping malls, train stations, and department stores. They operate on a revolutionary "all-in-one" pricing system: **the price tag you see on the frame includes the cost of the standard prescription lenses.** This means you can get a complete pair of glasses starting from as low as 5,500 yen (approx. $35–$40 USD).
-
-While they seem highly similar at first glance, each brand has its own unique strengths, design philosophies, and lens policies.
-
-### JINS: The Tech-Forward Minimalist
-JINS is famous for its clean, minimalist aesthetic and functional innovations. Their signature product is the **"JINS Airframe"**—lightweight, highly flexible frames made from medical-grade plastic that don't press painfully against the sides of your head. JINS is highly favored by students and office workers who prioritize lightweight comfort during long hours of studying.
-
-### Zoff: The Fashion-Forward Trendsetter
-Zoff leans heavily into fashion-forward, vintage, and collaborative designs. They regularly release limited-edition collections featuring Disney characters, anime franchises, and famous fashion designers. Their flagship functional line is **"Zoff SMART"**, which matches JINS’ lightweight durability but often features slightly more vibrant colors and expressive shapes.
-
 ### Side-by-Side Comparison
 
-To help you decide which store fits your needs, here is a detailed breakdown of their standard offerings:
-
-| Feature | JINS | Zoff |
+| | JINS | Zoff |
 | :--- | :--- | :--- |
-| **Base Price Range** | ¥5,500 to ¥13,200 (tax incl.) | ¥6,600 to ¥14,300 (tax incl.) |
-| **Standard Lens Offer** | Aspherical lenses (Index 1.60 to 1.74) | Spherical lenses (Index 1.55) |
-| **Thin Lens Upgrade Fee** | **FREE** (Even for ultra-high index 1.74) | ¥3,300 to ¥9,900 (depending on thinness) |
-| **Blue Light Cut Option** | +¥3,300 to +¥5,500 (JINS SCREEN) | **FREE** (for standard PC lenses, selected frames) |
-| **Typical Turnaround Time** | 30 to 40 minutes | 30 to 40 minutes |
-| **Warranty Period** | 6 months (Frames & Lenses, up to 2 times) | 1 year for frames / 6 months for lenses |
+| **Frame prices** | From ¥5,900; most are ¥5,900 to ¥14,900 | A wide range, with some frames at ¥5,500 or less |
+| **Lens included in the price** | 1.60 thin lens | 1.55 standard lens |
+| **1.60 thin lens** | Included | +¥5,500 |
+| **1.67 thinner lens** | +¥3,300 | +¥7,700 |
+| **1.74 very thin lens** | +¥5,500 | +¥9,900 |
+| **1.76 thinnest lens** | +¥11,000 | +¥13,200 to ¥16,500 |
+| **Blue light lens** | From +¥5,500 (JINS SCREEN) | +¥3,300 |
+| **Light-adaptive (photochromic) lens** | From +¥5,500 | From +¥5,500 |
+| **Pickup time** | Finish time is given when you pay | About 30 minutes at the fastest |
+| **If the lens isn't in stock** | About 5 to 7 days; special orders 7 to 14 days | Up to about 14 days |
+| **Lens strength warranty** | 6 months, up to 2 times in total with the frame | 6 months, up to 2 times |
+| **Frame warranty** | 6 months | 1 year from purchase |
 
-*Note: Turnaround times may vary if your prescription requires custom-ordered lenses, such as high-degree astigmatism or specialized progressive lenses.*
+*Prices include tax. Checked on the companies' Japanese websites in December 2026. Included lenses cover a limited range of prescriptions.*
+
+**Older guides are out of date.** Many still say that JINS adds ultra-thin lenses for free and that Zoff's blue light lens costs nothing. Both now charge for them. Zoff sometimes runs online-only blue light offers, so check its website before you buy.
 
 ---
 
-## 2. Step-by-Step Guide to Getting Your Glasses
+## 2. Is JINS or Zoff Better for You?
 
-Buying glasses at JINS or Zoff is incredibly straightforward. You do not need to visit an eye clinic beforehand, and you do not need health insurance. The entire process—from walking into the store to walking out with your new glasses—can be completed in under an hour.
+| What matters most | Better choice | Why |
+| :--- | :--- | :--- |
+| Lowest total price, mild prescription | Compare both | Pick by frame. Zoff has some cheaper frames, but its included lens is thicker. |
+| Thin lenses | JINS | 1.60 is included, and upgrades cost less. |
+| Glasses today | Zoff | It publishes a time of about 30 minutes for stock lenses. |
+| Blue light lens | Zoff | ¥3,300 instead of ¥5,500 or more. |
+| Longer frame warranty | Zoff | 1 year instead of 6 months. |
+| Very strong prescription | JINS or OWNDAYS | See the price example below. |
 
-**In-store flow:** choose a frame → eye exam → lens selection → payment & wait → fitting.
+### Price example: strong prescription with 1.74 lenses
 
-### Step 1: Browse and Select Your Frames
-Walk into any branch and start trying on frames. They are organized by price point, material, and style. Once you find a pair you like, keep them in your hands or place them in a shopping tray provided near the mirrors. 
+- **JINS:** ¥5,900 frame + ¥5,500 lens = **¥11,400**
+- **Zoff:** ¥5,500 frame + ¥9,900 lens = **¥15,400**
+- **OWNDAYS:** frames from **¥7,000**, with no extra charge for its standard high-index lenses
+
+The JINS and OWNDAYS frames are their lowest listed prices. Zoff sometimes sells frames for less than ¥5,500, so check its current offers. Not every frame can take every lens, so ask for the total before you pay.
+
+---
+
+## 3. JINS vs Zoff vs OWNDAYS
+
+OWNDAYS is the third big chain worth checking. Its [service page](https://www.owndays.com/jp/en/services) lists:
+
+- frames from ¥7,000 including tax
+- no added charge for standard high-index aspherical lenses, whatever your prescription
+- glasses ready within 20 minutes after payment
+- an English website and multilingual support
+
+If your prescription is mild and you like a cheaper JINS or Zoff frame, OWNDAYS may cost more. If you need thin lenses, it can be the cheapest of the three.
+
+---
+
+## 4. How to Buy Glasses in the Store
+
+You don't need an appointment or Japanese health insurance to buy glasses at these chains.
+
+### Step 1: Choose a frame
+Try on frames and take the one you like to the reception desk. At JINS you can also have your eyes measured first.
 
 ### Step 2: Request an Eye Exam (*Shiryoku Kensa*)
-Take your chosen frame to the service counter. If you already have a prescription from your home country, or if you want the staff to copy the prescription of your current glasses, hand them over. They can scan your old glasses in a couple of minutes to duplicate the strength perfectly.
+Say **"Shiryoku kensa o onegai shimasu"** (視力検査をお願いします). JINS measures your eyes for free. If you already have glasses, bring them, because both chains can use them as a reference. If you have a prescription from an eye doctor, bring that too.
 
-If you don't have a prescription, simply say: **"Shiryoku kensa wo shitai desu"** (I would like an eye exam). 
-
-The staff will hand you a clipboard or tablet to fill out your basic contact information. Some major branches in Tokyo, Osaka, and Kyoto offer English, Chinese, or Korean menus and digital forms.
+Go early in the day. At busy times JINS may stop taking eye tests before closing time.
 
 ### Step 3: Navigating the Japanese Eye Exam
-The eye exam in Japan is fully automated and highly advanced. Instead of the western "Snellen Chart" (which uses alphabet letters), Japan uses the **Landolt C** chart. This chart consists of rings with a gap on one side (resembling the letter "C"). 
+Japanese eye charts often use a ring with a gap, called the Landolt C. Say or point to where the gap is:
 
-All you need to do is indicate which direction the gap is facing:
-*   **Up** (*Ue*)
-*   **Down** (*Shita*)
-*   **Left** (*Hidari*)
-*   **Right** (*Migi*)
+- **Up:** *ue* (上)
+- **Down:** *shita* (下)
+- **Left:** *hidari* (左)
+- **Right:** *migi* (右)
+- **I can't see it:** *miemasen* (見えません)
 
-You can point your finger in the direction of the gap if you are nervous about your Japanese pronunciation. The optometrist will also perform a red/green test (asking which side looks clearer) and a cross-cylinder test to check for astigmatism. 
-
-Once the machine calculates your eyesight, the staff will put a pair of adjustable trial glasses on you and slot in temporary lenses. They will ask you to walk around the store to ensure you do not feel dizzy or disoriented.
+You then try temporary lenses. Walk around and look at your phone and at something far away before you agree to the strength.
 
 ### Step 4: Choose Your Lenses and Pay
-After confirming your prescription, you will select your lens type. The standard lenses included in the frame price are excellent, but you can opt for upgrades like blue light blocking or photochromic (color-changing) lenses. 
+Ask for the total with lenses: **"Zenbu de ikura desu ka?"** (全部でいくらですか？). Check the lens index on the order sheet, because that is where the price changes.
 
-Once finalized, you will pay at the register. They accept cash, credit cards, and major Japanese mobile payment apps (PayPay, Line Pay, etc.). You will be handed a receipt with a pick-up time, usually 30 to 40 minutes from the time of purchase.
-
-### Step 5: Final Fitting and Pick-up
-Return to the counter at the designated time. The staff will have you try on your new glasses. They will carefully observe how the glasses sit on your face and adjust the nose pads and temple tips behind your ears using specialized heating tools and pliers. This custom fitting is completely free and ensures your glasses won't slide down your nose during study sessions.
+### Step 5: Pick up and check the fit
+Put the glasses on in the store. Ask the staff to adjust them if they slide or press on your ears.
 
 ---
 
-## 3. Lens Options: Making the Smart Choice for Students
+## 5. Which Lens Options Do You Need?
 
-As an international student, you likely spend hours reading textbooks, writing essays, and attending online lectures. Choosing the right lens options can greatly reduce eye strain and improve your quality of life.
-
-### Understanding the Thinness Index
-Lens thickness is measured by "refractive index" numbers (e.g., 1.60, 1.67, 1.74). The higher the number, the thinner and lighter the lens. 
-*   **If you have a strong prescription:** **JINS** is the clear winner here. Regardless of how strong your prescription is, JINS will thin your lenses down to the ultra-thin 1.74 index for **no additional fee**. At Zoff, upgrading to ultra-thin lenses can add an extra ¥3,300 to ¥9,900 to your bill.
-
-### Blue Light Blocking Lenses (PC Lenses)
-If you suffer from dry eyes or headaches after staring at screens, investing in blue light blocking lenses is highly recommended. 
-
-| Brand | Product Name | Cost | Features |
-| :--- | :--- | :--- | :--- |
-| **JINS** | JINS SCREEN | +¥3,300 | Available in 25% cut (daily use, clear lens) or 40% cut (heavy use, slight yellow tint). |
-| **Zoff** | Zoff PC | **FREE** | Offers a 33% blue light reduction with clear lenses or a 50% reduction for gaming and heavy screen work. |
-
-*Crucial Tip:* If you choose Zoff, their blue light reduction lens is **free of charge** as long as you choose their standard lens index (1.55). If you require thin lenses *and* blue light blocking at Zoff, additional fees will apply.
-
-### Photochromic (2-in-1 Sunglasses)
-For students who enjoy outdoor activities or commute by bicycle, photochromic lenses are an excellent option. These lenses remain perfectly clear indoors but automatically darken into protective sunglasses when exposed to UV light outside. Both JINS and Zoff offer this upgrade for an additional fee of around ¥3,300 to ¥5,500.
+- **Thin lenses:** useful for strong prescriptions, where thick edges show. With a mild prescription you may not notice much difference.
+- **Blue light lenses:** optional. If your eyes often hurt or you get headaches, see an eye clinic instead of relying on a lens. Our [clinic guide](/guide/finding-a-clinic) explains how to find one.
+- **Photochromic lenses:** they darken outdoors and clear indoors, so one pair can replace separate sunglasses. They react to UV light, so they may not darken inside a car.
 
 ---
 
-## 4. Useful Japanese Phrases for Your Visit
+## 6. If the Glasses Don't Feel Right
 
-While many stores in international hubs have bilingual staff, visiting a neighborhood branch might require a little Japanese. Keep these phrases handy on your phone to ensure a smooth transaction:
+Go back within six months and bring the glasses and the warranty card or email. Both chains replace lenses free of charge up to two times if the strength doesn't suit you. If you ordered with a doctor's prescription, you need a new prescription to change the strength.
 
-*   **"Shiryoku kensa wo shitai desu."**
-    (視力検査をしたいです。)
-    *I would like to get an eye exam.*
-*   **"Kono megane to onaji do-su de tsukutte kudasai."**
-    (この眼鏡と同じ度数で作ってください。)
-    *Please make these with the same prescription as my current glasses.*
-*   **"Are ga miemasen."**
-    (あれが見えません。)
-    *I cannot see that one (during the eye exam).*
-*   **"Yurete miemasu."**
-    (揺れて見えます。)
-    *It feels distorted/wobbly (when walking with trial lenses).*
-*   **"PC renzu ni shitai desu."**
-    (PCレンズにしたいです。)
-    *I want to upgrade to blue light blocking lenses.*
-*   **"Kyo, motte kaeremasu ka?"**
-    (今日、持って帰れますか？)
-    *Can I take them home today?*
+The warranty doesn't cover loss or damage you caused yourself. At JINS, frames bought on sale or at an outlet aren't covered either.
 
 ---
 
-## Conclusion: Quick, Affordable, and Painless
+## Common Questions
 
-Buying glasses in Japan doesn't have to be an intimidating experience. JINS and Zoff have streamlined the entire process, making it accessible even to those with limited Japanese language skills. 
+### Is Zoff a good brand?
+Zoff is a large Japanese chain with a one-year frame warranty and a six-month lens strength warranty. Its included lens is a basic 1.55 type, so compare the total price if you want thinner lenses.
 
-For students on a budget:
-*   Choose **JINS** if you have a very strong prescription and need ultra-thin lenses without extra fees, or if you prefer a sleek, minimalist frame design.
-*   Choose **Zoff** if you want trendy, collaborative frame designs, or if you want to get blue light blocking lenses at no additional cost with a mild prescription.
+### Can I get glasses the same day?
+Often, if your prescription is in stock. Special lenses and strong prescriptions can take one to two weeks at both chains.
 
-With their fast turnaround times, pocket-friendly prices, and excellent customer service, getting a pair of glasses at JINS or Zoff might just end up being one of your most seamless shopping experiences during your study abroad journey in Japan!
+### Can I order online?
+Yes, if you know your prescription. If you don't, both chains offer a lens exchange ticket, so you can buy the frame online and have the lenses fitted at a store.
+
+---
+
+## Sources
+
+- [JINS: Prices and lens options](https://www.jins.com/jp/guide/product/kakaku.html), [warranty](https://www.jins.com/jp/guide/product/warranty.html) and [pickup](https://www.jins.com/jp/guide/store/handover.html) (Japanese)
+- [Zoff: Lens guide](https://www.zoff.co.jp/shop/help/lensguide.aspx), [blue light lenses](https://www.zoff.co.jp/shop/contents/zoffpc.aspx), [pickup times](https://www.zoff.co.jp/shop/help/qa_shop_02.aspx) and [warranty](https://www.zoff.com/warranty/) (Japanese)
+- [OWNDAYS: Services](https://www.owndays.com/jp/en/services) (English)

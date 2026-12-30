@@ -15,133 +15,121 @@
 }
 ---
 
-**Still paying full fare to class?** Japan's student teiki discount can meaningfully cut your daily commute cost — but only if your enrollment certificate, route, and IC card are set up correctly. Here's exactly what qualifies, what to bring to the ticket window, and how to load the discount onto your Suica or Pasmo before the term rush hits.
+**Quick answer:** Yes, international students can buy the same discounted student commuter pass (*tsugaku teiki*, 通学定期券) as Japanese students, but only if the railway has designated your school and your specific course. You need a commuting certificate from your school, and the pass covers only the route between the station nearest your home and the station nearest your school.
 
-International students studying in Japan can use the same student commuter pass (teiki) system as Japanese students, whether it's loaded onto a Suica or Pasmo IC card. To qualify for the discounted student teiki, you'll typically need a certificate of enrollment from your school and a valid commuting route between your home and school.
-
-If you're wondering how much a commuter pass costs, the exact fare depends on your specific route and distance, so it's best to confirm the price directly at your local station's ticket window (窓口) or through the Suica/Pasmo app before you apply.
-
-**Quick answer:** yes — Suica and Pasmo both support a discounted *Tsugaku-teiki* fare for verified students, and setting one up correctly can meaningfully lower your daily commute cost. Below, we walk through how the Student Commuter Pass works, who qualifies, and how to get yours before your next semester of tuition-and-transit bills arrives.
-
-# Master the Rails: The Ultimate Guide to Student Commuter Passes in Japan
-
-Welcome to Japan! As an international student, you are about to embark on one of the most exciting chapters of your life. Between attending lectures, exploring cultural landmarks, and hanging out with new friends, you will quickly realize that Japan’s public transit network is the beating heart of your daily routine. It is incredibly clean, legendary for its punctuality, and remarkably extensive. 
-
-However, daily train fares can quickly add up and take a heavy toll on your student budget. Fortunately, the Japanese transit system offers an incredibly generous discount program designed specifically for students: the **Student Commuter Pass** (known in Japanese as *Tsugaku-teikiken* or simply *Teiki* / 通学定期券). 
-
-In this comprehensive guide, we will break down everything you need to know about student commuter passes, popular IC cards like Suica and Pasmo, regional variations across major cities, and insider tips to help you maximize your savings.
+This page explains who qualifies, which documents to bring, and how to put the pass on Suica, PASMO or your phone. On Tokyo's Toei Subway, a 10 km student pass costs ¥5,380 a month, about half the price of 20 round trips by IC card (¥10,880). For more prices and whether a pass is worth it for your timetable, see our [student teikiken price guide](/guide/train-pass).
 
 ---
 
-## 1. Demystifying IC Cards and the Student Commuter Pass
+## 1. Who Can Buy a Student Commuter Pass?
 
-Before diving into the purchase process, it is essential to understand the difference between a standard prepaid IC card and a Student Commuter Pass. 
+A student visa or a student ID card alone is not enough. JR East sells student passes only to students of [designated schools](https://www.jreast.co.jp/railway/gakko_gakusei/).
 
-### What is an IC Card?
-An IC card is a rechargeable, contactless smart card used to pay for fares on trains, subways, and buses. The most famous cards are **Suica** and **Pasmo** in the Tokyo metropolitan area, but there are several regional equivalents. You simply tap the card at the ticket gates, and the exact fare is automatically deducted from your balance. You can also use them to buy drinks at vending machines, pay at convenience stores, and even purchase meals at select restaurants.
+| Your situation | Can you buy a student pass? |
+| :--- | :--- |
+| Degree student at a Japanese university, junior college or high school | Yes. These schools are covered automatically (correspondence courses need separate designation). |
+| Vocational school (*senmon gakko*) student | Only if JR has designated your course. |
+| Japanese language school student | Only if your school and course are designated. Many students find out at the ticket window, so ask your school first. |
+| Research student (*kenkyusei*) or auditor at a university | No. JR East excludes non-degree students, even at a university. |
 
-### What is a Student Commuter Pass (*Tsugaku-teiki*)?
-A Student Commuter Pass is a special subscription loaded onto your physical IC card or mobile wallet. It allows **unlimited travel** between two specific stations—your home station and your school’s nearest station—for a set period (usually 1 month, 3 months, or 6 months). 
+Designation is made **course by course**, not for the whole school. Two students at the same vocational school can get different answers.
 
-The best part? Because it is subsidized for students, the discount rate is massive, often ranging between **50% and 80% off** the cost of regular daily commutes. 
+**What to ask your school office:** "Tsūgaku teiki wa kaemasu ka?" (通学定期は買えますか？, "Can I buy a student commuter pass?") If the answer is no, you can still buy a regular commuter pass (*tsukin teiki*, 通勤定期券). It has no student requirement but costs more.
 
-To help you visualize how the commuter pass integrates with your IC card, here is a breakdown of their primary differences:
+---
 
-| Feature | Standard IC Card (Prepaid) | Student Commuter Pass (*Tsugaku-teiki*) |
+## 2. What the Pass Covers
+
+A commuter pass gives you unlimited rides between two stations for 1, 3 or 6 months.
+
+- **The route is fixed.** It must run between the station nearest your home and the station nearest your school. You can't extend it to reach a part-time job, a club or a shopping area.
+- **Stations in between are included.** You can get off at any station on the route printed on your pass at no extra cost.
+- **Riding past the route costs extra.** The fare for the extra section comes out of your IC card balance.
+- **Balance and pass are separate.** The same card can still pay for other trains, buses and shops from its charged balance.
+
+---
+
+## 3. Documents You Need
+
+| Item | Where you get it | Notes |
 | :--- | :--- | :--- |
-| **Pricing Model** | Pay-as-you-go (per trip) | Fixed upfront cost for unlimited rides on a specific route |
-| **Discount Rate** | None (standard adult fare) | 50% to 80% off the standard fare |
-| **Validity** | Permanent as long as there is balance | 1, 3, or 6 months |
-| **Permitted Route** | Anywhere in the network | Restricted to the designated home-to-school route |
-| **Additional Uses** | Vending machines, convenience stores | Vending machines, convenience stores (using cash balance) |
+| **Commuting certificate** (*tsugaku shomeisho*, 通学証明書) | Your school office | It must show your home address, your route and your expected graduation date. On the Tokyo subways it is valid for one month from the date of issue. |
+| **Or a student ID that doubles as the certificate** | Your school | Some schools print the route and graduation date on the ID or on a sticker on the back. An ordinary student ID without them isn't accepted for a first purchase. |
+| **Application form** | The station, or online | You fill in your name, route and start date. |
+| **IC card** | Suica at JR East, PASMO at subways and private railways | Toei Subway can't load its student pass onto a Suica. |
+
+Two common problems:
+
+1. **Digital student IDs don't count.** JR East doesn't accept app-based IDs as proof. If your school uses one, ask for a paper certificate, and carry the proof whenever you use the pass.
+2. **Your address is out of date.** The home station has to match your current address. If you have just moved, update your [address at the ward office](/guide/ward-office) and at your school first.
 
 ---
 
-## 2. How to Apply: A Step-by-Step Guide for International Students
+## 4. How to Buy It, Step by Step
 
-Getting your hands on a student commuter pass requires a bit of paperwork. Japanese transit authorities are strict about eligibility to prevent abuse of these steep discounts. You cannot buy a student pass for just any route; it must be the most direct, logical route between your registered home address and your school.
+You can buy a new pass from **14 days before** the day you want to start using it.
 
-### Step 1: Confirm Your Eligibility
-To qualify for a *Tsugaku-teiki*, you must be enrolled in an officially recognized Japanese educational institution (such as a university, junior college, vocational school, or designated Japanese language school). 
+### At a JR East station
 
-### Step 2: Gather Your Documents
-Before heading to the station, collect the following items from your school’s administrative office:
+1. Bring your certificate and the application form to a *Midori no Madoguchi* ticket office or a reserved-seat ticket machine. At a machine, station staff check your documents.
+2. Staff register how long you will be enrolled, based on your graduation date.
+3. Pay, and the pass is loaded onto your Suica.
 
-1. **Student ID Card (*Gakuseisho* / 学生証):** Your ID must have your current residential address printed or written on it.
-2. **Student Commuter Certificate (*Tsugaku Shomeisho* / 通学証明書):** This is a formal document issued by your school verifying your designated commute route. At many universities, this is printed as a sticker on the back of your student ID card.
-3. **Your Current IC Card:** If you already have a physical Suica, Pasmo, or regional IC card, bring it. The station staff will print the commuter pass details directly onto your existing card.
+### On your phone with Mobile Suica
 
-### Step 3: Purchase the Pass
-You can purchase your pass at a staffed ticket office (such as JR’s *Midori-no-Madoguchi* / みどりの窓口) or at pink/blue multi-function ticket machines at the station. For your very first purchase, **it is highly recommended to go to a staffed ticket window**, as station staff will need to verify your physical documents.
+1. Join Mobile Suica and enter your route in the app.
+2. Upload photos of your certificate. If you use a combined student ID, photograph both sides.
+3. Wait for approval. JR East aims to answer the same day for requests made by 5 p.m. (by noon in April), and otherwise by the next day.
+4. Buy the pass in the app with a credit card or a teppay balance.
 
-| Required Item / Action | Where to Obtain / Complete | Notes |
+Mobile Suica generally handles only routes that include a JR East section. The full steps are on JR East's [Mobile Suica student pass page](https://www.jreast.co.jp/mobilesuica/use/commute/student/flow.html).
+
+### On the Tokyo subways
+
+- **Tokyo Metro:** buy your first student pass at a commuter pass office (*teikiken uriba*). The pink ticket machines sell only renewals.
+- **Toei Subway:** reserve online with the TOEI Smart commuter pass service and collect it at a station machine, or go to a pass office.
+
+### Renewing
+You normally show your certificate only once. If your graduation date was registered when you first bought the pass, you can renew at a machine or in the app until you graduate. You need a new certificate if your home, campus or route changes.
+
+---
+
+## 5. Outside Tokyo
+
+The idea is the same across Japan, but each company decides which schools qualify and what paperwork it accepts.
+
+| Area | Common IC cards | Who to ask |
 | :--- | :--- | :--- |
-| **Commuter Certificate** | Your school's student affairs office | Ensure your home address is updated and matches your resident card. |
-| **Application Form** | Station ticket office or ticket machine | Available in English at major stations. |
-| **Payment Method** | Cash or credit card | While credit cards are widely accepted, carry cash just in case. |
-| **First-Time Purchase** | Staffed station office | Staff will verify your student credentials and set up the card. |
-| **Subsequent Renewals** | Multi-function ticket machine | Quick and easy; no need to show documents unless your ID expires. |
+| Tokyo, Yokohama | Suica, PASMO | JR East, Tokyo Metro, Toei, private railways |
+| Osaka, Kyoto, Kobe | ICOCA, PiTaPa | JR West, Osaka Metro, Hankyu, Hanshin, Keihan |
+| Nagoya | manaca, TOICA | Nagoya Subway, Meitetsu, JR Central |
+| Fukuoka | SUGOCA, nimoca, Hayakaken | JR Kyushu, Nishitetsu, Fukuoka City Subway |
+
+If your commute uses two companies, ask for a **connected pass** (*renraku teiki*, 連絡定期券) that puts both sections on one card.
 
 ---
 
-## 3. Navigating Major Japanese Cities: Regional Variations
+## Common Questions
 
-Japan's public transit system is highly regionalized. Depending on where your university is located, the cards you use and the local networks will vary. Let’s look at the major student hubs across the country.
+### Can language school students get the student discount?
+Some can. It depends on whether the railway has designated your school and course, so check with your school office before you budget for it.
 
-### Greater Tokyo Area (Kanto)
-Tokyo is dominated by **JR East**, **Tokyo Metro**, **Toei Subway**, and various private railways (Keio, Odakyu, Tokyu, etc.). 
-* **Primary Cards:** Suica (issued by JR East) and Pasmo (issued by non-JR operators). 
-* **System Integration:** If your commute involves transitioning from a JR line to a Tokyo Metro line, you can combine both lines onto a single commuter pass. 
+### Can I use the pass on weekends and holidays?
+Yes. It is valid every day until it expires, on the route shown.
 
-### Osaka, Kyoto, and Kobe (Kansai)
-The Kansai region boasts an extensive network of JR West lines, city subways, and major private lines like Hankyu, Hanshin, and Keihan.
-* **Primary Cards:** ICOCA (issued by JR West) and PiTaPa (a unique post-pay card, though ICOCA is much more common for international students).
-* **System Integration:** Like Tokyo, you can buy joint passes that cover your entire journey across different railway operators.
+### What happens if I leave school early?
+The student pass stops being valid even if the period hasn't ended. Take it to the ticket office and ask about a refund.
 
-### Nagoya (Chubu)
-Nagoya’s transit system centers around the Nagoya Municipal Subway and the private Meitetsu and Kintetsu lines.
-* **Primary Card:** Manaca.
-* **System Integration:** Manaca can be loaded with commuter passes for both the subway and Meitetsu lines.
-
-### Fukuoka (Kyushu)
-Fukuoka features a convenient subway system and the Nishitetsu railway line.
-* **Primary Cards:** Hayakaken (Fukuoka City Subway) and Nimoca (Nishitetsu).
-
-Here is a summary of the regional IC cards and their characteristics:
-
-| Region | Major Cities | Primary IC Card | Key Rail Operators |
-| :--- | :--- | :--- | :--- |
-| **Kanto** | Tokyo, Yokohama, Chiba | Suica, Pasmo | JR East, Tokyo Metro, Toei, Odakyu, Keio |
-| **Kansai** | Osaka, Kyoto, Kobe | ICOCA, PiTaPa | JR West, Osaka Metro, Hankyu, Hanshin |
-| **Chubu** | Nagoya | Manaca, TOICA | Nagoya Subway, Meitetsu, JR Central |
-| **Kyushu** | Fukuoka | Hayakaken, Nimoca | Fukuoka Subway, Nishitetsu, JR Kyushu |
+### Can exchange students buy one?
+Ask your university first. Rules for exchange students differ by railway, and students who are not enrolled in a regular course often can't buy one.
 
 ---
 
-## 4. Insider Tips to Maximize Your Commuter Pass Savings
+## Sources
 
-Now that you know how to get your pass, let’s talk about how to make the absolute most of it. Knowing these hidden perks can save you thousands of yen over the course of your studies.
+- [JR East: Student commuter passes](https://www.jreast.co.jp/railway/teiki/school.html) (Japanese)
+- [JR East: Designated schools](https://www.jreast.co.jp/railway/gakko_gakusei/) (Japanese)
+- [Tokyo Metro: Commuter passes](https://www.tokyometro.jp/ticket/types/pass/commuter/index.html) (Japanese)
+- [Toei Subway: Student commuter passes](https://www.kotsu.metro.tokyo.jp/subway/fare/pass/school_seasonal_ticket.html) (Japanese)
 
-### The "Free-Ride" Intermediate Station Perk
-Perhaps the greatest benefit of a commuter pass is that **you can get off at any station along your designated route for free**. 
-* For example, if your pass is for a route from **Shinjuku Station** to **Waseda Station**, and your train passes through **Takadanobaba Station**, you can exit and enter Takadanobaba as many times as you want without paying a single extra yen. 
-* *Pro-Tip:* When choosing your route, if there are two routes of similar price, choose the one that passes through major commercial districts, shopping hubs, or areas where your friends live. 
-
-### Buy a 6-Month Pass for Maximum Discounts
-Commuter passes are typically sold in 1-month, 3-month, and 6-month increments. The longer the duration, the deeper the discount. If you know you will be staying in the same apartment for the entire semester, buying a 6-month pass will save you a significant amount of money compared to renewing it month-by-month.
-
-### Go Mobile for Ultimate Convenience
-Both Apple Pay and Google Pay support mobile versions of Suica and Pasmo. You can register your student commuter pass directly on your smartphone! 
-* To do this, you will first need to submit photos of your student ID and commuter certificate through the official Mobile Suica or Mobile Pasmo app. 
-* Once approved, you can purchase and renew your pass directly on your phone and tap your device at the ticket gates. No more worrying about losing a physical card!
-
-### Registered Cards Can Be Reissued
-If you choose to stick with a physical card, make sure it is a registered card (*My Suica* or registered *Pasmo*) printed with your name. If you lose a registered card, you can visit a station office, pay a small processing fee, and have the card reissued with your commuter pass and remaining cash balance intact. Unregistered cards, on the other hand, cannot be recovered if lost.
-
----
-
-## Conclusion: Your Ticket to Unlimited Adventures
-
-Adjusting to life in Japan can feel overwhelming at first, but mastering the transportation system is a massive step toward feeling like a local. The Student Commuter Pass is not just a tool for getting to class; it is your passport to exploring your new city without worrying about transit costs. 
-
-As soon as you receive your student ID, head over to the nearest station office to get your pass set up. Take advantage of the intermediate stops, consider going mobile for convenience, and enjoy the incredible, seamless ride that is Japan’s rail network. Safe travels, and have an amazing academic journey in Japan!
+Rules checked in December 2026. Confirm the details with your railway before you buy.
