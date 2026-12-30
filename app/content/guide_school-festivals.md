@@ -15,125 +15,121 @@
 }
 ---
 
+**Quick answer:** Yes, visitors can attend many Japanese school festivals. University festivals are usually open to everyone, and most big ones are held in November. High school festivals are mostly between late summer and autumn, and each school sets its own rules: some let anyone in, while others accept only people who registered in advance.
 
-
-
-
-
-
-# 'Bunkasai': A Comprehensive Guide to Japanese School Festivals
-
-For any international student moving to Japan, the academic calendar is filled with unique cultural milestones that go far beyond the classroom. Among these, perhaps the most vibrant, energetic, and culturally significant event is the **Bunkasai** (文化祭), or School Culture Festival. If you have ever watched a high school anime or read a slice-of-life manga, you have undoubtedly seen scenes of students frantically decorating classrooms, rehearsing dance routines, or running a temporary café in their uniforms. 
-
-However, experiencing a Bunkasai in real life is an entirely different matter. It is a sensory explosion of sound, color, and flavor. For international students, these festivals offer a rare "backstage pass" into Japanese society, providing a platform to see how students collaborate, express their creativity, and build a sense of community. Whether you are attending one at your own language school, high school, or visiting a prestigious university, this guide will walk you through everything you need to know about the magic of the Japanese Bunkasai.
+*Bunkasai* (文化祭) means "culture festival". It is the day when students turn classrooms into haunted houses, cafés and theatres, and clubs perform on stage. At universities the same kind of event is often called *gakuensai* (学園祭) or *gakusai* (学祭).
 
 ---
 
-## 1. Understanding the Spirit of Bunkasai
+## 1. When Are School Festivals in Japan?
 
-The term *Bunkasai* literally translates to "Culture Festival." These events are held annually by almost every educational institution in Japan, from elementary schools to the most prestigious universities. While the primary goal is to showcase student achievements and artistic endeavors, the underlying purpose is much deeper. It is about *Seishun* (青春), or the "bloom of youth." 
-
-For students, the weeks leading up to the festival are often more important than the festival itself. This preparation period involves staying late at school, working in teams to build elaborate structures, and solving logistical problems. It teaches cooperation, leadership, and the "Ganbare" (do your best) spirit that is so central to Japanese work culture. 
-
-### High School vs. University Festivals
-While the core concept remains the same, the experience varies significantly depending on the level of the school. 
-
-| Feature | High School Bunkasai | University Bunkasai (Gakusai) |
+| Type of school | Usual season | Can the public enter? |
 | :--- | :--- | :--- |
-| **Atmosphere** | Youthful, innocent, strictly regulated. | Professional, festive, high-energy. |
-| **Accessibility** | Often requires an invitation or ticket. | Open to the general public. |
-| **Food & Drink** | Homemade snacks, no alcohol. | Professional-grade stalls, sometimes alcohol. |
-| **Scale** | Confined to the school building. | Sprawls across the entire campus. |
-| **Focus** | Class-based projects and club displays. | Circle (club) activities and celebrity guests. |
+| **High school** | Late August to November; some schools hold it in spring | Depends on the school. Check for registration, tickets or invitation-only days. |
+| **University** | Mostly late October and November; some in May or June | Usually yes, often free |
+| **Japanese language school or vocational school** | Varies | Ask the school |
 
-High school festivals are intimate and nostalgic. You will see classrooms transformed into elaborate mazes or themed cafes. University festivals, often referred to as *Gakusai* (学祭), are massive events that attract thousands of visitors from the local community and beyond. They often feature professional-grade stage setups, famous musical guests, and even talk shows with Japanese celebrities.
+### Dates of well-known university festivals in 2026
+
+| Festival | 2026 dates | Notes |
+| :--- | :--- | :--- |
+| **Komaba Festival**, University of Tokyo (Komaba) | November 21 to 23 | Free, no reservation, no alcohol on campus |
+| **May Festival (Gogatsusai)**, University of Tokyo (Hongo) | May 16 and 17 | The first day was cancelled for safety reasons, so check the website before you go |
+| **Waseda Festival**, Waseda University | November 7 and 8 | About 200,000 visitors in a usual year |
+| **Mita Festival**, Keio University (Mita) | November 20 to 23 | Open to everyone |
+| **November Festival (NF)**, Kyoto University | November 20 to 23 | You need an "alcohol passport" to drink, and you can't bring your own alcohol |
+
+The 2026 autumn festivals are over. Dates for 2027 come out on each festival's own website, and the season is usually the same: May for the May Festival, and November for the others.
 
 ---
 
-## 2. Typical Activities: What to See and Do
+## 2. Can You Visit a High School Festival?
 
-When you step onto a campus during a Bunkasai, the variety of attractions can be overwhelming. To make the most of your visit, keep an eye out for these classic staples:
+Sometimes. Rules differ even between public high schools in Tokyo. These are real examples from 2026:
 
-### Haunted Houses (Obakeyashiki)
-The "Obakeyashiki" is a Bunkasai legendary tradition. Students go to incredible lengths to transform an ordinary classroom into a terrifying labyrinth. Using cardboard, black plastic sheets, and clever lighting, they create surprisingly scary environments. You will often see a long queue of nervous students and families waiting to be chased by a student dressed as a "Yurei" (ghost) or a zombie. The craftsmanship involved in these temporary structures is a testament to the students' dedication.
+- **Kunitachi High School** accepted only people who applied online in advance. Visits were limited to three hours, and tickets for the popular class plays were drawn by lottery.
+- **Takehaya High School** planned its festival as open with no reservation.
 
-### Food Stalls (Yatai)
-No festival in Japan is complete without food. At a Bunkasai, student "circles" or clubs set up *Yatai* (outdoor stalls) to raise funds for their activities. This is one of the best ways to enjoy classic Japanese festival food at a very low price (usually between 200 and 500 yen per dish). 
+Before you go:
 
-**Must-try Bunkasai snacks include:**
-*   **Yakisoba:** Stir-fried noodles with a savory sauce, often topped with ginger and seaweed.
-*   **Takoyaki:** Octopus-filled dough balls, usually sold in sets of six or eight.
-*   **Frankfurts:** Sausages on a stick, a staple of any outdoor event.
-*   **Choco-Bananas:** Bananas dipped in chocolate and covered in sprinkles.
-*   **Tapioca/Bubble Tea:** A modern favorite that has become a mainstay at university festivals.
+1. Search for the school's name and **文化祭 一般公開** (*bunkasai ippan kōkai*, "festival open to the public").
+2. Look for **事前申込** or **事前予約** (register in advance), **招待制** (invitation only) and **受験生** (for future applicants only).
+3. If the page isn't clear, don't just turn up. Ask the school or go with a student or family member who is invited.
+
+---
+
+## 3. Bunkasai Activities: What to See and Do
+
+### Haunted houses (*obakeyashiki*)
+Students build a maze from cardboard and black sheets and hide inside in costume. Popular ones have long queues, so go early.
+
+### Food stalls
+Expect simple festival food such as *yakisoba* (fried noodles), *takoyaki* (octopus balls), sausages and chocolate bananas. At universities, international student groups sometimes sell food from their own countries.
 
 ### Student Performances and Concerts
-The "Stage" is the heart of the festival. You will find a mix of traditional and modern performances:
-*   **Light Music Clubs (Keiongaku):** Student bands performing covers of popular J-Pop or Rock songs.
-*   **Dance Circles:** High-energy routines ranging from hip-hop to traditional Japanese "Yosakoi" dance.
-*   **Cheerleading & Brass Bands:** Especially popular in high schools, these groups provide a powerful, rhythmic backbone to the event.
-*   **Mr. & Miss Contests:** Many universities hold "beauty" or "personality" contests to crown the most popular students on campus.
+Look for bands, dance, brass bands, theatre and tea ceremony clubs. Universities may also invite comedians or musicians. Those shows can need a separate ticket.
 
-### Academic and Artistic Exhibitions
-For those who prefer a quieter experience, the indoor exhibitions are a goldmine of information. Science clubs might demonstrate cool experiments, calligraphy clubs will display massive ink paintings, and photography circles often host galleries showcasing their best work from the past year.
+### Exhibitions and class projects
+Science demonstrations, calligraphy, photography and research displays are quieter, and students are often happy to explain their work.
 
 ---
 
-## 3. A Guide to Visiting Famous University Festivals
+## 4. High School vs. University Festivals
 
-As an international student, visiting the festivals of Japan’s "Elite" universities is highly recommended. These events are essentially massive, free-entry carnivals that provide a glimpse into the lives of Japan’s future leaders. They are held mostly in late October or November, aligning with the autumn foliage.
-
-| University | Festival Name | Month | Unique Highlight |
-| :--- | :--- | :--- | :--- |
-| **University of Tokyo** | Komaba-sai / May Festival | Nov / May | Intellectual debates and high-tech robot demos. |
-| **Waseda University** | Waseda-sai | November | Incredible energy and legendary cheering squads. |
-| **Keio University** | Mita-sai | November | High-budget stage shows and celebrity appearances. |
-| **Kyoto University** | November Festival (NF) | November | Quirky, eccentric, and politically charged displays. |
-| **Sophia University** | Sophia-sai | November | International food stalls reflecting its diverse student body. |
-
-### Why University Festivals are Great for International Students:
-1.  **Cultural Exchange:** Many universities have "International Student Circles" that host stalls. You might find a booth selling food from your own home country or a space where you can share your culture with Japanese locals.
-2.  **Affordability:** Entry is almost always free. You can spend an entire day being entertained and fed for under 2,000 yen.
-3.  **Networking:** It is a relaxed environment to meet Japanese students. Since everyone is in a festive mood, it is much easier to strike up a conversation than it would be in a library or a formal classroom setting.
-4.  **Campus Tours:** It is the best way to see the facilities of other universities if you are considering transferring or applying for graduate school.
+| | High school | University |
+| :--- | :--- | :--- |
+| **Who runs it** | Classes and school clubs | Student clubs (*circles*) and a festival committee |
+| **Feeling** | Close to what you see in anime: decorated classrooms and class T-shirts | A large outdoor event with stages and many stalls |
+| **Entry** | Often limited | Usually open |
+| **Alcohol** | Not allowed | Depends on the university; often banned or controlled |
+| **Best for** | Seeing everyday school life | Visiting without an invitation, or looking around a campus |
 
 ---
 
-## 4. Etiquette and Tips for a Smooth Experience
+## 5. Tips for Your Visit
 
-While Bunkasai are fun and casual, there are a few cultural nuances you should keep in mind to ensure you have the best time possible.
-
-### What to Wear
-For university festivals, casual everyday clothes are fine. However, since you will likely be walking outside between different buildings and stalls, comfortable shoes are a must. In November, the weather in Japan can be unpredictable—it might be warm under the sun but chilly in the shade, so dressing in layers is wise.
-
-### Handling Cash
-While Japan is slowly becoming more digital, school festivals are still very much a cash-based world. Student stalls rarely accept credit cards or Suica/Pasmo payments. Bring plenty of 100-yen and 500-yen coins, as stalls often run out of change quickly.
-
-### Managing Trash
-Japan is famous for its cleanliness, and school festivals are no exception. Most festivals will have a designated "Eco-Station" where you must sort your trash into categories (plastics, paper, food waste, etc.). Do not simply throw everything into one bin; follow the students' instructions on how to separate your leftovers.
-
-### Alcohol Rules
-At high school festivals, alcohol is strictly forbidden. At university festivals, rules vary. Some allow the sale of beer or "Chu-hi" (canned cocktails) in specific areas, while others (like the University of Tokyo) have recently banned alcohol to maintain a family-friendly atmosphere. Always check the festival’s official website or signage before bringing or consuming alcohol.
-
-### Timing Your Visit
-The best time to visit is usually the middle day of a three-day festival. The first day can sometimes be a bit disorganized as students find their rhythm, and the final day can see many food stalls sell out by early afternoon. Aim to arrive around 10:00 AM or 11:00 AM to beat the biggest crowds.
+- **Bring cash.** The Komaba Festival tells visitors to bring cash because only some stalls take electronic payment. Coins and ¥1,000 notes are easiest.
+- **Go by train.** The Komaba Festival turns away cars, motorcycles and bicycles, and Kyoto University closes its festival area to visitors' cars.
+- **Check the alcohol rules.** Komaba is completely alcohol-free, and Kyoto controls drinking with a passport system.
+- **Sort your rubbish.** Use the festival's waste stations. Students will show you which bin to use.
+- **Ask before taking photos of students.** Say *"Shashin o totte mo ii desu ka?"* (写真を撮ってもいいですか？). Some high schools ban photography.
+- **Wear comfortable shoes and layers.** You will walk a lot, and November evenings are cold.
+- **Arrive in the morning.** Popular food can sell out, and the last day often closes earlier.
 
 ---
 
-## 5. Why You Should Participate (If You Are a Student)
+## 6. Joining as an International Student
 
-If your school or university is hosting a Bunkasai, don't just be a spectator—get involved! Being part of a festival committee or a club stall is one of the fastest ways to improve your Japanese language skills. 
+If your own school has a festival, taking part is a good way to make friends and practise everyday Japanese.
 
-In a classroom, you learn "textbook" Japanese. During Bunkasai preparation, you learn "real-world" Japanese. You will learn how to negotiate, how to give instructions, and how to use casual slang with your peers. More importantly, the shared struggle of building something from scratch creates bonds that often last throughout your entire time in Japan.
+- **Join a club or class project early.** Groups often apply for stalls months before the festival.
+- **Ask the international student office** whether there is a culture booth or food stall you can help with.
+- **Offer something simple:** painting signs, translating a menu, or helping at the reception desk.
+- **Paid work is different.** Helping your club is not a job, but paid event work counts toward your permitted hours. See our [part-time work guide](/guide/parttime-seed).
 
-Many international students find that their best memories of Japan aren't the famous temples or the neon lights of Shinjuku, but the late nights spent in a classroom with Japanese friends, painting a sign for a "Global Café" or practicing a dance routine until everyone's feet hurt.
+If you are thinking of applying to a university, a festival is also a relaxed way to see the campus. Check the [academic calendar guide](/guide/academic-calendar) for how the school year fits together.
 
 ---
 
-## Conclusion: Don't Miss Out!
+## Common Questions
 
-The Japanese Bunkasai is a beautiful reflection of the country's social fabric. It combines the Japanese love for meticulous planning with a rare, unbridled joy and creativity. For an international student, it is a living classroom where you can learn about food, music, social hierarchy, and the sheer power of community.
+### Is it free to enter?
+University festivals are often free. The Komaba Festival, for example, has no entry fee and needs no reservation. Food, some activities and guest concerts cost extra.
 
-As autumn approaches and the posters start appearing on station walls and campus bulletin boards, make sure to mark your calendar. Whether you go for the cheap yakisoba, the terrifying haunted houses, or the chance to meet new friends, a Bunkasai is an experience you will cherish long after you have finished your studies.
+### Are Japanese school festivals like the ones in anime?
+High school festivals come closest, with class cafés, haunted houses and stage shows. How much you see depends on whether the school opens to the public.
 
-So, grab some coins, put on your walking shoes, and go immerse yourself in the vibrant, chaotic, and wonderful world of the Japanese school festival. It is, without a doubt, one of the highlights of student life in the Land of the Rising Sun. **Happy Festival Season!**
+### What is the difference between bunkasai and taiikusai?
+*Bunkasai* is the culture festival. *Taiikusai* (体育祭) is the sports day.
+
+---
+
+## Sources
+
+- [Komaba Festival official website](https://www.komabasai.net/77/faq/) and [May Festival official website](https://gogatsusai.jp/) (Japanese)
+- [Waseda Weekly: Waseda Festival 2026](https://www.waseda.jp/inst/weekly/feature/2026/11/02/148416/) (Japanese)
+- [Keio University: Mita Festival](https://www.keio.ac.jp/ja/events-related-sites/20261120-mitsai68th/) (Japanese)
+- [Kyoto University: November Festival notice](https://www.kyoto-u.ac.jp/ja/news/2026-11-10) (Japanese)
+- Kunitachi and Takehaya high schools: 2026 visitor notices on their official websites (Japanese)
+
+Checked in December 2026.

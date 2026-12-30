@@ -15,140 +15,133 @@
 }
 ---
 
+**Quick answer:** A *senmon gakko* (専門学校) is a Japanese vocational college that teaches skills for a specific job, usually in two years. International students can apply with 12 years of schooling and enough Japanese to follow classes, commonly shown by JLPT N2. To work in Japan afterwards, your job normally has to match what you studied, so choose the major before you choose the school.
 
-
-
-
-
-# Your Ultimate Guide to Senmon Gakko: Practical Careers in Japan
-
-For many international students, the dream of living and working in Japan often starts with a language school. However, once your Japanese language proficiency improves, the next big question arises: *What comes next?* While universities are a popular choice for those seeking a broad academic background, there is another highly effective pathway that leads directly into the Japanese workforce: the **Senmon Gakko** (Vocational College).
-
-In Japan, vocational schools are not just a "backup plan." They are highly respected institutions designed to turn students into specialized professionals in a relatively short amount of time. If you want to dive headfirst into the world of Japanese anime, master the art of Japanese cuisine, or become a tech innovator in Tokyo, a Senmon Gakko might be your best route. 
-
-In this comprehensive guide, we will explore what you can study, how the system works, and why this path is favored by students who prioritize practical skills and employment.
+This page is for people deciding whether a senmon gakko is the right path. For a longer list of subjects, see our [senmon gakko course categories guide](/guide/complete-guide-to-vocational-school-senmon-gakko-course-categories-in).
 
 ---
 
-## 1. Understanding the Senmon Gakko Philosophy: "Learning by Doing"
+## 1. What Is a Senmon Gakko?
 
-The term *Senmon Gakko* (専門学校) literally translates to "specialty school." Unlike universities, which focus heavily on theoretical knowledge, research, and general education, vocational schools are laser-focused on **practical application**. The primary goal of these institutions is to ensure that by the time you graduate, you have the specific technical skills required to start working immediately in your chosen industry.
+The official English name is *professional training college*, or specialized training college with a postsecondary course. It is part of higher education in Japan, but it is not a university, and you don't receive a bachelor's degree.
 
-### The Typical 2-Year Journey
-The vast majority of Senmon Gakko programs last for **two years**. During these two years, the curriculum is intense and specialized. You won't spend much time on "general education" subjects like history or literature unless they directly relate to your trade. Instead, if you are studying automotive engineering, you will be in a workshop from the first week.
+| Title | Study needed | What it lets you do |
+| :--- | :--- | :--- |
+| **Diploma** (*senmonshi*, 専門士) | At least 2 years and 62 credits | Transfer into a university; counts as an academic qualification for some work visas |
+| **Advanced diploma** (*kodo senmonshi*, 高度専門士) | At least 4 years and 124 credits, in an approved course | Apply to graduate school |
 
-Upon successful completion of a 2-year program, international students are awarded the title of **"Specialist" (Senmon-shi)**. This title is recognized by the Japanese Ministry of Education and, crucially, satisfies the academic requirements for a work visa in Japan. There are also 4-year programs that grant an "Advanced Specialist" (Kodo Senmon-shi) title, which is equivalent to a university bachelor’s degree for those wishing to pursue graduate studies later.
-
-### Why Choose This Path?
-*   **High Employment Rates:** Many vocational schools boast employment rates of over 90% for their graduates.
-*   **Industry Connections:** Teachers are often active professionals in their fields, and schools have direct pipelines to major Japanese companies.
-*   **Faster Entry to the Workforce:** You can start your career in just two years, saving time and tuition compared to a four-year university degree.
-*   **Hands-on Facilities:** From professional-grade kitchens to high-end motion capture studios, the facilities are designed to mirror real-world working environments.
+One-year courses and unaccredited schools don't give these titles. Ask the school directly: **"Does this course award the senmonshi title?"** The rules were updated in April 2026, so rely on the school's current information.
 
 ---
 
-## 2. Popular Fields of Study for International Students
+## 2. Popular Senmon Gakko Courses
 
-What exactly can you study? The range of subjects is surprisingly vast. While some students choose traditional crafts, most international students gravitate toward sectors where Japan leads the world.
+Schools are grouped into eight official fields. These are the subjects international students often ask about.
 
-### A. Anime, Manga, and Game Design
-Japan is the global epicenter of "cool culture." Senmon Gakko in Tokyo and Osaka offer world-class training in:
-*   **Digital Illustration:** Learning software like Clip Studio Paint and Photoshop.
-*   **2D/3D Animation:** Mastering movement, storyboarding, and character design.
-*   **Game Development:** Focusing on coding (C++, Unity), level design, and VR/AR technology.
-*   **Voice Acting:** Schools like Yoyogi Animation Academy provide specific training for those hoping to enter the competitive seiyuu industry.
-
-### B. Culinary Arts and Patisserie
-If you dream of opening a sushi restaurant or becoming a master pastry chef, Japan’s culinary schools are legendary. 
-*   **Washoku (Japanese Cuisine):** You learn everything from dashi preparation to the art of kaiseki.
-*   **Baking & Patisserie:** Japanese-style French pastries are famous worldwide for their precision and aesthetics.
-*   **Cafe Management:** These courses cover both coffee brewing techniques and the business side of running a small shop.
-
-### C. IT, AI, and Cyber Security
-With Japan’s push toward "Society 5.0," the demand for IT professionals is at an all-time high. 
-*   **Programming:** Intensive boot camps in Python, Java, and Ruby.
-*   **Cyber Security:** Learning how to protect corporate infrastructure from digital threats.
-*   **AI and Big Data:** Analyzing trends and building machine learning models.
-
-### D. Hospitality and Tourism
-As Japan continues to be a top global travel destination, the need for multilingual staff in the hospitality sector is booming.
-*   **Hotel Management:** Focusing on *Omotenashi* (Japanese hospitality), front desk operations, and event planning.
-*   **Aviation Services:** Training for cabin crew (flight attendants) and ground staff.
-*   **Travel Planning:** Learning how to curate tours and navigate the Japanese travel agency industry.
-
-### E. Translation and Interpretation
-For students who have achieved a high level of Japanese, these courses provide the professional bridge needed to work in business.
-*   **Business Translation:** Translating documents, marketing materials, and legal contracts.
-*   **Interpretation:** Real-time oral translation for business meetings or international conferences.
+- **IT and games**: programming, networks, game development. *Jobs:* programmer, systems engineer, game creator. *Check first:* which programming languages and projects are taught.
+- **Anime, manga and design**: drawing, animation, graphic design. *Jobs:* animator, designer. *Check first:* whether graduates found full-time jobs, not only freelance work.
+- **Hotels and tourism**: hospitality, travel, airport services. *Jobs:* hotel staff, travel company staff. *Check first:* whether the job uses your studies or languages, or is mostly manual work.
+- **Business, translation**: accounting, trade, interpreting. *Jobs:* office staff, interpreter. *Check first:* the level of Japanese needed to graduate.
+- **Cars and engineering**: vehicle repair, electronics, construction. *Jobs:* mechanic, technician. *Check first:* which national exam you can take.
+- **Cooking and pastry**: Japanese or Western cooking, baking. *Jobs:* cook, pastry chef. *Check first:* which residence status past graduates used.
+- **Care, childcare, beauty**: care work, childcare, hairdressing. *Jobs:* care worker, nursery teacher, hairdresser. *Check first:* whether foreign graduates can work in the job, and which licence is needed.
 
 ---
 
-## 3. Comparing Educational Pathways in Japan
-
-Choosing between a university and a Senmon Gakko is a significant decision. To help you visualize the differences, look at the table below:
+## 3. Senmon Gakko vs. University
 
 ### Table 1: Senmon Gakko vs. University
 
-| Feature | Senmon Gakko (Vocational School) | University (Daigaku) |
+| | Senmon gakko | University |
 | :--- | :--- | :--- |
-| **Duration** | 2 Years (Standard) / 4 Years (Advanced) | 4 Years |
-| **Primary Focus** | Technical skills and job readiness | Theory, research, and broad education |
-| **Degree/Title** | Specialist (Senmon-shi) | Bachelor’s Degree (Gakushi) |
-| **Curriculum** | 80-90% Practical / Hands-on | 30-40% Practical (varies by major) |
-| **Career Goal** | Specific trade (e.g., Mechanic, Chef) | Corporate roles, Research, Management |
-| **Tuition (Approx.)** | ¥800,000 - ¥1,500,000 per year | ¥800,000 - ¥1,600,000 per year |
-| **Job Hunting** | Direct industry connections; high placement | General "Shuukatsu" (job hunting) process |
+| **Length** | Usually 2 years; some courses are 1, 3 or 4 years | 4 years |
+| **Focus** | Skills for one type of job | Academic study, with more general subjects |
+| **Qualification** | Diploma or advanced diploma | Bachelor's degree |
+| **Choice of jobs** | Normally must be closely related to your major | Immigration judges the link more flexibly |
+| **Graduate school** | Only with an advanced diploma | Yes |
+| **Good for** | People who already know the job they want | People who want more time or wider choices |
+
+If you may change your mind about your career, or may return home and need a degree, a university can be the safer choice.
+
+---
+
+## 4. Admission Requirements for International Students
 
 ### Table 2: Admission Requirements for International Students
 
-| Requirement | Description |
-| :--- | :--- |
-| **Education** | Completion of 12 years of formal schooling in your home country. |
-| **Japanese Level** | JLPT N2 level is generally required (or 200+ on EJU Japanese). |
-| **Attendance** | If coming from a language school, an attendance rate of >80-90% is mandatory. |
-| **Finances** | Proof of ability to pay tuition and living expenses (Bank statements). |
-| **Interview** | Most schools require a personal interview to assess motivation and language. |
+According to [Study in Japan](https://www.studyinjapan.go.jp/en/planning/learn-about-schools/vocational-schools/), you generally need 12 years of schooling and **one** of these:
+
+- JLPT N1 or N2
+- 200 points or more in Japanese as a Foreign Language on the EJU (reading, listening and listening-reading)
+- 400 points or more on the BJT Business Japanese test
+- more than six months at a designated Japanese language school
+- at least one year at a Japanese elementary, junior high or high school
+
+Each school can ask for more. If you are at a language school now, expect to submit your **attendance record** and grades. Poor attendance can hurt both your application and your visa renewal.
+
+**Usual steps:** visit an open campus, submit documents, take an interview and sometimes a Japanese or practical test. Popular courses can fill before spring, so ask about dates in the summer or autumn before you want to enter.
+
+**Costs:** fees differ widely by school and subject. Ask for the total until graduation, including materials, equipment, school trips and exam fees, not only the first-year tuition.
 
 ---
 
-## 4. The Path to Employment: Career Support and Visas
+## 5. Will You Get a Job in Japan?
 
-The single biggest advantage of a Senmon Gakko is the career support office. These departments are dedicated to one thing: getting you hired. 
+A diploma does not guarantee a job. In the 2024 school year, JASSO followed 24,643 international graduates of senmon gakko whose next step was known:
 
-### Job Hunting (Shuukatsu) Support
-In Japan, the job-hunting process is highly structured. Senmon Gakko staff provide:
-*   **Resume (Rirekisho) Workshops:** Teaching you how to write your experience in the specific Japanese format.
-*   **Interview Practice:** Mock interviews to help you master the polite Japanese (*Keigo*) required in professional settings.
-*   **On-Campus Recruiting:** Companies often visit the school to recruit students directly before they even graduate.
+- **43.5%** started a job in Japan
+- **40.9%** went on to further study in Japan
+- the rest returned home, went elsewhere or had other plans
 
-### The Working Visa (Engineer/Specialist in Humanities/International Services)
-To stay in Japan after graduation, you must convert your Student Visa to a Work Visa. The Japanese Immigration Bureau grants these visas to Senmon Gakko graduates as long as the job they are offered is **directly related** to their field of study. 
+Schools often advertise employment rates above 90%. Those figures may count only students who asked for help finding a job. Ask the school:
 
-*   *Example:* If you study Graphic Design, you can get a visa to work as a designer. You generally *cannot* get a visa to work as a translator if your degree is in Automotive Engineering. This is why choosing the right major is vital from the start.
+1. How many **international** students graduated last year, and how many got jobs in Japan?
+2. Which companies hired them, and for what work?
+3. What residence status did they receive?
 
----
+### Your major and your work visa
 
-## 5. Is a Senmon Gakko Right for You?
+Most office, IT and design jobs use the *Engineer/Specialist in Humanities/International Services* status. For senmon gakko graduates, the Immigration Services Agency looks for a **substantial link** between your major and the job. University graduates are treated more flexibly.
 
-While the benefits are numerous, it’s important to reflect on your personal goals. 
+There is an exception. Graduates of courses certified by the education ministry under the **Career Development Promotion Program for International Students** (外国人留学生キャリア形成促進プログラム) are also judged more flexibly. Ask whether your course is certified.
 
-### You should choose a Senmon Gakko if:
-1.  **You have a clear career goal.** You know exactly what you want to do (e.g., "I want to be a watchmaker" or "I want to be a web developer").
-2.  **You prefer hands-on learning.** You find sitting in a lecture hall for four years unappealing and would rather be creating things.
-3.  **You want to work in Japan quickly.** You are looking for the most efficient path to a Japanese paycheck.
-4.  **You value a tight-knit community.** Senmon Gakko classes are often small, meaning you will build very close relationships with your teachers and classmates.
-
-### You might prefer a University if:
-1.  **You want a broad academic experience.** You want to study different subjects before specializing.
-2.  **You are interested in research.** You want to pursue a Master’s or PhD later.
-3.  **Your career goal requires a Bachelor's degree.** Some high-level management tracks or international corporations specifically look for the "Bachelor" title.
+Cooking, beauty, childcare and care work often need a different status or a national licence. Confirm this before you pay any fees. Our guide to [changing your visa after graduation](/guide/visa-change-after-grad) covers the next steps.
 
 ---
 
-## Conclusion
+## 6. How to Choose a School
 
-A Senmon Gakko is more than just a school; it is a gateway to a professional life in one of the world's most unique economies. By focusing on 2 years of intense, practical training, you gain the "ready-to-work" status that Japanese employers highly value. Whether you are passionate about the technical precision of Japanese car engines or the creative storytelling of manga, there is a vocational school designed to turn that passion into a career.
+There is no official ranking of the best senmon gakko. Use this checklist instead:
 
-As you prepare for your journey, focus on your Japanese language skills first. Achieving that JLPT N2 level is the key that unlocks the door to these institutions. Once you're inside, you’ll find that the world of Japanese craftsmanship and technology is ready to welcome you.
+- **Is it authorised by the prefecture?** Unaccredited schools can't award the diploma.
+- **Does the course award *senmonshi*?**
+- **Is the course certified for the career program above?**
+- **What jobs did international graduates get last year?**
+- **What is the total cost until graduation?**
+- **Can you sit in on a class?** An open campus shows you the equipment and how fast teachers speak.
 
-**Good luck with your studies, and we look forward to seeing you professionalizing your skills in Japan!**
+To find senmon gakko in Tokyo and elsewhere, start from the school search links on the [Study in Japan page](https://www.studyinjapan.go.jp/en/planning/learn-about-schools/vocational-schools/). They include a Tokyo search and a list of colleges that accept international students.
+
+---
+
+## Common Questions
+
+### Can I study in English?
+Classes are taught in Japanese, according to Study in Japan. Plan on reaching about N2 before you start.
+
+### Can I transfer to a university later?
+Yes, if your course awards the diploma. Each university decides which year you enter and which credits it accepts.
+
+### Can I work part-time while studying?
+Yes, with permission from immigration. The usual limit is 28 hours a week. See our [part-time work guide](/guide/parttime-seed).
+
+---
+
+## Sources
+
+- [Study in Japan: Specialized Training Colleges](https://www.studyinjapan.go.jp/en/planning/learn-about-schools/vocational-schools/)
+- [JASSO: Career survey of international graduates, 2024 school year](https://www.studyinjapan.go.jp/ja/_mt/2026/05/data2024s.pdf) (Japanese, PDF)
+- [Immigration Services Agency: Guidelines for the Engineer/Specialist status](https://www.moj.go.jp/isa/content/001413639.pdf) (Japanese, PDF)
+- [MEXT: Changes to specialized training colleges](https://www.mext.go.jp/content/20251006-mxt_syougai01-000044501_010.pdf) (Japanese, PDF)
+
+Checked in December 2026.
