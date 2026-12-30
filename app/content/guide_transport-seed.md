@@ -2,7 +2,7 @@
 {
   "layout": "guide",
   "id": "transport-seed",
-  "title": "Save Up to 50% on Japan Train Fares: Student Commuter Pass Setup Guide 2026",
+  "title": "Student Commuter Pass in Japan: Who Qualifies and How to Buy",
   "category": "Life",
   "tags": [
     "Life"
@@ -10,7 +10,7 @@
   "description": "Setup student teiki passes on Suica/Pasmo to cut daily commute costs 30–50%. Everything you need before term starts.",
   "thumbnail": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=500",
   "date": "2026-07-20",
-  "seo_title": "Save Up to 50% on Japan Train Fares: Student Commuter Pass Setup Guide 2026",
+  "seo_title": "Student Commuter Pass in Japan: Who Qualifies and How to Buy",
   "seo_description": "Setup student teiki passes on Suica/Pasmo to cut daily commute costs 30–50%. Everything you need before term starts."
 }
 ---

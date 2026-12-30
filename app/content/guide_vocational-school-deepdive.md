@@ -2,7 +2,7 @@
 {
   "layout": "guide",
   "id": "vocational-school-deepdive",
-  "title": "Senmon Gakko 2026: Top Vocational Majors in Japan (Anime, IT, Hospitality)",
+  "title": "Senmon Gakko for International Students: Courses, Entry and Jobs",
   "category": "Career",
   "tags": [
     "Career"
@@ -10,7 +10,7 @@
   "description": "Japan's vocational schools: anime, IT, hospitality & culinary. 2-year programs, job placement rates, careers, and enrollment requirements.",
   "thumbnail": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=500",
   "date": "2026-07-20",
-  "seo_title": "Senmon Gakko 2026: Top Vocational Majors in Japan (Anime, IT, Hospitality)",
+  "seo_title": "Senmon Gakko for International Students: Courses, Entry and Jobs",
   "seo_description": "Japan's vocational schools: anime, IT, hospitality & culinary. 2-year programs, job placement rates, careers, and enrollment requirements."
 }
 ---

@@ -2,7 +2,7 @@
 {
   "layout": "guide",
   "id": "train-pass",
-  "title": "Japan Teikiken Student Pass 2026: Save on Commute + Apply In Weeks",
+  "title": "Teikiken Student Pass: Prices, Savings and Refunds (2026)",
   "category": "Budget",
   "tags": [
     "Budget"
@@ -10,7 +10,7 @@
   "description": "Get Japan's Teikiken student pass: eligibility, application steps, documents needed, and monthly savings breakdown for international students.",
   "thumbnail": "https://images.unsplash.com/photo-1561414927-6d86591d0c4f?w=500",
   "date": "2026-07-20",
-  "seo_title": "Japan Teikiken Student Pass 2026: Save on Commute + Apply In Weeks",
+  "seo_title": "Teikiken Student Pass: Prices, Savings and Refunds (2026)",
   "seo_description": "Get Japan's Teikiken student pass: eligibility, application steps, documents needed, and monthly savings breakdown for international students."
 }
 ---
