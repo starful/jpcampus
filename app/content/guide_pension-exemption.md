@@ -18,7 +18,7 @@
 
 Congratulations on beginning your journey as an international student in Japan! Moving to a new country is an exhilarating experience, filled with new tastes, sights, and academic challenges. However, alongside the excitement of exploring Tokyo’s neon streets or Kyoto’s serene temples, there is the inevitable reality of Japanese bureaucracy.
 
-One of the most common surprises for students arriving in Japan—especially those aged 20 or older—is a thick envelope from the Japan Pension Service. Inside, you will find payment slips for the National Pension System (*Kokumin Nenkin*). For many students living on a tight budget, the monthly premium (roughly 16,500 to 17,000 JPY) can feel like a massive financial burden. 
+One of the most common surprises for students arriving in Japan—especially those aged 20 or older—is a thick envelope from the Japan Pension Service. Inside, you will find payment slips for the National Pension System (*Kokumin Nenkin*). For many students living on a tight budget, the monthly premium (17,920 JPY) can feel like a massive financial burden. 
 
 The good news? The Japanese government provides a legal way for students to postpone these payments through the **Special Payment System for Students (Gakusei Noufu Tokurei)**. In this comprehensive guide, we will walk you through everything you need to know about the pension system and, more importantly, how to apply for an exemption so you can focus your funds on your studies and life in Japan.
 
@@ -32,11 +32,11 @@ In Japan, the National Pension System is a public social security net designed t
 As soon as you register your address at your local municipal office (City Hall or Ward Office) and are at least 20 years old, you are entered into the system. The Japanese government views social security as a collective responsibility. Even if you do not plan to stay in Japan until retirement, you are required to be part of the system while you reside here.
 
 ### The Cost of Being a Regular Contributor
-The monthly premium is adjusted slightly every fiscal year. As of 2024, the premium is approximately **16,980 JPY per month**. For a student, this amounts to over 200,000 JPY a year—a sum that could easily cover several months of rent or a year's worth of groceries.
+The monthly premium is adjusted slightly every fiscal year. For April 2026 to March 2027, the premium is **17,920 JPY per month**. For a student, this amounts to over 200,000 JPY a year—a sum that could easily cover several months of rent or a year's worth of groceries.
 
 | Feature | Regular National Pension | Student Special Payment System |
 | :--- | :--- | :--- |
-| **Monthly Cost** | Approx. 16,980 JPY | 0 JPY (Postponed) |
+| **Monthly Cost** | 17,920 JPY | 0 JPY (Postponed) |
 | **Requirement** | Resident of Japan (Ages 20-59) | Student with income below a certain limit |
 | **Benefit Accumulation** | Full contribution towards future pension | Time counts toward eligibility, but amount is lower |
 | **Risk Protection** | Disability and survivor benefits included | Disability and survivor benefits included |
@@ -51,11 +51,11 @@ Known in Japanese as *Gakusei Noufu Tokurei* (学生納付特例), this system a
 
 ### Eligibility Criteria
 To qualify for this system, you must meet the following three conditions:
-1.  **Student Status:** You must be enrolled in an approved educational institution in Japan. This includes universities, junior colleges, graduate schools, vocational schools (*Sensen Gakko*), and most recognized Japanese language schools.
+1.  **Student Status:** You must be enrolled in an approved educational institution in Japan. This includes universities, junior colleges, graduate schools, vocational schools (*Sensen Gakko*), and some other schools, including Japanese language schools that meet the conditions. Ask your school or city hall whether yours is covered.
 2.  **Age:** You must be 20 years old or older.
 3.  **Income Limit:** Your income for the previous year must be below a certain level. For a single student, the formula is generally:
-    *   *1,280,000 JPY + (Number of dependents × 380,000 JPY)*
-    *   Since most international students work part-time (*Arubaito*) and are restricted to 28 hours per week, their annual income usually falls well below this 1.28 million JPY threshold.
+    *   *1,280,000 JPY + (Number of dependents × 380,000 JPY) + social insurance deductions*
+    *   Since most international students work part-time (*Arubaito*) and are restricted to 28 hours per week, their income usually falls below this limit. The limit applies to income after the employment income deduction, not to your total pay. See the [Japan Pension Service page](https://www.nenkin.go.jp/service/kokunen/menjo/20150514.html) (Japanese), checked on December 30, 2026.
 
 ### The Benefits of Applying
 You might wonder, "If I'm not going to get the money back, why should I bother applying?"
