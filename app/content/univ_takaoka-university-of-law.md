@@ -1,6 +1,6 @@
 ---
 basic_info:
-  address: 4-1 Toide-Machi, Takaoka-shi, Toyama 939-1193, Japan
+  address: 307-3 Toidekokudai, Takaoka, Toyama 939-1193, Japan
   capacity: No new students
   name_en: Takaoka University of Law
   name_ja: 高岡法科大学
@@ -14,8 +14,8 @@ features:
 id: univ_takaoka-university-of-law
 layout: school
 location:
-  lat: 35.635028
-  lng: 139.735413
+  lat: 36.66967
+  lng: 137.001297
 stats:
   international_students: 15
 tags:
