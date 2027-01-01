@@ -59,11 +59,11 @@ Once your residency is registered, you will be directed (often within the same b
 In Japan, everyone must be covered by health insurance. For students, the National Health Insurance (NHI) is a lifesaver. Once enrolled, you only pay **30% of your medical costs**, while the government covers the remaining 70%.
 
 *   **Enrolling:** After finishing your resident registration, visit the NHI counter (*Hoken-ka*).
-*   **The Card:** You will receive a small, colored insurance card (often mailed to you a few days later). You must carry this card at all times and present it at clinics or hospitals.
+*   **The Card:** Japan stopped issuing new health insurance cards in December 2024. If you have a My Number Card, you can register it as your insurance card. If not, your city sends you an **eligibility certificate** (*Shikaku Kakuninsho*, 資格確認書) free of charge. Show one of them at clinics and hospitals.
 *   **Premiums:** Monthly premiums are based on your previous year's income in Japan. Since most new students have zero income in Japan for the first year, you are eligible for a significant discount. Be sure to inform the clerk that you are a student with no income to ensure you receive the lowest possible rate.
 
 ### The National Pension System (Kokumin Nenkin)
-By law, all residents of Japan aged 20 to 59—including international students—must join the National Pension system. However, the monthly premium (approx. 16,500 yen) can be a heavy burden for students.
+By law, all residents of Japan aged 20 to 59—including international students—must join the National Pension system. However, the monthly premium (17,920 yen for April 2026 to March 2027) can be a heavy burden for students.
 
 Fortunately, Japan offers the **Special Provision for Students (Gakusei Nokyu Tokurei)**. This system allows you to postpone your pension payments while you are a student.
 
@@ -79,7 +79,7 @@ Fortunately, Japan offers the **Special Provision for Students (Gakusei Nokyu To
 | :--- | :--- | :--- |
 | **Mandatory?** | Yes, for all residents. | Yes, if you are aged 20-59. |
 | **Benefit** | 70% coverage of medical bills. | Future retirement/disability support. |
-| **Monthly Cost** | Low (with student discount). | High (approx. 16,500 yen). |
+| **Monthly Cost** | Low (with student discount). | 17,920 yen (fiscal 2026). |
 | **Exemption Available?** | Yes (Reduction based on income). | Yes (Full postponement for students). |
 | **Renewal** | Automatic (usually). | **Annual Application Required.** |
 
@@ -121,7 +121,7 @@ If your Japanese is still in the "beginner" phase, don't panic.
 *   **Point-and-Speak:** Most offices have pamphlets with English translations. You can point to what you need.
 
 ### 3. Bring a Folder
-You will receive a mountain of paperwork: your insurance card, pension information, trash disposal guides, and city maps. Bring a clear plastic folder to keep everything organized. Losing your NHI card or your Pension Handbook is a headache you want to avoid!
+You will receive a mountain of paperwork: your health insurance papers, pension information, trash disposal guides, and city maps. Bring a clear plastic folder to keep everything organized. Losing your eligibility certificate or your Pension Handbook is a headache you want to avoid!
 
 ### 4. The "Moving Out" Process (Tenshutsu)
 Remember that the Ward Office is a two-way street. If you move to a different city or leave Japan after your studies, you **must** return to the office to file a "Moving-out Notification" (*Tenshutsu-todoke*). Failing to do this can lead to being billed for insurance and taxes even after you have left the country!
