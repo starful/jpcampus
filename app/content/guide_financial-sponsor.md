@@ -110,7 +110,7 @@ Every document that is not in English or Japanese **must be translated**. Most s
 Ensure that the name of the sponsor is spelled exactly the same way across all documents (Passport, Bank Certificate, Employment Letter). Even a minor typo in a middle name can cause delays or requests for clarification.
 
 ### The "Letter of Paying Expenses"
-In addition to the financial documents, the sponsor must sign a **Written Pledge for Support (Shinseisho)**. This is a formal promise to the Japanese government that they will cover your costs. In this letter, the sponsor should briefly explain why they are supporting you (e.g., "I want to support my daughter's dream of becoming an engineer in Japan").
+In addition to the financial documents, the sponsor must sign a **Statement of Financial Support (Keihi Shibensho, 経費支弁書)**. This is a formal promise to the Japanese government that they will cover your costs. In this letter, the sponsor should briefly explain why they are supporting you (e.g., "I want to support my daughter's dream of becoming an engineer in Japan").
 
 ---
 

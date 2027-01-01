@@ -96,12 +96,12 @@ Japanese law is very strict regarding visibility, especially at night.
 
 ### The "Dangerous Driving" Prohibitions (9 Big No-Nos)
 
-The police frequently conduct checkpoints (*torishimari*) specifically targeting the following violations, which are considered highly dangerous and carry stiff penalties:
+The police frequently conduct checkpoints (*torishimari*) specifically targeting the following violations, which are considered highly dangerous and carry stiff penalties. Since April 1, 2026, cyclists aged 16 or over can also get a **blue ticket** (*ao-kippu*), a fixed penalty you pay at a bank or post office:
 
 1.  **Drunk Cycling (飲酒運転 *Inshu Unten*):** Absolutely illegal. Penalty is up to 5 years imprisonment or a ¥1,000,000 fine.
 2.  **Double Riding (二人乗り *Futaninori*):** Riding tandem is only legal if the second rider is an infant or child secured in a designated child seat.
 3.  **Riding Side-by-Side:** Cycling abreast (並進 *Heishin*) is generally illegal unless the road is specifically marked for side-by-side cycling (rare).
-4.  **Holding an Umbrella (傘差し運転 *Kasasashi Unten*):** Cycling with one hand holding an umbrella is illegal as it impairs control. Use a bicycle umbrella holder accessory.
+4.  **Holding an Umbrella (傘差し運転 *Kasasashi Unten*):** Cycling with one hand holding an umbrella is illegal as it impairs control. Wear a raincoat instead.
 5.  **Using a Mobile Phone:** Holding and using a mobile phone while riding is strictly prohibited.
 6.  **Wearing Headphones (While Impairing Hearing):** While the law varies by prefecture, generally, wearing headphones that prevent you from hearing traffic or warnings is illegal. Many prefectures enforce a complete ban.
 7.  **Ignoring Traffic Signals/Signs:** Running red lights is treated as seriously as if you were driving a car.
@@ -110,7 +110,7 @@ The police frequently conduct checkpoints (*torishimari*) specifically targeting
 
 #### The Cycling Safety Course (*Kōtsū Kōshū*):
 
-Repeat offenders (those committing two or more "dangerous acts" within three years) will be mandated by the police to attend a three-hour Cycling Safety Course. Failure to attend this course results in a fine of ¥50,000. For serious offenses, the penalty includes temporary suspension of your right to cycle.
+Repeat offenders (those committing two or more "dangerous acts" within three years) will be mandated by the police to attend a three-hour Cycling Safety Course. Failure to attend this course results in a fine of ¥50,000.
 
 ---
 
@@ -147,13 +147,18 @@ If your bicycle is towed, the process is mandatory and costly.
 
 ### Table 2: Common Bicycle Rule Violations and Potential Penalties
 
-| Violation Category | Specific Act | Legal Classification | Minimum Penalty/Consequence |
+| Violation Category | Specific Act | Legal Classification | Penalty |
 | :--- | :--- | :--- | :--- |
-| **Traffic Law** | Running a red light/Ignoring stop signs | Road Traffic Act Violation | Up to 3 months imprisonment or ¥50,000 fine. |
-| **Safety Equipment** | Cycling without a front light at night | Road Traffic Act Violation | ¥5,000 to ¥20,000 fine (varies by prefecture). |
-| **Safety Operation** | Double riding (adults) / Cycling with umbrella | Road Traffic Act Violation | Fine of up to ¥20,000 (often ¥5,000 spot fine). |
+| **Traffic Law** | Running a red light | Blue ticket | ¥6,000 |
+| **Traffic Law** | Not stopping at a stop sign | Blue ticket | ¥5,000 |
+| **Traffic Law** | Holding a phone to call or look at the screen | Blue ticket | ¥12,000 |
+| **Safety Equipment** | Cycling without a front light at night | Blue ticket | ¥5,000 |
+| **Safety Operation** | Double riding (adults) | Blue ticket | ¥3,000 |
+| **Safety Operation** | Cycling with an umbrella | Blue ticket | ¥5,000 |
 | **Theft Prevention** | No *Bohan Toroku* sticker | Mandatory Registration Law | Police may stop and question you repeatedly; difficulty in proving ownership. |
 | **Parking** | Parking in a prohibited area (Towed) | Municipal Ordinance Violation | Impound fee of ¥2,500 – ¥5,000 plus retrieval hassle. |
+
+Police usually give a warning first, and issue a ticket when the riding is dangerous or you ignore the warning. Pay the penalty within 7 days and the case ends without a criminal procedure. Drunk cycling, causing danger while using a phone, and violations that cause an accident are still handled as criminal cases. See the [National Police Agency's page on the new system](https://www.npa.go.jp/bureau/traffic/bicycle/portal/system.html) (Japanese), checked on December 30, 2026.
 
 ---
 

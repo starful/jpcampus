@@ -2,114 +2,84 @@
 {
   "layout": "guide",
   "id": "first-study-japanese-language-school-guide",
-  "title": "First Study Japanese Language School: Complete Tuition & Course Guide",
+  "title": "First Study Japanese Language School in Osaka: Campuses, Dorms & Admission",
   "category": "Selection",
   "tags": [
     "Selection"
   ],
-  "description": "A complete guide to First Study Japanese Language School covering tuition fees, course tracks, admission steps, and student life for new applicants.",
+  "description": "First Study Japanese Language School in Osaka: campus addresses, intakes, dormitory rent, first costs listed in its brochure, and how to apply.",
   "thumbnail": "https://images.unsplash.com/photo-1528164344705-47542687000d?w=500",
   "date": "2026-11-16"
 }
 ---
 
-## What First Study Japanese Language School Actually Offers
+## First Study at a glance
 
-First Study Japanese Language School is a mid-sized institution built specifically for international students who want a structured, measurable path through Japanese language study — whether that path ends in a Japanese university, a vocational school, or a corporate job in Japan. Unlike schools that offer a single generic curriculum, First Study runs three distinct course tracks (General Japanese, EJU Preparation, and Business Japanese), each with its own pacing, textbooks, and outcome goals. If you're comparing schools right now, the two things you need clarity on before applying are: which track matches your post-graduation goal, and how the tuition is actually billed across terms (not just the headline "per year" number schools advertise). This guide breaks down both, plus the admission paperwork, campus facilities, and what current students say about daily life there.
+First Study Japanese Language School is based in **Osaka**. Its main school is in Chuo Ward near Osaka Castle, and it has other campuses in Izumiotsu, in the south of Osaka Prefecture, and in Toki, Gifu Prefecture. It takes new students in April, July, October and January, and offers dormitories from ¥20,000 a month.
 
-## Course Tracks: Choosing Between General, EJU-Prep, and Business
+The school's website does not show a tuition table, so this guide does not give one. Ask the school for the current fee sheet. Capacity comes from the government list of accredited schools. Everything else below is from the school's website and English brochure, checked on December 30, 2026.
 
-First Study divides students into three tracks starting from the second term, after an initial placement test establishes your baseline level (N5–N1 equivalent).
-
-**General Japanese Track**
-Designed for students who want solid conversational and written fluency without a fixed exam deadline. Classes run four periods a day, five days a week, with rotating focus on grammar, kanji, listening, and speaking. This is the most flexible track and the one most students default into if they haven't yet decided on university vs. employment.
-
-**EJU Preparation Track**
-Built around the Examination for Japanese University Admissions (EJU) schedule, held every June and November. From intermediate level onward, this track adds dedicated blocks for EJU-format Japanese, plus optional subject tutoring in Mathematics, Science, and Japan & the World (the EJU's social studies component). Mock exams are run roughly every six weeks so students can track score trajectory before the real test.
-
-**Business Japanese Track**
-Aimed at students targeting employment at Japanese companies after graduation (the "shushoku katsudo" path). This track layers in keigo (honorific language), business email writing, phone etiquette, and mock interview practice from upper-intermediate level. It's the smallest of the three tracks by enrollment but has the highest reported job-placement satisfaction among students surveyed.
-
-| Track | Best For | Weekly Hours | Key Add-Ons |
+| Campus | Address | Access | Capacity |
 |---|---|---|---|
-| General Japanese | Undecided / conversational goals | 20 hrs | Elective culture workshops |
-| EJU Preparation | University-bound applicants | 22 hrs | Mock EJU exams, subject tutoring |
-| Business Japanese | Job-seekers post-graduation | 20 hrs | Keigo training, interview practice |
+| Osaka main school | Infinite Growth Building, 1-21-8 Tamatsukuri, Chuo-ku, Osaka | 4 minutes on foot from Tamatsukuri Station, 5 minutes from Morinomiya Station | 680 |
+| Izumiotsu | Texpia Osaka 4F, 22-45 Asahi-cho, Izumiotsu, Osaka | 2 minutes on foot from Izumiotsu Station, Nankai Main Line | 160 |
+| Toki | Toki, Gifu | Ask the school | 100 |
 
-Switching tracks mid-year is allowed once per academic year with written request to the academic office, but it's discouraged after the EJU June sitting since it disrupts exam prep continuity.
+The main school can be reached by the JR Osaka Loop Line and Osaka Metro.
 
-## Tuition Breakdown by Term
+## Which courses does First Study offer?
 
-First Study bills in four-term cycles (April, July, October, January starts), and the published "annual tuition" figure can be misleading if you're only enrolling for part of the year. Here's how costs actually break down, in Japanese yen, based on the school's published 2026 fee schedule:
+- **University and junior college course.** This is for people who want to enter a university, junior college or graduate school in Japan. The school helps with applications, including schools that offer scholarships, and says it works with partner schools.
+- **Course for people without a student visa.** This is for people on a working holiday or who already live in Japan.
 
-| Fee Item | 1 Term (3 months) | 2 Terms (6 months) | 4 Terms (12 months) |
-|---|---|---|---|
-| Admission Fee (one-time) | ¥30,000 | ¥30,000 | ¥30,000 |
-| Enrollment/Application Fee | ¥20,000 | ¥20,000 | ¥20,000 |
-| Tuition | ¥180,000 | ¥345,000 | ¥660,000 |
-| Facility Fee | ¥15,000 | ¥28,000 | ¥50,000 |
-| Textbook & Materials | ¥12,000 | ¥20,000 | ¥35,000 |
-| **Estimated Total** | **¥257,000** | **¥443,000** | **¥795,000** |
+The brochure also describes free classes to prepare for university entrance, interview training and help finding a job after the course. Ask what is available at your campus, because help finding a job does not mean a job is promised.
 
-A few notes that matter when budgeting:
+## How much does it cost?
 
-- The admission and application fees are charged **once**, regardless of how many terms you enroll for — they are not per-term.
-- EJU Prep and Business tracks carry a supplementary materials fee of roughly ¥8,000–¥15,000 per term for track-specific workbooks (mock EJU test booklets, business correspondence guides).
-- Tuition does not include the Certificate of Eligibility (COE) application support fee, which First Study charges separately at ¥15,000 for first-time student visa applicants.
-- Students who commit to a full 4-term (1-year) contract upfront receive roughly an 8–10% discount versus paying term-by-term, which is why most long-term students front-load payment if finances allow.
-- Refund policy: withdrawing before the term starts refunds tuition minus a ¥20,000 administrative charge; withdrawing after classes begin forfeits that term's tuition entirely but unused future terms are refundable.
+The brochure gives a range for what you pay at the start. It includes the admission fee, insurance, textbooks, the first few months of tuition and six months of dormitory fees.
 
-## Admission Requirements and Application Timeline
+| Your Japanese at the interview | Initial cost in the brochure |
+|---|---|
+| About N5 | ¥610,000 to ¥670,000 |
+| About N4 or higher | ¥550,000 to ¥610,000 |
 
-First Study accepts new students for the April, July, October, and January intakes, though April and October are the primary intakes with the widest course availability. The application window typically opens 5–6 months before each intake, so for an October 2027 start, you'd want documents submitted by roughly April–May 2027.
+These are **not annual totals**. After the first months you keep paying tuition, and the brochure has no date on these figures. Before you apply, ask for a written breakdown that shows:
 
-Required documents for first-time applicants:
+- tuition for the full year, and for your whole course
+- how many months of tuition the first payment covers
+- monthly payments after that
+- the refund rules if your visa is refused or you leave early
 
-1. Completed application form (provided by the school)
-2. Final academic transcript and graduation certificate (high school minimum; notarized translation if not in English or Japanese)
-3. Certificate of enrollment or graduation from your most recent institution
-4. Passport copy
-5. Financial sponsor documentation — bank balance certificate (typically requiring the equivalent of ¥2,000,000+ on deposit) and sponsor's income/tax statement
-6. Sponsor's relationship proof (family register, birth certificate, or notarized affidavit if sponsor is not a parent)
-7. Study plan essay in Japanese or English explaining your motivation and post-graduation goals
-8. Two passport-style photos
+## Does First Study have dormitories?
 
-Once documents are reviewed and accepted, First Study submits the Certificate of Eligibility (COE) application to the regional Immigration Services Agency on the student's behalf. COE processing generally takes 1–3 months, after which the student applies for the student visa at the nearest Japanese embassy or consulate. Realistically, budget at least 6 months total from first document submission to arrival in Japan — starting late is the single most common reason applicants miss their intended intake.
+Yes. The prices below are from the website.
 
-## Campus Facilities and Daily Environment
-
-First Study's main campus is a mid-rise building with classrooms capped at roughly 15–18 students per class, which keeps the student-to-teacher speaking ratio favorable compared to larger chain schools. Facilities include:
-
-- A self-study lounge with kanji drill terminals and past EJU exam archives, open until 8 PM on weekdays
-- A small library stocked with JLPT and EJU reference materials in multiple languages
-- A student lounge/kitchenette area where students frequently form study groups across nationalities
-- On-site academic counseling office handling track changes, university application letters of recommendation, and visa renewal paperwork
-- A part-time job (baito) support bulletin board, since most student visas cap part-time work at 28 hours/week
-
-The school does not offer dormitories directly but maintains a vetted list of partner share-houses and apartment agencies, with move-in support typically arranged in the two weeks before term start. Rent through partner housing generally runs ¥45,000–¥70,000/month depending on distance from campus and whether it's a shared or private room.
-
-## Student Feedback: What Current and Former Students Say
-
-Feedback compiled from student forums, alumni interviews, and exit surveys tends to cluster around a few consistent themes:
-
-**Strengths most frequently mentioned:**
-- Teachers are responsive to individual pacing issues, especially in EJU-prep where mock test scores are reviewed one-on-one
-- Business track graduates report feeling genuinely prepared for job interviews, specifically citing the keigo and mock interview drills as the most useful part of the curriculum
-- Class sizes feel manageable compared to larger competitor schools with 25+ student classrooms
-
-**Recurring criticisms:**
-- General track students sometimes feel the pacing is too slow if they already have strong self-study habits, since the track isn't built around a fixed exam deadline
-- A few students noted the facility fee and materials fee aren't always clearly itemized upfront in initial marketing materials, leading to minor billing confusion at enrollment
-- Housing support, while available, is described as "assistance" rather than guaranteed placement — students who apply late sometimes scramble for housing in their first few weeks
-
-| Feedback Theme | Frequency | Net Sentiment |
+| Type | Rent per month | Distance from school |
 |---|---|---|
-| Teacher responsiveness | High | Positive |
-| Business track job prep | Moderate | Strongly positive |
-| General track pacing | Moderate | Mixed |
-| Fee transparency at enrollment | Low-Moderate | Negative |
-| Housing placement speed | Low | Mixed |
+| Women's dormitory, single use | ¥40,000 | 5 minutes on foot |
+| Women's dormitory, two people sharing | ¥20,000 per person | 5 minutes on foot |
+| Contract dormitory, shared | ¥20,000 per person | About 10 to 20 minutes by bicycle |
+| Individual apartment | About ¥50,000 to ¥70,000 | Depends on the apartment |
 
-## Making the Right Track and Budget Decision
+Utilities and Wi-Fi are extra: about ¥8,000 a month on average in the dormitories, and about ¥14,000 to ¥16,000 in an individual apartment. Dormitory stays are normally for the first six months, though the brochure says students on a one-year course can stay for the whole period. The school can help you find an apartment afterwards.
 
-If your goal is university admission, the EJU Preparation track's structured mock exams justify its slightly higher weekly hour commitment — don't default to General track just because it's the "safe" option if you already know you're university-bound. If you're aiming for employment, the Business track's keigo and interview training is difficult to replicate through self-study, making it worth the track switch even if you started in General. Budget-wise, commit to the full 4-term contract only if your financial sponsor can comfortably front ¥795,000+ at once; otherwise, the per-term flexibility — despite the smaller discount — protects you against forfeiting a full term's tuition if personal circumstances change. Whichever track you choose, start your document collection at least six months before your target intake, since COE processing delays are the most common reason applicants lose a full term's placement.
+## How do I apply?
+
+1. Tell the school you want to apply.
+2. Have an interview. The school then decides whether you can apply.
+3. Submit the application form and documents.
+4. The school applies to the Osaka immigration office for your Certificate of Eligibility (COE).
+5. Once the COE is granted, pay the school fees.
+6. Receive the COE and admission permit, then apply for a student visa at a Japanese embassy or consulate.
+7. Arrange your dormitory and airport transfer.
+
+The website does not list deadlines for each intake. Schools usually need several months for the COE, so contact them at least six months before you want to start.
+
+## Is First Study right for me?
+
+It may suit you if you want to study in Osaka and start with a low-cost dormitory. Because tuition is not shown online, compare it with other schools only after you have the full-year figure in writing.
+
+## Official sources
+
+- [First Study: access](https://firststudy.net/eng)
+- [First Study: English brochure (PDF)](https://firststudy.net/pdf/SchoolBrochure-EN.pdf)
